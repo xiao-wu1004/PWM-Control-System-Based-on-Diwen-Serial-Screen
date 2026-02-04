@@ -1,0 +1,1221 @@
+Archive member included to satisfy reference by file (symbol)
+
+d:/MounterProjects/CH591D_Pro/StdPeriphDriver\libISP592.a(ISP583.o)
+                              ./StdPeriphDriver/CH59x_flash.o (FLASH_EEPROM_CMD)
+d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(_divdi3.o)
+                              ./User/Src/drv_pwm.o (__divdi3)
+d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(_clz.o)
+                              d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(_divdi3.o) (__clz_tab)
+d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-sprintf.o)
+                              ./User/Src/drv_switch.o (sprintf)
+d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-strlen.o)
+                              ./User/Src/bsp_uart0.o (strlen)
+d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-impure.o)
+                              d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-sprintf.o) (_impure_ptr)
+d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-svfprintf.o)
+                              d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-sprintf.o) (_svfprintf_r)
+d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-vfprintf_i.o)
+                              d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-svfprintf.o) (_printf_i)
+d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-memchr.o)
+                              d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-svfprintf.o) (memchr)
+d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-memcpy.o)
+                              d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-svfprintf.o) (memcpy)
+d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-memmove.o)
+                              d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-svfprintf.o) (memmove)
+d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-freer.o)
+                              d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-svfprintf.o) (_free_r)
+d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-mallocr.o)
+                              d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-svfprintf.o) (_malloc_r)
+d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-reallocr.o)
+                              d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-svfprintf.o) (_realloc_r)
+d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-sbrkr.o)
+                              d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-mallocr.o) (_sbrk_r)
+d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-mlock.o)
+                              d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-freer.o) (__malloc_lock)
+d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-msizer.o)
+                              d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-reallocr.o) (_malloc_usable_size_r)
+d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-reent.o)
+                              d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-sbrkr.o) (errno)
+
+Allocating common symbols
+Common symbol       size              file
+
+errno               0x4               d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-reent.o)
+
+Discarded input sections
+
+ .text          0x0000000000000000        0x0 ./User/Src/app_task.o
+ .data          0x0000000000000000        0x0 ./User/Src/app_task.o
+ .bss           0x0000000000000000        0x0 ./User/Src/app_task.o
+ .text          0x0000000000000000        0x0 ./User/Src/bsp_time.o
+ .data          0x0000000000000000        0x0 ./User/Src/bsp_time.o
+ .bss           0x0000000000000000        0x0 ./User/Src/bsp_time.o
+ .text          0x0000000000000000        0x0 ./User/Src/bsp_uart0.o
+ .data          0x0000000000000000        0x0 ./User/Src/bsp_uart0.o
+ .bss           0x0000000000000000        0x0 ./User/Src/bsp_uart0.o
+ .text          0x0000000000000000        0x0 ./User/Src/bsp_uart1.o
+ .data          0x0000000000000000        0x0 ./User/Src/bsp_uart1.o
+ .bss           0x0000000000000000        0x0 ./User/Src/bsp_uart1.o
+ .text          0x0000000000000000        0x0 ./User/Src/drv_dwin.o
+ .data          0x0000000000000000        0x0 ./User/Src/drv_dwin.o
+ .bss           0x0000000000000000        0x0 ./User/Src/drv_dwin.o
+ .text          0x0000000000000000        0x0 ./User/Src/drv_led.o
+ .data          0x0000000000000000        0x0 ./User/Src/drv_led.o
+ .bss           0x0000000000000000        0x0 ./User/Src/drv_led.o
+ .text.LED_Toggle
+                0x0000000000000000       0x1a ./User/Src/drv_led.o
+ .text.LED_Task
+                0x0000000000000000      0x1dc ./User/Src/drv_led.o
+ .rodata.LED_Task
+                0x0000000000000000       0x40 ./User/Src/drv_led.o
+ .text          0x0000000000000000        0x0 ./User/Src/drv_pwm.o
+ .data          0x0000000000000000        0x0 ./User/Src/drv_pwm.o
+ .bss           0x0000000000000000        0x0 ./User/Src/drv_pwm.o
+ .text          0x0000000000000000        0x0 ./User/Src/drv_switch.o
+ .data          0x0000000000000000        0x0 ./User/Src/drv_switch.o
+ .bss           0x0000000000000000        0x0 ./User/Src/drv_switch.o
+ .text          0x0000000000000000        0x0 ./User/Src/drv_touch.o
+ .data          0x0000000000000000        0x0 ./User/Src/drv_touch.o
+ .bss           0x0000000000000000        0x0 ./User/Src/drv_touch.o
+ .text          0x0000000000000000        0x0 ./User/Src/main.o
+ .data          0x0000000000000000        0x0 ./User/Src/main.o
+ .bss           0x0000000000000000        0x0 ./User/Src/main.o
+ .text          0x0000000000000000        0x0 ./StdPeriphDriver/CH59x_clk.o
+ .data          0x0000000000000000        0x0 ./StdPeriphDriver/CH59x_clk.o
+ .bss           0x0000000000000000        0x0 ./StdPeriphDriver/CH59x_clk.o
+ .text.LClk32K_Cfg
+                0x0000000000000000       0x66 ./StdPeriphDriver/CH59x_clk.o
+ .text.HSECFG_Current
+                0x0000000000000000       0x4e ./StdPeriphDriver/CH59x_clk.o
+ .text.HSECFG_Capacitance
+                0x0000000000000000       0x52 ./StdPeriphDriver/CH59x_clk.o
+ .text.LSECFG_Current
+                0x0000000000000000       0x4e ./StdPeriphDriver/CH59x_clk.o
+ .text.LClk32K_Select
+                0x0000000000000000       0x6a ./StdPeriphDriver/CH59x_clk.o
+ .text.LSECFG_Capacitance
+                0x0000000000000000       0x50 ./StdPeriphDriver/CH59x_clk.o
+ .text.RTC_InitTime
+                0x0000000000000000      0x1d0 ./StdPeriphDriver/CH59x_clk.o
+ .text.RTC_GetTime
+                0x0000000000000000      0x15c ./StdPeriphDriver/CH59x_clk.o
+ .text.RTC_SetCycle32k
+                0x0000000000000000       0x72 ./StdPeriphDriver/CH59x_clk.o
+ .highcode      0x0000000000000000       0x18 ./StdPeriphDriver/CH59x_clk.o
+ .text.Calibration_LSI
+                0x0000000000000000      0x8c4 ./StdPeriphDriver/CH59x_clk.o
+ .text.RTC_TMRFunCfg
+                0x0000000000000000       0x84 ./StdPeriphDriver/CH59x_clk.o
+ .text.RTC_TRIGFunCfg
+                0x0000000000000000       0x6e ./StdPeriphDriver/CH59x_clk.o
+ .text.RTC_ModeFunDisable
+                0x0000000000000000       0x5c ./StdPeriphDriver/CH59x_clk.o
+ .text.RTC_GetITFlag
+                0x0000000000000000       0x1a ./StdPeriphDriver/CH59x_clk.o
+ .text.RTC_ClearITFlag
+                0x0000000000000000       0x20 ./StdPeriphDriver/CH59x_clk.o
+ .debug_info    0x0000000000000000     0x2242 ./StdPeriphDriver/CH59x_clk.o
+ .debug_abbrev  0x0000000000000000      0x462 ./StdPeriphDriver/CH59x_clk.o
+ .debug_loc     0x0000000000000000      0xccc ./StdPeriphDriver/CH59x_clk.o
+ .debug_aranges
+                0x0000000000000000       0x98 ./StdPeriphDriver/CH59x_clk.o
+ .debug_ranges  0x0000000000000000      0x1b8 ./StdPeriphDriver/CH59x_clk.o
+ .debug_line    0x0000000000000000     0x2b66 ./StdPeriphDriver/CH59x_clk.o
+ .debug_str     0x0000000000000000      0xd11 ./StdPeriphDriver/CH59x_clk.o
+ .comment       0x0000000000000000       0x34 ./StdPeriphDriver/CH59x_clk.o
+ .debug_frame   0x0000000000000000      0x1e4 ./StdPeriphDriver/CH59x_clk.o
+ .text          0x0000000000000000        0x0 ./StdPeriphDriver/CH59x_flash.o
+ .data          0x0000000000000000        0x0 ./StdPeriphDriver/CH59x_flash.o
+ .bss           0x0000000000000000        0x0 ./StdPeriphDriver/CH59x_flash.o
+ .text.FLASH_ROM_READ
+                0x0000000000000000       0x1c ./StdPeriphDriver/CH59x_flash.o
+ .text.UserOptionByteConfig
+                0x0000000000000000       0xdc ./StdPeriphDriver/CH59x_flash.o
+ .text.UserOptionByteClose_SWD
+                0x0000000000000000       0x7e ./StdPeriphDriver/CH59x_flash.o
+ .text.UserOptionByte_Active
+                0x0000000000000000       0x88 ./StdPeriphDriver/CH59x_flash.o
+ .text.GET_UNIQUE_ID
+                0x0000000000000000       0x5a ./StdPeriphDriver/CH59x_flash.o
+ .debug_info    0x0000000000000000     0x1075 ./StdPeriphDriver/CH59x_flash.o
+ .debug_abbrev  0x0000000000000000      0x349 ./StdPeriphDriver/CH59x_flash.o
+ .debug_loc     0x0000000000000000      0x266 ./StdPeriphDriver/CH59x_flash.o
+ .debug_aranges
+                0x0000000000000000       0x40 ./StdPeriphDriver/CH59x_flash.o
+ .debug_ranges  0x0000000000000000       0x30 ./StdPeriphDriver/CH59x_flash.o
+ .debug_line    0x0000000000000000      0x880 ./StdPeriphDriver/CH59x_flash.o
+ .debug_str     0x0000000000000000      0x95b ./StdPeriphDriver/CH59x_flash.o
+ .comment       0x0000000000000000       0x34 ./StdPeriphDriver/CH59x_flash.o
+ .debug_frame   0x0000000000000000       0xa4 ./StdPeriphDriver/CH59x_flash.o
+ .text          0x0000000000000000        0x0 ./StdPeriphDriver/CH59x_gpio.o
+ .data          0x0000000000000000        0x0 ./StdPeriphDriver/CH59x_gpio.o
+ .bss           0x0000000000000000        0x0 ./StdPeriphDriver/CH59x_gpio.o
+ .text.GPIOA_ITModeCfg
+                0x0000000000000000       0x82 ./StdPeriphDriver/CH59x_gpio.o
+ .text.GPIOB_ITModeCfg
+                0x0000000000000000       0x8a ./StdPeriphDriver/CH59x_gpio.o
+ .text.GPIOPinRemap
+                0x0000000000000000       0x1a ./StdPeriphDriver/CH59x_gpio.o
+ .text.GPIOAGPPCfg
+                0x0000000000000000       0x1a ./StdPeriphDriver/CH59x_gpio.o
+ .text          0x0000000000000000        0x0 ./StdPeriphDriver/CH59x_i2c.o
+ .data          0x0000000000000000        0x0 ./StdPeriphDriver/CH59x_i2c.o
+ .bss           0x0000000000000000        0x0 ./StdPeriphDriver/CH59x_i2c.o
+ .text.I2C_Cmd  0x0000000000000000       0x20 ./StdPeriphDriver/CH59x_i2c.o
+ .text.I2C_GenerateSTART
+                0x0000000000000000       0x22 ./StdPeriphDriver/CH59x_i2c.o
+ .text.I2C_GenerateSTOP
+                0x0000000000000000       0x22 ./StdPeriphDriver/CH59x_i2c.o
+ .text.I2C_AcknowledgeConfig
+                0x0000000000000000       0x22 ./StdPeriphDriver/CH59x_i2c.o
+ .text.I2C_OwnAddress2Config
+                0x0000000000000000       0x28 ./StdPeriphDriver/CH59x_i2c.o
+ .text.I2C_DualAddressCmd
+                0x0000000000000000       0x20 ./StdPeriphDriver/CH59x_i2c.o
+ .text.I2C_GeneralCallCmd
+                0x0000000000000000       0x22 ./StdPeriphDriver/CH59x_i2c.o
+ .text.I2C_ITConfig
+                0x0000000000000000       0x1e ./StdPeriphDriver/CH59x_i2c.o
+ .text.I2C_SendData
+                0x0000000000000000        0xa ./StdPeriphDriver/CH59x_i2c.o
+ .text.I2C_ReceiveData
+                0x0000000000000000        0xe ./StdPeriphDriver/CH59x_i2c.o
+ .text.I2C_Send7bitAddress
+                0x0000000000000000       0x18 ./StdPeriphDriver/CH59x_i2c.o
+ .text.I2C_SoftwareResetCmd
+                0x0000000000000000       0x1a ./StdPeriphDriver/CH59x_i2c.o
+ .text.I2C_Init
+                0x0000000000000000      0x162 ./StdPeriphDriver/CH59x_i2c.o
+ .text.I2C_NACKPositionConfig
+                0x0000000000000000       0x2a ./StdPeriphDriver/CH59x_i2c.o
+ .text.I2C_SMBusAlertConfig
+                0x0000000000000000       0x24 ./StdPeriphDriver/CH59x_i2c.o
+ .text.I2C_TransmitPEC
+                0x0000000000000000       0x20 ./StdPeriphDriver/CH59x_i2c.o
+ .text.I2C_PECPositionConfig
+                0x0000000000000000        0x8 ./StdPeriphDriver/CH59x_i2c.o
+ .text.I2C_CalculatePEC
+                0x0000000000000000       0x22 ./StdPeriphDriver/CH59x_i2c.o
+ .text.I2C_GetPEC
+                0x0000000000000000        0xc ./StdPeriphDriver/CH59x_i2c.o
+ .text.I2C_ARPCmd
+                0x0000000000000000       0x20 ./StdPeriphDriver/CH59x_i2c.o
+ .text.I2C_StretchClockCmd
+                0x0000000000000000       0x22 ./StdPeriphDriver/CH59x_i2c.o
+ .text.I2C_FastModeDutyCycleConfig
+                0x0000000000000000       0x24 ./StdPeriphDriver/CH59x_i2c.o
+ .text.I2C_CheckEvent
+                0x0000000000000000       0x20 ./StdPeriphDriver/CH59x_i2c.o
+ .text.I2C_GetLastEvent
+                0x0000000000000000       0x16 ./StdPeriphDriver/CH59x_i2c.o
+ .text.I2C_GetFlagStatus
+                0x0000000000000000       0x3a ./StdPeriphDriver/CH59x_i2c.o
+ .text.I2C_ClearFlag
+                0x0000000000000000       0x12 ./StdPeriphDriver/CH59x_i2c.o
+ .text.I2C_GetITStatus
+                0x0000000000000000       0x26 ./StdPeriphDriver/CH59x_i2c.o
+ .text.I2C_ClearITPendingBit
+                0x0000000000000000        0x8 ./StdPeriphDriver/CH59x_i2c.o
+ .debug_info    0x0000000000000000     0x138e ./StdPeriphDriver/CH59x_i2c.o
+ .debug_abbrev  0x0000000000000000      0x3c2 ./StdPeriphDriver/CH59x_i2c.o
+ .debug_loc     0x0000000000000000      0x5b8 ./StdPeriphDriver/CH59x_i2c.o
+ .debug_aranges
+                0x0000000000000000       0xe8 ./StdPeriphDriver/CH59x_i2c.o
+ .debug_ranges  0x0000000000000000      0x120 ./StdPeriphDriver/CH59x_i2c.o
+ .debug_line    0x0000000000000000      0xfb2 ./StdPeriphDriver/CH59x_i2c.o
+ .debug_str     0x0000000000000000      0xc8b ./StdPeriphDriver/CH59x_i2c.o
+ .comment       0x0000000000000000       0x34 ./StdPeriphDriver/CH59x_i2c.o
+ .debug_frame   0x0000000000000000      0x1fc ./StdPeriphDriver/CH59x_i2c.o
+ .text          0x0000000000000000        0x0 ./StdPeriphDriver/CH59x_lcd.o
+ .data          0x0000000000000000        0x0 ./StdPeriphDriver/CH59x_lcd.o
+ .bss           0x0000000000000000        0x0 ./StdPeriphDriver/CH59x_lcd.o
+ .text.LCD_Init
+                0x0000000000000000       0x38 ./StdPeriphDriver/CH59x_lcd.o
+ .debug_info    0x0000000000000000      0xceb ./StdPeriphDriver/CH59x_lcd.o
+ .debug_abbrev  0x0000000000000000      0x208 ./StdPeriphDriver/CH59x_lcd.o
+ .debug_loc     0x0000000000000000       0x42 ./StdPeriphDriver/CH59x_lcd.o
+ .debug_aranges
+                0x0000000000000000       0x20 ./StdPeriphDriver/CH59x_lcd.o
+ .debug_ranges  0x0000000000000000       0x10 ./StdPeriphDriver/CH59x_lcd.o
+ .debug_line    0x0000000000000000      0x325 ./StdPeriphDriver/CH59x_lcd.o
+ .debug_str     0x0000000000000000      0x8c8 ./StdPeriphDriver/CH59x_lcd.o
+ .comment       0x0000000000000000       0x34 ./StdPeriphDriver/CH59x_lcd.o
+ .debug_frame   0x0000000000000000       0x20 ./StdPeriphDriver/CH59x_lcd.o
+ .text          0x0000000000000000        0x0 ./StdPeriphDriver/CH59x_pwm.o
+ .data          0x0000000000000000        0x0 ./StdPeriphDriver/CH59x_pwm.o
+ .bss           0x0000000000000000        0x0 ./StdPeriphDriver/CH59x_pwm.o
+ .text.PWMX_CycleCfg
+                0x0000000000000000       0x70 ./StdPeriphDriver/CH59x_pwm.o
+ .rodata.PWMX_CycleCfg
+                0x0000000000000000       0x18 ./StdPeriphDriver/CH59x_pwm.o
+ .text.PWMX_ACTOUT
+                0x0000000000000000       0x5e ./StdPeriphDriver/CH59x_pwm.o
+ .text.PWMX_AlterOutCfg
+                0x0000000000000000       0x1a ./StdPeriphDriver/CH59x_pwm.o
+ .text          0x0000000000000000        0x0 ./StdPeriphDriver/CH59x_pwr.o
+ .data          0x0000000000000000        0x0 ./StdPeriphDriver/CH59x_pwr.o
+ .bss           0x0000000000000000        0x0 ./StdPeriphDriver/CH59x_pwr.o
+ .text.PWR_DCDCCfg
+                0x0000000000000000      0x122 ./StdPeriphDriver/CH59x_pwr.o
+ .text.PWR_UnitModCfg
+                0x0000000000000000       0x5e ./StdPeriphDriver/CH59x_pwr.o
+ .text.PWR_PeriphClkCfg
+                0x0000000000000000       0x52 ./StdPeriphDriver/CH59x_pwr.o
+ .text.PWR_PeriphWakeUpCfg
+                0x0000000000000000       0xfc ./StdPeriphDriver/CH59x_pwr.o
+ .text.PowerMonitor
+                0x0000000000000000       0xec ./StdPeriphDriver/CH59x_pwr.o
+ .highcode      0x0000000000000000      0x538 ./StdPeriphDriver/CH59x_pwr.o
+ .debug_info    0x0000000000000000     0x2055 ./StdPeriphDriver/CH59x_pwr.o
+ .debug_abbrev  0x0000000000000000      0x416 ./StdPeriphDriver/CH59x_pwr.o
+ .debug_loc     0x0000000000000000      0x7a0 ./StdPeriphDriver/CH59x_pwr.o
+ .debug_aranges
+                0x0000000000000000       0x60 ./StdPeriphDriver/CH59x_pwr.o
+ .debug_ranges  0x0000000000000000      0x148 ./StdPeriphDriver/CH59x_pwr.o
+ .debug_line    0x0000000000000000     0x1c24 ./StdPeriphDriver/CH59x_pwr.o
+ .debug_str     0x0000000000000000      0xbe2 ./StdPeriphDriver/CH59x_pwr.o
+ .comment       0x0000000000000000       0x34 ./StdPeriphDriver/CH59x_pwr.o
+ .debug_frame   0x0000000000000000      0x160 ./StdPeriphDriver/CH59x_pwr.o
+ .text          0x0000000000000000        0x0 ./StdPeriphDriver/CH59x_sys.o
+ .data          0x0000000000000000        0x0 ./StdPeriphDriver/CH59x_sys.o
+ .bss           0x0000000000000000        0x0 ./StdPeriphDriver/CH59x_sys.o
+ .text.SYS_GetInfoSta
+                0x0000000000000000       0x24 ./StdPeriphDriver/CH59x_sys.o
+ .text.SYS_DisableAllIrq
+                0x0000000000000000       0x20 ./StdPeriphDriver/CH59x_sys.o
+ .text.SYS_RecoverIrq
+                0x0000000000000000       0x14 ./StdPeriphDriver/CH59x_sys.o
+ .text.SYS_GetSysTickCnt
+                0x0000000000000000        0xa ./StdPeriphDriver/CH59x_sys.o
+ .text.WWDG_ITCfg
+                0x0000000000000000       0x58 ./StdPeriphDriver/CH59x_sys.o
+ .text.WWDG_ResetCfg
+                0x0000000000000000       0x58 ./StdPeriphDriver/CH59x_sys.o
+ .text.WWDG_ClearFlag
+                0x0000000000000000       0x4a ./StdPeriphDriver/CH59x_sys.o
+ .text._write   0x0000000000000000       0x28 ./StdPeriphDriver/CH59x_sys.o
+ .text          0x0000000000000000        0x0 ./StdPeriphDriver/CH59x_timer1.o
+ .data          0x0000000000000000        0x0 ./StdPeriphDriver/CH59x_timer1.o
+ .bss           0x0000000000000000        0x0 ./StdPeriphDriver/CH59x_timer1.o
+ .text.TMR1_EXTSingleCounterInit
+                0x0000000000000000       0x1a ./StdPeriphDriver/CH59x_timer1.o
+ .text.TMR1_PWMInit
+                0x0000000000000000       0x1a ./StdPeriphDriver/CH59x_timer1.o
+ .text.TMR1_CapInit
+                0x0000000000000000       0x1a ./StdPeriphDriver/CH59x_timer1.o
+ .text.TMR1_DMACfg
+                0x0000000000000000       0x20 ./StdPeriphDriver/CH59x_timer1.o
+ .text          0x0000000000000000        0x0 ./StdPeriphDriver/CH59x_uart0.o
+ .data          0x0000000000000000        0x0 ./StdPeriphDriver/CH59x_uart0.o
+ .bss           0x0000000000000000        0x0 ./StdPeriphDriver/CH59x_uart0.o
+ .text.UART0_ByteTrigCfg
+                0x0000000000000000       0x1a ./StdPeriphDriver/CH59x_uart0.o
+ .text.UART0_INTCfg
+                0x0000000000000000       0x2a ./StdPeriphDriver/CH59x_uart0.o
+ .text.UART0_Reset
+                0x0000000000000000        0xe ./StdPeriphDriver/CH59x_uart0.o
+ .text.UART0_RecvString
+                0x0000000000000000       0x2a ./StdPeriphDriver/CH59x_uart0.o
+ .text          0x0000000000000000        0x0 ./StdPeriphDriver/CH59x_uart1.o
+ .data          0x0000000000000000        0x0 ./StdPeriphDriver/CH59x_uart1.o
+ .bss           0x0000000000000000        0x0 ./StdPeriphDriver/CH59x_uart1.o
+ .text.UART1_Reset
+                0x0000000000000000        0xe ./StdPeriphDriver/CH59x_uart1.o
+ .text.UART1_RecvString
+                0x0000000000000000       0x2a ./StdPeriphDriver/CH59x_uart1.o
+ .text          0x0000000000000000        0x0 ./Startup/startup_CH592.o
+ .data          0x0000000000000000        0x0 ./Startup/startup_CH592.o
+ .bss           0x0000000000000000        0x0 ./Startup/startup_CH592.o
+ .text          0x0000000000000000        0x0 ./RVMSIS/core_riscv.o
+ .data          0x0000000000000000        0x0 ./RVMSIS/core_riscv.o
+ .bss           0x0000000000000000        0x0 ./RVMSIS/core_riscv.o
+ .text.__get_MSTATUS
+                0x0000000000000000        0x6 ./RVMSIS/core_riscv.o
+ .text.__set_MSTATUS
+                0x0000000000000000        0x6 ./RVMSIS/core_riscv.o
+ .text.__get_MISA
+                0x0000000000000000        0x6 ./RVMSIS/core_riscv.o
+ .text.__set_MISA
+                0x0000000000000000        0x6 ./RVMSIS/core_riscv.o
+ .text.__get_MTVEC
+                0x0000000000000000        0x6 ./RVMSIS/core_riscv.o
+ .text.__set_MTVEC
+                0x0000000000000000        0x6 ./RVMSIS/core_riscv.o
+ .text.__get_MSCRATCH
+                0x0000000000000000        0x6 ./RVMSIS/core_riscv.o
+ .text.__set_MSCRATCH
+                0x0000000000000000        0x6 ./RVMSIS/core_riscv.o
+ .text.__get_MEPC
+                0x0000000000000000        0x6 ./RVMSIS/core_riscv.o
+ .text.__set_MEPC
+                0x0000000000000000        0x6 ./RVMSIS/core_riscv.o
+ .text.__get_MCAUSE
+                0x0000000000000000        0x6 ./RVMSIS/core_riscv.o
+ .text.__set_MCAUSE
+                0x0000000000000000        0x6 ./RVMSIS/core_riscv.o
+ .text.__get_MTVAL
+                0x0000000000000000        0x6 ./RVMSIS/core_riscv.o
+ .text.__set_MTVAL
+                0x0000000000000000        0x6 ./RVMSIS/core_riscv.o
+ .text.__get_MVENDORID
+                0x0000000000000000        0x6 ./RVMSIS/core_riscv.o
+ .text.__get_MARCHID
+                0x0000000000000000        0x6 ./RVMSIS/core_riscv.o
+ .text.__get_MIMPID
+                0x0000000000000000        0x6 ./RVMSIS/core_riscv.o
+ .text.__get_MHARTID
+                0x0000000000000000        0x6 ./RVMSIS/core_riscv.o
+ .text.__get_SP
+                0x0000000000000000        0x4 ./RVMSIS/core_riscv.o
+ .debug_info    0x0000000000000000      0x376 ./RVMSIS/core_riscv.o
+ .debug_abbrev  0x0000000000000000       0xe0 ./RVMSIS/core_riscv.o
+ .debug_aranges
+                0x0000000000000000       0xb0 ./RVMSIS/core_riscv.o
+ .debug_ranges  0x0000000000000000       0xa0 ./RVMSIS/core_riscv.o
+ .debug_line    0x0000000000000000      0x4a4 ./RVMSIS/core_riscv.o
+ .debug_str     0x0000000000000000      0x2a5 ./RVMSIS/core_riscv.o
+ .comment       0x0000000000000000       0x34 ./RVMSIS/core_riscv.o
+ .debug_frame   0x0000000000000000      0x140 ./RVMSIS/core_riscv.o
+ .text          0x0000000000000000        0x0 d:/MounterProjects/CH591D_Pro/StdPeriphDriver\libISP592.a(ISP583.o)
+ .data          0x0000000000000000        0x0 d:/MounterProjects/CH591D_Pro/StdPeriphDriver\libISP592.a(ISP583.o)
+ .bss           0x0000000000000000        0x0 d:/MounterProjects/CH591D_Pro/StdPeriphDriver\libISP592.a(ISP583.o)
+ .text          0x0000000000000000        0x0 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(_divdi3.o)
+ .data          0x0000000000000000        0x0 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(_divdi3.o)
+ .bss           0x0000000000000000        0x0 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(_divdi3.o)
+ .eh_frame      0x0000000000000000       0x28 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(_divdi3.o)
+ .text          0x0000000000000000        0x0 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(_clz.o)
+ .data          0x0000000000000000        0x0 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(_clz.o)
+ .bss           0x0000000000000000        0x0 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(_clz.o)
+ .text          0x0000000000000000        0x0 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-sprintf.o)
+ .data          0x0000000000000000        0x0 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-sprintf.o)
+ .bss           0x0000000000000000        0x0 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-sprintf.o)
+ .text._sprintf_r
+                0x0000000000000000       0x40 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-sprintf.o)
+ .text          0x0000000000000000        0x0 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-strlen.o)
+ .data          0x0000000000000000        0x0 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-strlen.o)
+ .bss           0x0000000000000000        0x0 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-strlen.o)
+ .text          0x0000000000000000        0x0 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-impure.o)
+ .data          0x0000000000000000        0x0 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-impure.o)
+ .bss           0x0000000000000000        0x0 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-impure.o)
+ .sdata2._global_impure_ptr
+                0x0000000000000000        0x4 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-impure.o)
+ .text          0x0000000000000000        0x0 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-svfprintf.o)
+ .data          0x0000000000000000        0x0 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-svfprintf.o)
+ .bss           0x0000000000000000        0x0 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-svfprintf.o)
+ .text.__ssprint_r
+                0x0000000000000000      0x148 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-svfprintf.o)
+ .text          0x0000000000000000        0x0 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-vfprintf_i.o)
+ .data          0x0000000000000000        0x0 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-vfprintf_i.o)
+ .bss           0x0000000000000000        0x0 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-vfprintf_i.o)
+ .text          0x0000000000000000        0x0 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-memchr.o)
+ .data          0x0000000000000000        0x0 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-memchr.o)
+ .bss           0x0000000000000000        0x0 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-memchr.o)
+ .text          0x0000000000000000        0x0 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-memcpy.o)
+ .data          0x0000000000000000        0x0 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-memcpy.o)
+ .bss           0x0000000000000000        0x0 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-memcpy.o)
+ .text          0x0000000000000000        0x0 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-memmove.o)
+ .data          0x0000000000000000        0x0 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-memmove.o)
+ .bss           0x0000000000000000        0x0 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-memmove.o)
+ .text          0x0000000000000000        0x0 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-freer.o)
+ .data          0x0000000000000000        0x0 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-freer.o)
+ .bss           0x0000000000000000        0x0 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-freer.o)
+ .text          0x0000000000000000        0x0 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-mallocr.o)
+ .data          0x0000000000000000        0x0 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-mallocr.o)
+ .bss           0x0000000000000000        0x0 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-mallocr.o)
+ .text          0x0000000000000000        0x0 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-reallocr.o)
+ .data          0x0000000000000000        0x0 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-reallocr.o)
+ .bss           0x0000000000000000        0x0 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-reallocr.o)
+ .text          0x0000000000000000        0x0 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-sbrkr.o)
+ .data          0x0000000000000000        0x0 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-sbrkr.o)
+ .bss           0x0000000000000000        0x0 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-sbrkr.o)
+ .text          0x0000000000000000        0x0 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-mlock.o)
+ .data          0x0000000000000000        0x0 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-mlock.o)
+ .bss           0x0000000000000000        0x0 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-mlock.o)
+ .text          0x0000000000000000        0x0 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-msizer.o)
+ .data          0x0000000000000000        0x0 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-msizer.o)
+ .bss           0x0000000000000000        0x0 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-msizer.o)
+ .text          0x0000000000000000        0x0 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-reent.o)
+ .data          0x0000000000000000        0x0 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-reent.o)
+ .bss           0x0000000000000000        0x0 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-reent.o)
+ .text.cleanup_glue
+                0x0000000000000000       0x2c d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-reent.o)
+ .text._reclaim_reent
+                0x0000000000000000      0x10c d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-reent.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+FLASH            0x0000000000000000 0x0000000000030000 xr
+RAM              0x0000000020000000 0x0000000000006800 xrw
+*default*        0x0000000000000000 0xffffffffffffffff
+
+Linker script and memory map
+
+LOAD ./User/Src/app_task.o
+LOAD ./User/Src/bsp_time.o
+LOAD ./User/Src/bsp_uart0.o
+LOAD ./User/Src/bsp_uart1.o
+LOAD ./User/Src/drv_dwin.o
+LOAD ./User/Src/drv_led.o
+LOAD ./User/Src/drv_pwm.o
+LOAD ./User/Src/drv_switch.o
+LOAD ./User/Src/drv_touch.o
+LOAD ./User/Src/main.o
+LOAD ./StdPeriphDriver/CH59x_clk.o
+LOAD ./StdPeriphDriver/CH59x_flash.o
+LOAD ./StdPeriphDriver/CH59x_gpio.o
+LOAD ./StdPeriphDriver/CH59x_i2c.o
+LOAD ./StdPeriphDriver/CH59x_lcd.o
+LOAD ./StdPeriphDriver/CH59x_pwm.o
+LOAD ./StdPeriphDriver/CH59x_pwr.o
+LOAD ./StdPeriphDriver/CH59x_sys.o
+LOAD ./StdPeriphDriver/CH59x_timer1.o
+LOAD ./StdPeriphDriver/CH59x_uart0.o
+LOAD ./StdPeriphDriver/CH59x_uart1.o
+LOAD ./Startup/startup_CH592.o
+LOAD ./RVMSIS/core_riscv.o
+LOAD d:/MounterProjects/CH591D_Pro/StdPeriphDriver\libISP592.a
+LOAD d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libm.a
+LOAD d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a
+LOAD d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a
+LOAD d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libc_nano.a
+LOAD d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a
+START GROUP
+LOAD d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a
+LOAD d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libc_nano.a
+LOAD d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libnosys.a
+END GROUP
+START GROUP
+LOAD d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a
+LOAD d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libc_nano.a
+LOAD d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libnosys.a
+END GROUP
+                0x0000000000000200                __stack_size = 0x200
+                [!provide]                        PROVIDE (_stack_size = __stack_size)
+
+.init           0x0000000000000000        0x4
+                0x0000000000000000                _sinit = .
+                0x0000000000000000                . = ALIGN (0x4)
+ *(SORT_NONE(.init))
+ .init          0x0000000000000000        0x4 ./Startup/startup_CH592.o
+                0x0000000000000000                _start
+                0x0000000000000004                . = ALIGN (0x4)
+                0x0000000000000004                _einit = .
+
+.highcodelalign
+                0x0000000000000004        0x0
+                0x0000000000000004                . = ALIGN (0x4)
+                0x0000000000000004                PROVIDE (_highcode_lma = .)
+
+.highcode       0x0000000020000000      0x858 load address 0x0000000000000004
+                0x0000000020000000                . = ALIGN (0x4)
+                0x0000000020000000                PROVIDE (_highcode_vma_start = .)
+ *(.vector)
+ .vector        0x0000000020000000       0x90 ./Startup/startup_CH592.o
+ *(SORT_NONE(.vector_handler))
+ .vector_handler
+                0x0000000020000090        0x2 ./Startup/startup_CH592.o
+                0x0000000020000090                GPIOB_IRQHandler
+                0x0000000020000090                GPIOA_IRQHandler
+                0x0000000020000090                SysTick_Handler
+                0x0000000020000090                NMI_Handler
+                0x0000000020000090                UART0_IRQHandler
+                0x0000000020000090                BB_IRQHandler
+                0x0000000020000090                Break_Point_Handler
+                0x0000000020000090                TMR0_IRQHandler
+                0x0000000020000090                Ecall_M_Mode_Handler
+                0x0000000020000090                RTC_IRQHandler
+                0x0000000020000090                UART2_IRQHandler
+                0x0000000020000090                PWMX_IRQHandler
+                0x0000000020000090                ADC_IRQHandler
+                0x0000000020000090                TMR2_IRQHandler
+                0x0000000020000090                USB_IRQHandler
+                0x0000000020000090                I2C_IRQHandler
+                0x0000000020000090                LLE_IRQHandler
+                0x0000000020000090                WDOG_BAT_IRQHandler
+                0x0000000020000090                Ecall_U_Mode_Handler
+                0x0000000020000090                TMR3_IRQHandler
+                0x0000000020000090                SW_Handler
+                0x0000000020000090                SPI0_IRQHandler
+                0x0000000020000090                UART3_IRQHandler
+ *(.highcode)
+ .highcode      0x0000000020000092       0x56 ./User/Src/bsp_time.o
+                0x0000000020000092                TMR1_IRQHandler
+ .highcode      0x00000000200000e8       0x7a ./User/Src/bsp_uart1.o
+                0x00000000200000e8                UART1_IRQHandler
+ .highcode      0x0000000020000162      0x2ce ./StdPeriphDriver/CH59x_sys.o
+                0x0000000020000162                SetSysClock
+                0x0000000020000322                SYS_ResetExecute
+                0x000000002000037a                HardFault_Handler
+                0x00000000200003fa                mDelayuS
+                0x0000000020000408                mDelaymS
+ .highcode      0x0000000020000430      0x426 d:/MounterProjects/CH591D_Pro/StdPeriphDriver\libISP592.a(ISP583.o)
+                0x0000000020000430                FLASH_ROM_BEG
+                0x0000000020000442                FLASH_ROM_END
+                0x0000000020000450                FLASH_ROM_IN
+                0x000000002000045e                FLASH_ROM_OUT
+                0x000000002000046c                FLASH_ROM_ADDR
+                0x00000000200004b4                FLASH_ROM_WAIT
+                0x00000000200004ec                FLASH_EEPROM_CMD
+ *(.highcode.*)
+                0x0000000020000858                . = ALIGN (0x4)
+ *fill*         0x0000000020000856        0x2 
+                0x0000000020000858                PROVIDE (_highcode_vma_end = .)
+
+.text           0x000000000000085c     0x235c
+                0x000000000000085c                . = ALIGN (0x4)
+ *(SORT_NONE(.handle_reset))
+ .handle_reset  0x000000000000085c       0xaa ./Startup/startup_CH592.o
+                0x000000000000085c                handle_reset
+ *(.text)
+ *(.text.*)
+ .text.App_Task
+                0x0000000000000906       0x26 ./User/Src/app_task.o
+                0x0000000000000906                App_Task
+ .text.TMR1_Init_1ms
+                0x000000000000092c       0x30 ./User/Src/bsp_time.o
+                0x000000000000092c                TMR1_Init_1ms
+ .text.UART0_Init
+                0x000000000000095c       0x26 ./User/Src/bsp_uart0.o
+                0x000000000000095c                UART0_Init
+ .text.U0_PrintStr
+                0x0000000000000982       0x1e ./User/Src/bsp_uart0.o
+                0x0000000000000982                U0_PrintStr
+ .text.U0_PrintHexBuf
+                0x00000000000009a0       0x6c ./User/Src/bsp_uart0.o
+                0x00000000000009a0                U0_PrintHexBuf
+ .text.u1_rx_pop
+                0x0000000000000a0c       0x38 ./User/Src/bsp_uart1.o
+                0x0000000000000a0c                u1_rx_pop
+ .text.UART1_SendByte_NB
+                0x0000000000000a44       0x1a ./User/Src/bsp_uart1.o
+                0x0000000000000a44                UART1_SendByte_NB
+ .text.UART1_SendBuf_NB_Progress
+                0x0000000000000a5e       0x34 ./User/Src/bsp_uart1.o
+                0x0000000000000a5e                UART1_SendBuf_NB_Progress
+ .text.UART1_Init_IRQ_RX
+                0x0000000000000a92       0x58 ./User/Src/bsp_uart1.o
+                0x0000000000000a92                UART1_Init_IRQ_RX
+ .text.OnRampChanged
+                0x0000000000000aea       0x1c ./User/Src/drv_dwin.o
+ .text.OnParamChanged
+                0x0000000000000b06        0xc ./User/Src/drv_dwin.o
+ .text.OnLockChanged
+                0x0000000000000b12        0x8 ./User/Src/drv_dwin.o
+ .text.OnSwitchChanged
+                0x0000000000000b1a        0x4 ./User/Src/drv_dwin.o
+ .text.OnFreqChanged
+                0x0000000000000b1e       0x1e ./User/Src/drv_dwin.o
+ .text.OnLaserChanged
+                0x0000000000000b3c        0xc ./User/Src/drv_dwin.o
+ .text.DWIN_UpdateOneVP_Blocking
+                0x0000000000000b48       0x3c ./User/Src/drv_dwin.o
+ .text.DWIN_FlushIfNeeded
+                0x0000000000000b84       0xc6 ./User/Src/drv_dwin.o
+                0x0000000000000b84                DWIN_FlushIfNeeded
+ .text.DWIN_BuildTouchCtl
+                0x0000000000000c4a       0x54 ./User/Src/drv_dwin.o
+                0x0000000000000c4a                DWIN_BuildTouchCtl
+ .text.DWIN_BuildReadB0
+                0x0000000000000c9e       0x32 ./User/Src/drv_dwin.o
+                0x0000000000000c9e                DWIN_BuildReadB0
+ .text.DWIN_RX_FromRingAndApply
+                0x0000000000000cd0      0x250 ./User/Src/drv_dwin.o
+                0x0000000000000cd0                DWIN_RX_FromRingAndApply
+ .text.DWIN_RefreshAll_ALL_U0U1
+                0x0000000000000f20       0xf2 ./User/Src/drv_dwin.o
+                0x0000000000000f20                DWIN_RefreshAll_ALL_U0U1
+ .text.LED_On   0x0000000000001012       0x18 ./User/Src/drv_led.o
+ .text.LED_Off  0x000000000000102a       0x16 ./User/Src/drv_led.o
+ .text.LED_Init
+                0x0000000000001040       0x10 ./User/Src/drv_led.o
+                0x0000000000001040                LED_Init
+ .text.LED_SetMode
+                0x0000000000001050       0x20 ./User/Src/drv_led.o
+                0x0000000000001050                LED_SetMode
+ .text.Ramp_Compute_x10000
+                0x0000000000001070       0x7e ./User/Src/drv_pwm.o
+ .text.PWM_SetFreq_kHz
+                0x00000000000010ee       0x34 ./User/Src/drv_pwm.o
+                0x00000000000010ee                PWM_SetFreq_kHz
+ .text.PWM_UpdateNow
+                0x0000000000001122      0x186 ./User/Src/drv_pwm.o
+                0x0000000000001122                PWM_UpdateNow
+ .text.PWM_Init
+                0x00000000000012a8       0x26 ./User/Src/drv_pwm.o
+                0x00000000000012a8                PWM_Init
+ .text.GPIO_SwitchOut_Init
+                0x00000000000012ce       0x2a ./User/Src/drv_switch.o
+                0x00000000000012ce                GPIO_SwitchOut_Init
+ .text.Apply_SwitchPins_AndPrint
+                0x00000000000012f8       0xb4 ./User/Src/drv_switch.o
+                0x00000000000012f8                Apply_SwitchPins_AndPrint
+ .text.Touch_TxStart
+                0x00000000000013ac       0x5c ./User/Src/drv_touch.o
+ .text.Touch_OnB0Readback
+                0x0000000000001408        0xc ./User/Src/drv_touch.o
+                0x0000000000001408                Touch_OnB0Readback
+ .text.Touch_RequestLock
+                0x0000000000001414       0x18 ./User/Src/drv_touch.o
+                0x0000000000001414                Touch_RequestLock
+ .text.Touch_Task
+                0x000000000000142c      0x178 ./User/Src/drv_touch.o
+                0x000000000000142c                Touch_Task
+ .text.startup.main
+                0x00000000000015a4       0x54 ./User/Src/main.o
+                0x00000000000015a4                main
+ .text.GPIOA_ModeCfg
+                0x00000000000015f8       0xa6 ./StdPeriphDriver/CH59x_gpio.o
+                0x00000000000015f8                GPIOA_ModeCfg
+ .text.GPIOB_ModeCfg
+                0x000000000000169e       0xa6 ./StdPeriphDriver/CH59x_gpio.o
+                0x000000000000169e                GPIOB_ModeCfg
+ .text.PWMX_16bit_CycleCfg
+                0x0000000000001744       0x18 ./StdPeriphDriver/CH59x_pwm.o
+                0x0000000000001744                PWMX_16bit_CycleCfg
+ .text.PWMX_16bit_ACTOUT
+                0x000000000000175c       0x70 ./StdPeriphDriver/CH59x_pwm.o
+                0x000000000000175c                PWMX_16bit_ACTOUT
+ .text.GetSysClock
+                0x00000000000017cc       0x40 ./StdPeriphDriver/CH59x_sys.o
+                0x00000000000017cc                GetSysClock
+ .text._sbrk    0x000000000000180c       0x28 ./StdPeriphDriver/CH59x_sys.o
+                0x000000000000180c                _sbrk
+ .text.TMR1_TimerInit
+                0x0000000000001834       0x16 ./StdPeriphDriver/CH59x_timer1.o
+                0x0000000000001834                TMR1_TimerInit
+ .text.UART0_BaudRateCfg
+                0x000000000000184a       0x30 ./StdPeriphDriver/CH59x_uart0.o
+                0x000000000000184a                UART0_BaudRateCfg
+ .text.UART0_DefInit
+                0x000000000000187a       0x32 ./StdPeriphDriver/CH59x_uart0.o
+                0x000000000000187a                UART0_DefInit
+ .text.UART0_SendString
+                0x00000000000018ac       0x28 ./StdPeriphDriver/CH59x_uart0.o
+                0x00000000000018ac                UART0_SendString
+ .text.UART1_BaudRateCfg
+                0x00000000000018d4       0x30 ./StdPeriphDriver/CH59x_uart1.o
+                0x00000000000018d4                UART1_BaudRateCfg
+ .text.UART1_DefInit
+                0x0000000000001904       0x32 ./StdPeriphDriver/CH59x_uart1.o
+                0x0000000000001904                UART1_DefInit
+ .text.UART1_ByteTrigCfg
+                0x0000000000001936       0x1a ./StdPeriphDriver/CH59x_uart1.o
+                0x0000000000001936                UART1_ByteTrigCfg
+ .text.UART1_INTCfg
+                0x0000000000001950       0x2a ./StdPeriphDriver/CH59x_uart1.o
+                0x0000000000001950                UART1_INTCfg
+ .text.UART1_SendString
+                0x000000000000197a       0x28 ./StdPeriphDriver/CH59x_uart1.o
+                0x000000000000197a                UART1_SendString
+ .text.__divdi3
+                0x00000000000019a2      0x3d8 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(_divdi3.o)
+                0x00000000000019a2                __divdi3
+ .text.sprintf  0x0000000000001d7a       0x44 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-sprintf.o)
+                0x0000000000001d7a                siprintf
+                0x0000000000001d7a                sprintf
+ .text.strlen   0x0000000000001dbe       0x12 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-strlen.o)
+                0x0000000000001dbe                strlen
+ .text.__ssputs_r
+                0x0000000000001dd0       0xe8 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-svfprintf.o)
+                0x0000000000001dd0                __ssputs_r
+ .text._svfprintf_r
+                0x0000000000001eb8      0x276 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-svfprintf.o)
+                0x0000000000001eb8                _svfiprintf_r
+                0x0000000000001eb8                _svfprintf_r
+ .text._printf_common
+                0x000000000000212e      0x10c d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-vfprintf_i.o)
+                0x000000000000212e                _printf_common
+ .text._printf_i
+                0x000000000000223a      0x2a8 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-vfprintf_i.o)
+                0x000000000000223a                _printf_i
+ .text.memchr   0x00000000000024e2       0x1a d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-memchr.o)
+                0x00000000000024e2                memchr
+ .text.memcpy   0x00000000000024fc       0xb6 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-memcpy.o)
+                0x00000000000024fc                memcpy
+ .text.memmove  0x00000000000025b2       0x4a d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-memmove.o)
+                0x00000000000025b2                memmove
+ .text._free_r  0x00000000000025fc       0xa4 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-freer.o)
+                0x00000000000025fc                _free_r
+ .text._malloc_r
+                0x00000000000026a0       0xce d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-mallocr.o)
+                0x00000000000026a0                _malloc_r
+ .text._realloc_r
+                0x000000000000276e       0x4e d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-reallocr.o)
+                0x000000000000276e                _realloc_r
+ .text._sbrk_r  0x00000000000027bc       0x2a d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-sbrkr.o)
+                0x00000000000027bc                _sbrk_r
+ .text.__malloc_lock
+                0x00000000000027e6        0x2 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-mlock.o)
+                0x00000000000027e6                __malloc_lock
+ .text.__malloc_unlock
+                0x00000000000027e8        0x2 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-mlock.o)
+                0x00000000000027e8                __malloc_unlock
+ .text._malloc_usable_size_r
+                0x00000000000027ea       0x14 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-msizer.o)
+                0x00000000000027ea                _malloc_usable_size_r
+ *(.rodata)
+ *(.rodata*)
+ *fill*         0x00000000000027fe        0x2 
+ .rodata.hex.3904
+                0x0000000000002800       0x11 ./User/Src/bsp_uart0.o
+ *fill*         0x0000000000002811        0x3 
+ .rodata.DWIN_FlushIfNeeded.str1.4
+                0x0000000000002814        0x7 ./User/Src/drv_dwin.o
+                                          0xb (size before relaxing)
+ *fill*         0x000000000000281b        0x1 
+ .rodata.DWIN_RX_FromRingAndApply.str1.4
+                0x000000000000281c       0x28 ./User/Src/drv_dwin.o
+ .rodata.g_vp_map
+                0x0000000000002844      0x190 ./User/Src/drv_dwin.o
+ .rodata.Apply_SwitchPins_AndPrint.str1.4
+                0x00000000000029d4       0x34 ./User/Src/drv_switch.o
+ .rodata.Touch_Task
+                0x0000000000002a08       0x14 ./User/Src/drv_touch.o
+ .rodata.Touch_Task.str1.4
+                0x0000000000002a1c       0x29 ./User/Src/drv_touch.o
+                                         0x2d (size before relaxing)
+ *fill*         0x0000000000002a45        0x3 
+ .rodata.main.str1.4
+                0x0000000000002a48        0xa ./User/Src/main.o
+ *fill*         0x0000000000002a52        0x2 
+ .rodata.GPIOA_ModeCfg
+                0x0000000000002a54       0x14 ./StdPeriphDriver/CH59x_gpio.o
+ .rodata.GPIOB_ModeCfg
+                0x0000000000002a68       0x14 ./StdPeriphDriver/CH59x_gpio.o
+ .rodata.__clz_tab
+                0x0000000000002a7c      0x100 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(_clz.o)
+                0x0000000000002a7c                __clz_tab
+ .rodata._svfprintf_r.str1.4
+                0x0000000000002b7c       0x13 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-svfprintf.o)
+ *fill*         0x0000000000002b8f        0x1 
+ .rodata._printf_i.str1.4
+                0x0000000000002b90       0x28 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-vfprintf_i.o)
+                                         0x25 (size before relaxing)
+ *(.sdata2.*)
+ *(.glue_7)
+ *(.glue_7t)
+ *(.gnu.linkonce.t.*)
+                0x0000000000002bb8                . = ALIGN (0x4)
+
+.rela.dyn       0x0000000000002bb8        0x0
+ .rela.text._sbrk
+                0x0000000000002bb8        0x0 ./User/Src/app_task.o
+ .rela.sdata.curbrk.3970
+                0x0000000000002bb8        0x0 ./User/Src/app_task.o
+ .rela.init     0x0000000000002bb8        0x0 ./User/Src/app_task.o
+ .rela.vector   0x0000000000002bb8        0x0 ./User/Src/app_task.o
+ .rela.handle_reset
+                0x0000000000002bb8        0x0 ./User/Src/app_task.o
+ .rela.data.impure_data
+                0x0000000000002bb8        0x0 ./User/Src/app_task.o
+ .rela.text._svfprintf_r
+                0x0000000000002bb8        0x0 ./User/Src/app_task.o
+ .rela.text._sbrk_r
+                0x0000000000002bb8        0x0 ./User/Src/app_task.o
+
+.fini           0x0000000000002bb8        0x0
+ *(SORT_NONE(.fini))
+                0x0000000000002bb8                . = ALIGN (0x4)
+                [!provide]                        PROVIDE (_etext = .)
+                [!provide]                        PROVIDE (_eitcm = .)
+
+.preinit_array  0x0000000000002bb8        0x0
+                [!provide]                        PROVIDE (__preinit_array_start = .)
+ *(.preinit_array)
+                [!provide]                        PROVIDE (__preinit_array_end = .)
+
+.init_array     0x0000000000002bb8        0x0
+                [!provide]                        PROVIDE (__init_array_start = .)
+ *(SORT_BY_INIT_PRIORITY(.init_array.*) SORT_BY_INIT_PRIORITY(.ctors.*))
+ *(.init_array EXCLUDE_FILE(*crtend?.o *crtend.o *crtbegin?.o *crtbegin.o) .ctors)
+                [!provide]                        PROVIDE (__init_array_end = .)
+
+.fini_array     0x0000000000002bb8        0x0
+                [!provide]                        PROVIDE (__fini_array_start = .)
+ *(SORT_BY_INIT_PRIORITY(.fini_array.*) SORT_BY_INIT_PRIORITY(.dtors.*))
+ *(.fini_array EXCLUDE_FILE(*crtend?.o *crtend.o *crtbegin?.o *crtbegin.o) .dtors)
+                [!provide]                        PROVIDE (__fini_array_end = .)
+
+.ctors
+ *crtbegin.o(.ctors)
+ *crtbegin?.o(.ctors)
+ *(EXCLUDE_FILE(*crtend?.o *crtend.o) .ctors)
+ *(SORT_BY_NAME(.ctors.*))
+ *(.ctors)
+
+.dtors
+ *crtbegin.o(.dtors)
+ *crtbegin?.o(.dtors)
+ *(EXCLUDE_FILE(*crtend?.o *crtend.o) .dtors)
+ *(SORT_BY_NAME(.dtors.*))
+ *(.dtors)
+
+.dalign         0x0000000020000858        0x0 load address 0x0000000000002bb8
+                0x0000000020000858                . = (ORIGIN (RAM) + SIZEOF (.highcode))
+
+.dlalign        0x0000000000002bb8        0x0
+                0x0000000000002bb8                . = ALIGN (0x4)
+                0x0000000000002bb8                PROVIDE (_data_lma = .)
+
+.data           0x0000000020000858       0x88 load address 0x0000000000002bb8
+                0x0000000020000858                . = ALIGN (0x4)
+                0x0000000020000858                PROVIDE (_data_vma = .)
+ *(.gnu.linkonce.r.*)
+ *(.data .data.*)
+ .data.pwm      0x0000000020000858       0x12 ./User/Src/drv_pwm.o
+                0x0000000020000858                pwm
+ *fill*         0x000000002000086a        0x2 
+ .data.impure_data
+                0x000000002000086c       0x60 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-impure.o)
+ *(.gnu.linkonce.d.*)
+                0x00000000200008d0                . = ALIGN (0x8)
+ *fill*         0x00000000200008cc        0x4 
+                0x00000000200010d0                PROVIDE (__global_pointer$ = (. + 0x800))
+ *(.sdata .sdata.*)
+ .sdata.g_laser_en
+                0x00000000200008d0        0x3 ./User/Src/drv_pwm.o
+                0x00000000200008d0                g_laser_en
+ .sdata.g_pwm_dirty
+                0x00000000200008d3        0x1 ./User/Src/drv_pwm.o
+                0x00000000200008d3                g_pwm_dirty
+ .sdata.pwm_freq_khz
+                0x00000000200008d4        0x2 ./User/Src/drv_pwm.o
+                0x00000000200008d4                pwm_freq_khz
+ *fill*         0x00000000200008d6        0x2 
+ .sdata.curbrk.3970
+                0x00000000200008d8        0x4 ./StdPeriphDriver/CH59x_sys.o
+ .sdata._impure_ptr
+                0x00000000200008dc        0x4 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-impure.o)
+                0x00000000200008dc                _impure_ptr
+ *(.gnu.linkonce.s.*)
+                0x00000000200008e0                . = ALIGN (0x8)
+ *(.srodata.cst16)
+ *(.srodata.cst8)
+ *(.srodata.cst4)
+ *(.srodata.cst2)
+ *(.srodata .srodata.*)
+                0x00000000200008e0                . = ALIGN (0x4)
+                0x00000000200008e0                PROVIDE (_edata = .)
+
+.bss            0x00000000200008e0      0x1b4 load address 0x0000000000002c40
+                0x00000000200008e0                . = ALIGN (0x4)
+                0x00000000200008e0                PROVIDE (_sbss = .)
+ *(.sbss*)
+ .sbss.acc_ms.3916
+                0x00000000200008e0        0x2 ./User/Src/bsp_time.o
+ *fill*         0x00000000200008e2        0x2 
+ .sbss.g_ms     0x00000000200008e4        0x4 ./User/Src/bsp_time.o
+                0x00000000200008e4                g_ms
+ .sbss.u1_overflow
+                0x00000000200008e8        0x4 ./User/Src/bsp_uart1.o
+ .sbss.u1_rx_r  0x00000000200008ec        0x2 ./User/Src/bsp_uart1.o
+ .sbss.u1_rx_w  0x00000000200008ee        0x2 ./User/Src/bsp_uart1.o
+ .sbss.frame_len.4053
+                0x00000000200008f0        0x2 ./User/Src/drv_dwin.o
+ *fill*         0x00000000200008f2        0x2 
+ .sbss.g_dwin_flush_buf
+                0x00000000200008f4        0x8 ./User/Src/drv_dwin.o
+ .sbss.g_dwin_flush_pending
+                0x00000000200008fc        0x1 ./User/Src/drv_dwin.o
+ .sbss.g_dwin_flush_sent
+                0x00000000200008fd        0x1 ./User/Src/drv_dwin.o
+ .sbss.g_dwin_flush_val
+                0x00000000200008fe        0x2 ./User/Src/drv_dwin.o
+ .sbss.g_dwin_flush_vp
+                0x0000000020000900        0x2 ./User/Src/drv_dwin.o
+ .sbss.g_dwin_need_flush
+                0x0000000020000902        0x1 ./User/Src/drv_dwin.o
+ *fill*         0x0000000020000903        0x1 
+ .sbss.g_last_flush_ms
+                0x0000000020000904        0x4 ./User/Src/drv_dwin.o
+ .sbss.g_lock_sw
+                0x0000000020000908        0x1 ./User/Src/drv_dwin.o
+ *fill*         0x0000000020000909        0x1 
+ .sbss.idx.4052
+                0x000000002000090a        0x2 ./User/Src/drv_dwin.o
+ .sbss.len.4054
+                0x000000002000090c        0x1 ./User/Src/drv_dwin.o
+ .sbss.state.4050
+                0x000000002000090d        0x1 ./User/Src/drv_dwin.o
+ *fill*         0x000000002000090e        0x2 
+ .sbss.g_led_mode
+                0x0000000020000910        0x4 ./User/Src/drv_led.o
+ .sbss.g_led_state
+                0x0000000020000914        0x1 ./User/Src/drv_led.o
+ *fill*         0x0000000020000915        0x3 
+ .sbss.g_led_t0
+                0x0000000020000918        0x4 ./User/Src/drv_led.o
+ .sbss.g_step   0x000000002000091c        0x1 ./User/Src/drv_led.o
+ *fill*         0x000000002000091d        0x3 
+ .sbss.g_ramp_elapsed_ms
+                0x0000000020000920        0x4 ./User/Src/drv_pwm.o
+                0x0000000020000920                g_ramp_elapsed_ms
+ .sbss.g_ramp_enable
+                0x0000000020000924        0x1 ./User/Src/drv_pwm.o
+                0x0000000020000924                g_ramp_enable
+ .sbss.g_laserpwr_sw
+                0x0000000020000925        0x1 ./User/Src/drv_switch.o
+                0x0000000020000925                g_laserpwr_sw
+ .sbss.g_redlight_sw
+                0x0000000020000926        0x1 ./User/Src/drv_switch.o
+                0x0000000020000926                g_redlight_sw
+ .sbss.g_b0_updated
+                0x0000000020000927        0x1 ./User/Src/drv_touch.o
+ .sbss.g_b0_val
+                0x0000000020000928        0x2 ./User/Src/drv_touch.o
+ .sbss.g_touch_idx
+                0x000000002000092a        0x1 ./User/Src/drv_touch.o
+ .sbss.g_touch_lock_target
+                0x000000002000092b        0x1 ./User/Src/drv_touch.o
+ .sbss.g_touch_st
+                0x000000002000092c        0x4 ./User/Src/drv_touch.o
+ .sbss.g_touch_t0
+                0x0000000020000930        0x4 ./User/Src/drv_touch.o
+ .sbss.__malloc_free_list
+                0x0000000020000934        0x4 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-mallocr.o)
+                0x0000000020000934                __malloc_free_list
+ .sbss.__malloc_sbrk_start
+                0x0000000020000938        0x4 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-mallocr.o)
+                0x0000000020000938                __malloc_sbrk_start
+ *(.gnu.linkonce.sb.*)
+ *(.bss*)
+ .bss.u1_rx_ring
+                0x000000002000093c      0x100 ./User/Src/bsp_uart1.o
+ .bss.buf.4051  0x0000000020000a3c       0x40 ./User/Src/drv_dwin.o
+ .bss.g_touch_tx
+                0x0000000020000a7c       0x13 ./User/Src/drv_touch.o
+ *(.gnu.linkonce.b.*)
+ *(COMMON*)
+ *fill*         0x0000000020000a8f        0x1 
+ COMMON         0x0000000020000a90        0x4 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-reent.o)
+                0x0000000020000a90                errno
+                0x0000000020000a94                . = ALIGN (0x4)
+                0x0000000020000a94                PROVIDE (_ebss = .)
+                0x0000000020000a94                PROVIDE (_end = _ebss)
+                [!provide]                        PROVIDE (end = .)
+
+.stack          0x0000000020006600      0x200
+                0x0000000020006600                PROVIDE (_heap_end = .)
+                0x0000000020006600                . = ALIGN (0x4)
+                [!provide]                        PROVIDE (_susrstack = .)
+                0x0000000020006800                . = (. + __stack_size)
+ *fill*         0x0000000020006600      0x200 
+                0x0000000020006800                PROVIDE (_eusrstack = .)
+OUTPUT(CH591D_Pro.elf elf32-littleriscv)
+
+.debug_info     0x0000000000000000     0xf574
+ .debug_info    0x0000000000000000      0x1e0 ./User/Src/app_task.o
+ .debug_info    0x00000000000001e0     0x1098 ./User/Src/bsp_time.o
+ .debug_info    0x0000000000001278      0xdef ./User/Src/bsp_uart0.o
+ .debug_info    0x0000000000002067     0x11d6 ./User/Src/bsp_uart1.o
+ .debug_info    0x000000000000323d     0x16f6 ./User/Src/drv_dwin.o
+ .debug_info    0x0000000000004933      0xe2f ./User/Src/drv_led.o
+ .debug_info    0x0000000000005762     0x119b ./User/Src/drv_pwm.o
+ .debug_info    0x00000000000068fd      0xd3f ./User/Src/drv_switch.o
+ .debug_info    0x000000000000763c     0x1112 ./User/Src/drv_touch.o
+ .debug_info    0x000000000000874e      0xeca ./User/Src/main.o
+ .debug_info    0x0000000000009618      0xe32 ./StdPeriphDriver/CH59x_gpio.o
+ .debug_info    0x000000000000a44a      0xe17 ./StdPeriphDriver/CH59x_pwm.o
+ .debug_info    0x000000000000b261     0x18b5 ./StdPeriphDriver/CH59x_sys.o
+ .debug_info    0x000000000000cb16      0xe28 ./StdPeriphDriver/CH59x_timer1.o
+ .debug_info    0x000000000000d93e      0xe0a ./StdPeriphDriver/CH59x_uart0.o
+ .debug_info    0x000000000000e748      0xe0a ./StdPeriphDriver/CH59x_uart1.o
+ .debug_info    0x000000000000f552       0x22 ./Startup/startup_CH592.o
+
+.debug_abbrev   0x0000000000000000     0x2d3b
+ .debug_abbrev  0x0000000000000000       0xe0 ./User/Src/app_task.o
+ .debug_abbrev  0x00000000000000e0      0x2c8 ./User/Src/bsp_time.o
+ .debug_abbrev  0x00000000000003a8      0x2da ./User/Src/bsp_uart0.o
+ .debug_abbrev  0x0000000000000682      0x336 ./User/Src/bsp_uart1.o
+ .debug_abbrev  0x00000000000009b8      0x4ad ./User/Src/drv_dwin.o
+ .debug_abbrev  0x0000000000000e65      0x2a3 ./User/Src/drv_led.o
+ .debug_abbrev  0x0000000000001108      0x362 ./User/Src/drv_pwm.o
+ .debug_abbrev  0x000000000000146a      0x250 ./User/Src/drv_switch.o
+ .debug_abbrev  0x00000000000016ba      0x37e ./User/Src/drv_touch.o
+ .debug_abbrev  0x0000000000001a38      0x256 ./User/Src/main.o
+ .debug_abbrev  0x0000000000001c8e      0x268 ./StdPeriphDriver/CH59x_gpio.o
+ .debug_abbrev  0x0000000000001ef6      0x246 ./StdPeriphDriver/CH59x_pwm.o
+ .debug_abbrev  0x000000000000213c      0x453 ./StdPeriphDriver/CH59x_sys.o
+ .debug_abbrev  0x000000000000258f      0x246 ./StdPeriphDriver/CH59x_timer1.o
+ .debug_abbrev  0x00000000000027d5      0x2aa ./StdPeriphDriver/CH59x_uart0.o
+ .debug_abbrev  0x0000000000002a7f      0x2aa ./StdPeriphDriver/CH59x_uart1.o
+ .debug_abbrev  0x0000000000002d29       0x12 ./Startup/startup_CH592.o
+
+.debug_aranges  0x0000000000000000      0x450
+ .debug_aranges
+                0x0000000000000000       0x20 ./User/Src/app_task.o
+ .debug_aranges
+                0x0000000000000020       0x28 ./User/Src/bsp_time.o
+ .debug_aranges
+                0x0000000000000048       0x30 ./User/Src/bsp_uart0.o
+ .debug_aranges
+                0x0000000000000078       0x40 ./User/Src/bsp_uart1.o
+ .debug_aranges
+                0x00000000000000b8       0x70 ./User/Src/drv_dwin.o
+ .debug_aranges
+                0x0000000000000128       0x48 ./User/Src/drv_led.o
+ .debug_aranges
+                0x0000000000000170       0x38 ./User/Src/drv_pwm.o
+ .debug_aranges
+                0x00000000000001a8       0x28 ./User/Src/drv_switch.o
+ .debug_aranges
+                0x00000000000001d0       0x38 ./User/Src/drv_touch.o
+ .debug_aranges
+                0x0000000000000208       0x20 ./User/Src/main.o
+ .debug_aranges
+                0x0000000000000228       0x48 ./StdPeriphDriver/CH59x_gpio.o
+ .debug_aranges
+                0x0000000000000270       0x40 ./StdPeriphDriver/CH59x_pwm.o
+ .debug_aranges
+                0x00000000000002b0       0x90 ./StdPeriphDriver/CH59x_sys.o
+ .debug_aranges
+                0x0000000000000340       0x40 ./StdPeriphDriver/CH59x_timer1.o
+ .debug_aranges
+                0x0000000000000380       0x50 ./StdPeriphDriver/CH59x_uart0.o
+ .debug_aranges
+                0x00000000000003d0       0x50 ./StdPeriphDriver/CH59x_uart1.o
+ .debug_aranges
+                0x0000000000000420       0x30 ./Startup/startup_CH592.o
+
+.debug_ranges   0x0000000000000000      0x5e8
+ .debug_ranges  0x0000000000000000       0x10 ./User/Src/app_task.o
+ .debug_ranges  0x0000000000000010       0x48 ./User/Src/bsp_time.o
+ .debug_ranges  0x0000000000000058       0x58 ./User/Src/bsp_uart0.o
+ .debug_ranges  0x00000000000000b0       0x70 ./User/Src/bsp_uart1.o
+ .debug_ranges  0x0000000000000120      0x130 ./User/Src/drv_dwin.o
+ .debug_ranges  0x0000000000000250       0x38 ./User/Src/drv_led.o
+ .debug_ranges  0x0000000000000288       0x88 ./User/Src/drv_pwm.o
+ .debug_ranges  0x0000000000000310       0x18 ./User/Src/drv_switch.o
+ .debug_ranges  0x0000000000000328       0x90 ./User/Src/drv_touch.o
+ .debug_ranges  0x00000000000003b8       0x10 ./User/Src/main.o
+ .debug_ranges  0x00000000000003c8       0x38 ./StdPeriphDriver/CH59x_gpio.o
+ .debug_ranges  0x0000000000000400       0x30 ./StdPeriphDriver/CH59x_pwm.o
+ .debug_ranges  0x0000000000000430       0xe0 ./StdPeriphDriver/CH59x_sys.o
+ .debug_ranges  0x0000000000000510       0x30 ./StdPeriphDriver/CH59x_timer1.o
+ .debug_ranges  0x0000000000000540       0x40 ./StdPeriphDriver/CH59x_uart0.o
+ .debug_ranges  0x0000000000000580       0x40 ./StdPeriphDriver/CH59x_uart1.o
+ .debug_ranges  0x00000000000005c0       0x28 ./Startup/startup_CH592.o
+
+.debug_line     0x0000000000000000     0x71f7
+ .debug_line    0x0000000000000000      0x23a ./User/Src/app_task.o
+ .debug_line    0x000000000000023a      0x450 ./User/Src/bsp_time.o
+ .debug_line    0x000000000000068a      0x4f9 ./User/Src/bsp_uart0.o
+ .debug_line    0x0000000000000b83      0x5e0 ./User/Src/bsp_uart1.o
+ .debug_line    0x0000000000001163      0xeba ./User/Src/drv_dwin.o
+ .debug_line    0x000000000000201d      0x77f ./User/Src/drv_led.o
+ .debug_line    0x000000000000279c      0x7e9 ./User/Src/drv_pwm.o
+ .debug_line    0x0000000000002f85      0x4c4 ./User/Src/drv_switch.o
+ .debug_line    0x0000000000003449      0x7a4 ./User/Src/drv_touch.o
+ .debug_line    0x0000000000003bed      0x3fe ./User/Src/main.o
+ .debug_line    0x0000000000003feb      0x7c4 ./StdPeriphDriver/CH59x_gpio.o
+ .debug_line    0x00000000000047af      0x685 ./StdPeriphDriver/CH59x_pwm.o
+ .debug_line    0x0000000000004e34     0x1178 ./StdPeriphDriver/CH59x_sys.o
+ .debug_line    0x0000000000005fac      0x4f2 ./StdPeriphDriver/CH59x_timer1.o
+ .debug_line    0x000000000000649e      0x607 ./StdPeriphDriver/CH59x_uart0.o
+ .debug_line    0x0000000000006aa5      0x607 ./StdPeriphDriver/CH59x_uart1.o
+ .debug_line    0x00000000000070ac      0x14b ./Startup/startup_CH592.o
+
+.debug_str      0x0000000000000000     0x18c6
+ .debug_str     0x0000000000000000      0x246 ./User/Src/app_task.o
+                                        0x294 (size before relaxing)
+ .debug_str     0x0000000000000246      0x83c ./User/Src/bsp_time.o
+                                        0xaac (size before relaxing)
+ .debug_str     0x0000000000000a82       0xe4 ./User/Src/bsp_uart0.o
+                                        0x8d8 (size before relaxing)
+ .debug_str     0x0000000000000b66      0x11e ./User/Src/bsp_uart1.o
+                                        0xb6c (size before relaxing)
+ .debug_str     0x0000000000000c84      0x2ae ./User/Src/drv_dwin.o
+                                        0xbc2 (size before relaxing)
+ .debug_str     0x0000000000000f32       0xe4 ./User/Src/drv_led.o
+                                        0x969 (size before relaxing)
+ .debug_str     0x0000000000001016       0xaf ./User/Src/drv_pwm.o
+                                        0xa04 (size before relaxing)
+ .debug_str     0x00000000000010c5       0x35 ./User/Src/drv_switch.o
+                                        0x8de (size before relaxing)
+ .debug_str     0x00000000000010fa      0x120 ./User/Src/drv_touch.o
+                                        0xa43 (size before relaxing)
+ .debug_str     0x000000000000121a       0xe9 ./User/Src/main.o
+                                        0xa7b (size before relaxing)
+ .debug_str     0x0000000000001303       0xed ./StdPeriphDriver/CH59x_gpio.o
+                                        0x98a (size before relaxing)
+ .debug_str     0x00000000000013f0       0xc6 ./StdPeriphDriver/CH59x_pwm.o
+                                        0x92e (size before relaxing)
+ .debug_str     0x00000000000014b6      0x1e0 ./StdPeriphDriver/CH59x_sys.o
+                                        0xbbd (size before relaxing)
+ .debug_str     0x0000000000001696      0x12d ./StdPeriphDriver/CH59x_timer1.o
+                                        0x994 (size before relaxing)
+ .debug_str     0x00000000000017c3       0x8c ./StdPeriphDriver/CH59x_uart0.o
+                                        0x92f (size before relaxing)
+ .debug_str     0x000000000000184f       0x50 ./StdPeriphDriver/CH59x_uart1.o
+                                        0x92f (size before relaxing)
+ .debug_str     0x000000000000189f       0x27 ./Startup/startup_CH592.o
+                                         0x49 (size before relaxing)
+
+.comment        0x0000000000000000       0x33
+ .comment       0x0000000000000000       0x33 ./User/Src/app_task.o
+                                         0x34 (size before relaxing)
+ .comment       0x0000000000000033       0x34 ./User/Src/bsp_time.o
+ .comment       0x0000000000000033       0x34 ./User/Src/bsp_uart0.o
+ .comment       0x0000000000000033       0x34 ./User/Src/bsp_uart1.o
+ .comment       0x0000000000000033       0x34 ./User/Src/drv_dwin.o
+ .comment       0x0000000000000033       0x34 ./User/Src/drv_led.o
+ .comment       0x0000000000000033       0x34 ./User/Src/drv_pwm.o
+ .comment       0x0000000000000033       0x34 ./User/Src/drv_switch.o
+ .comment       0x0000000000000033       0x34 ./User/Src/drv_touch.o
+ .comment       0x0000000000000033       0x34 ./User/Src/main.o
+ .comment       0x0000000000000033       0x34 ./StdPeriphDriver/CH59x_gpio.o
+ .comment       0x0000000000000033       0x34 ./StdPeriphDriver/CH59x_pwm.o
+ .comment       0x0000000000000033       0x34 ./StdPeriphDriver/CH59x_sys.o
+ .comment       0x0000000000000033       0x34 ./StdPeriphDriver/CH59x_timer1.o
+ .comment       0x0000000000000033       0x34 ./StdPeriphDriver/CH59x_uart0.o
+ .comment       0x0000000000000033       0x34 ./StdPeriphDriver/CH59x_uart1.o
+ .comment       0x0000000000000033       0x34 d:/MounterProjects/CH591D_Pro/StdPeriphDriver\libISP592.a(ISP583.o)
+
+.debug_frame    0x0000000000000000      0xc48
+ .debug_frame   0x0000000000000000       0x2c ./User/Src/app_task.o
+ .debug_frame   0x000000000000002c       0x3c ./User/Src/bsp_time.o
+ .debug_frame   0x0000000000000068       0x80 ./User/Src/bsp_uart0.o
+ .debug_frame   0x00000000000000e8       0x84 ./User/Src/bsp_uart1.o
+ .debug_frame   0x000000000000016c      0x13c ./User/Src/drv_dwin.o
+ .debug_frame   0x00000000000002a8       0x9c ./User/Src/drv_led.o
+ .debug_frame   0x0000000000000344       0x88 ./User/Src/drv_pwm.o
+ .debug_frame   0x00000000000003cc       0x50 ./User/Src/drv_switch.o
+ .debug_frame   0x000000000000041c       0x6c ./User/Src/drv_touch.o
+ .debug_frame   0x0000000000000488       0x28 ./User/Src/main.o
+ .debug_frame   0x00000000000004b0       0x70 ./StdPeriphDriver/CH59x_gpio.o
+ .debug_frame   0x0000000000000520       0x60 ./StdPeriphDriver/CH59x_pwm.o
+ .debug_frame   0x0000000000000580      0x14c ./StdPeriphDriver/CH59x_sys.o
+ .debug_frame   0x00000000000006cc       0x60 ./StdPeriphDriver/CH59x_timer1.o
+ .debug_frame   0x000000000000072c       0x9c ./StdPeriphDriver/CH59x_uart0.o
+ .debug_frame   0x00000000000007c8       0x9c ./StdPeriphDriver/CH59x_uart1.o
+ .debug_frame   0x0000000000000864       0x48 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-sprintf.o)
+ .debug_frame   0x00000000000008ac       0x20 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-strlen.o)
+ .debug_frame   0x00000000000008cc       0xe0 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-svfprintf.o)
+ .debug_frame   0x00000000000009ac       0x8c d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-vfprintf_i.o)
+ .debug_frame   0x0000000000000a38       0x20 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-memchr.o)
+ .debug_frame   0x0000000000000a58       0x20 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-memcpy.o)
+ .debug_frame   0x0000000000000a78       0x20 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-memmove.o)
+ .debug_frame   0x0000000000000a98       0x40 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-freer.o)
+ .debug_frame   0x0000000000000ad8       0x40 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-mallocr.o)
+ .debug_frame   0x0000000000000b18       0x40 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-reallocr.o)
+ .debug_frame   0x0000000000000b58       0x30 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-sbrkr.o)
+ .debug_frame   0x0000000000000b88       0x30 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-mlock.o)
+ .debug_frame   0x0000000000000bb8       0x20 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-nano-msizer.o)
+ .debug_frame   0x0000000000000bd8       0x70 d:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-reent.o)
+
+.debug_loc      0x0000000000000000     0x192c
+ .debug_loc     0x0000000000000000       0x14 ./User/Src/bsp_time.o
+ .debug_loc     0x0000000000000014       0xec ./User/Src/bsp_uart0.o
+ .debug_loc     0x0000000000000100      0x139 ./User/Src/bsp_uart1.o
+ .debug_loc     0x0000000000000239      0x2bc ./User/Src/drv_dwin.o
+ .debug_loc     0x00000000000004f5       0x7d ./User/Src/drv_led.o
+ .debug_loc     0x0000000000000572      0x408 ./User/Src/drv_pwm.o
+ .debug_loc     0x000000000000097a      0x11c ./User/Src/drv_touch.o
+ .debug_loc     0x0000000000000a96       0x13 ./User/Src/main.o
+ .debug_loc     0x0000000000000aa9      0x361 ./StdPeriphDriver/CH59x_gpio.o
+ .debug_loc     0x0000000000000e0a      0x26e ./StdPeriphDriver/CH59x_pwm.o
+ .debug_loc     0x0000000000001078      0x456 ./StdPeriphDriver/CH59x_sys.o
+ .debug_loc     0x00000000000014ce       0x84 ./StdPeriphDriver/CH59x_timer1.o
+ .debug_loc     0x0000000000001552      0x1ed ./StdPeriphDriver/CH59x_uart0.o
+ .debug_loc     0x000000000000173f      0x1ed ./StdPeriphDriver/CH59x_uart1.o
