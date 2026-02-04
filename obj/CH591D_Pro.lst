@@ -29,15 +29,15 @@ Idx Name            Size      VMA       LMA       File off  Algn  Flags
   7 .data           00000088  20000858  00002bb8  00005858  2**2  CONTENTS, ALLOC, LOAD, DATA
   8 .bss            000001b4  200008e0  00002c40  000058e0  2**2  ALLOC
   9 .stack          00000200  20006600  20006600  00006600  2**0  ALLOC
- 10 .debug_info     0000f574  00000000  00000000  000058e0  2**0  CONTENTS, READONLY, DEBUGGING
- 11 .debug_abbrev   00002d3b  00000000  00000000  00014e54  2**0  CONTENTS, READONLY, DEBUGGING
- 12 .debug_aranges  00000450  00000000  00000000  00017b90  2**3  CONTENTS, READONLY, DEBUGGING
- 13 .debug_ranges   000005e8  00000000  00000000  00017fe0  2**3  CONTENTS, READONLY, DEBUGGING
- 14 .debug_line     000071f7  00000000  00000000  000185c8  2**0  CONTENTS, READONLY, DEBUGGING
- 15 .debug_str      000018c6  00000000  00000000  0001f7bf  2**0  CONTENTS, READONLY, DEBUGGING
- 16 .comment        00000033  00000000  00000000  00021085  2**0  CONTENTS, READONLY
- 17 .debug_frame    00000c48  00000000  00000000  000210b8  2**2  CONTENTS, READONLY, DEBUGGING
- 18 .debug_loc      0000192c  00000000  00000000  00021d00  2**0  CONTENTS, READONLY, DEBUGGING
+ 10 .debug_info     0000f59f  00000000  00000000  000058e0  2**0  CONTENTS, READONLY, DEBUGGING
+ 11 .debug_abbrev   00002d49  00000000  00000000  00014e7f  2**0  CONTENTS, READONLY, DEBUGGING
+ 12 .debug_aranges  00000450  00000000  00000000  00017bc8  2**3  CONTENTS, READONLY, DEBUGGING
+ 13 .debug_ranges   000005e8  00000000  00000000  00018018  2**3  CONTENTS, READONLY, DEBUGGING
+ 14 .debug_line     0000720a  00000000  00000000  00018600  2**0  CONTENTS, READONLY, DEBUGGING
+ 15 .debug_str      000018c6  00000000  00000000  0001f80a  2**0  CONTENTS, READONLY, DEBUGGING
+ 16 .comment        00000033  00000000  00000000  000210d0  2**0  CONTENTS, READONLY
+ 17 .debug_frame    00000c48  00000000  00000000  00021104  2**2  CONTENTS, READONLY, DEBUGGING
+ 18 .debug_loc      0000192c  00000000  00000000  00021d4c  2**0  CONTENTS, READONLY, DEBUGGING
 SYMBOL TABLE:
 00000000 l    d  .init	00000000 .init
 00000004 l    d  .highcodelalign	00000000 .highcodelalign
@@ -438,8 +438,8 @@ d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_time.c:45
 
 200000e8 <UART1_IRQHandler>:
 UART1_IRQHandler():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:75
-/* ================== IRQ：UART1（按官方方式取flag） ================== */
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:198
+ */
 __INTERRUPT
 __HIGH_CODE
 void UART1_IRQHandler(void)
@@ -454,81 +454,81 @@ void UART1_IRQHandler(void)
 200000fa:	00e78563          	beq	a5,a4,20000104 <UART1_IRQHandler+0x1c>
 200000fe:	4711                	li	a4,4
 20000100:	00e79f63          	bne	a5,a4,2000011e <UART1_IRQHandler+0x36>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:83
-            (void)UART1_GetLinSTA();
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:208
             break;
 
         case UART_II_RECV_RDY:
         case UART_II_RECV_TOUT:
+            /* FIFO 里有多少字节就搬多少字节到 ring */
             while (R8_UART1_RFC)
 20000104:	40003637          	lui	a2,0x40003
 u1_rx_push():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:13
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:47
     uint16_t nw = (uint16_t)((u1_rx_w + 1u) & (U1_RX_RING_SZ - 1u));
 20000108:	81e18593          	addi	a1,gp,-2018 # 200008ee <u1_rx_w>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:14
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:48
     if (nw == u1_rx_r)
 2000010c:	81c18513          	addi	a0,gp,-2020 # 200008ec <u1_rx_r>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:19
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:54
     u1_rx_ring[u1_rx_w] = b;
 20000110:	86c18813          	addi	a6,gp,-1940 # 2000093c <u1_rx_ring>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:16
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:51
         u1_overflow++;
 20000114:	81818893          	addi	a7,gp,-2024 # 200008e8 <u1_overflow>
 20000118:	a03d                	j	20000146 <UART1_IRQHandler+0x5e>
 UART1_IRQHandler():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:78
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:202
             (void)UART1_GetLinSTA();
 2000011a:	40574783          	lbu	a5,1029(a4)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:92
-            break;
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:218
 
         default:
+            /* 其他中断源：忽略 */
             break;
     }
 }
 2000011e:	30200073          	mret
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:85
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:210
                 u1_rx_push(UART1_RecvByte());
 20000122:	40864683          	lbu	a3,1032(a2) # 40003408 <_eusrstack+0x1fffcc08>
 u1_rx_push():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:13
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:47
     uint16_t nw = (uint16_t)((u1_rx_w + 1u) & (U1_RX_RING_SZ - 1u));
 20000126:	0005d783          	lhu	a5,0(a1)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:14
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:48
     if (nw == u1_rx_r)
 2000012a:	00055703          	lhu	a4,0(a0)
 UART1_IRQHandler():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:85
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:210
                 u1_rx_push(UART1_RecvByte());
 2000012e:	0ff6f693          	andi	a3,a3,255
 u1_rx_push():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:13
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:47
     uint16_t nw = (uint16_t)((u1_rx_w + 1u) & (U1_RX_RING_SZ - 1u));
 20000132:	0785                	addi	a5,a5,1
 20000134:	0ff7f793          	andi	a5,a5,255
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:14
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:48
     if (nw == u1_rx_r)
 20000138:	00e79d63          	bne	a5,a4,20000152 <UART1_IRQHandler+0x6a>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:16
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:51
         u1_overflow++;
 2000013c:	0008a783          	lw	a5,0(a7)
 20000140:	0785                	addi	a5,a5,1
 20000142:	80f1ac23          	sw	a5,-2024(gp) # 200008e8 <u1_overflow>
 UART1_IRQHandler():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:83
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:208
             while (R8_UART1_RFC)
 20000146:	40a64783          	lbu	a5,1034(a2)
 2000014a:	0ff7f793          	andi	a5,a5,255
 2000014e:	fbf1                	bnez	a5,20000122 <UART1_IRQHandler+0x3a>
 20000150:	b7f9                	j	2000011e <UART1_IRQHandler+0x36>
 u1_rx_push():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:19
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:54
     u1_rx_ring[u1_rx_w] = b;
 20000152:	0005d703          	lhu	a4,0(a1)
 20000156:	9742                	add	a4,a4,a6
 20000158:	00d70023          	sb	a3,0(a4)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:20
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:55
     u1_rx_w = nw;
 2000015c:	80f19f23          	sh	a5,-2018(gp) # 200008ee <u1_rx_w>
 20000160:	b7dd                	j	20000146 <UART1_IRQHandler+0x5e>
@@ -1707,75 +1707,83 @@ d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_time.c:16
 
 0000095c <UART0_Init>:
 UART0_Init():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart0.c:8
-#include "CH59x_common.h"
-#include <string.h>
-
-void UART0_Init(void)
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart0.c:28
+ * @return  none
+ *********************************************************************/
+void UART0_Init (void)
 {
-    GPIOB_SetBits(bTXD0);
+    /* TXD0 默认拉高（空闲态） */
+    GPIOB_SetBits (bTXD0);
      95c:	40001737          	lui	a4,0x40001
      960:	0c872783          	lw	a5,200(a4) # 400010c8 <_eusrstack+0x1fffa8c8>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart0.c:7
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart0.c:26
 {
      964:	1141                	addi	sp,sp,-16
      966:	c606                	sw	ra,12(sp)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart0.c:8
-    GPIOB_SetBits(bTXD0);
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart0.c:28
+    GPIOB_SetBits (bTXD0);
      968:	0807e793          	ori	a5,a5,128
      96c:	0cf72423          	sw	a5,200(a4)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart0.c:9
-    GPIOB_ModeCfg(bTXD0, GPIO_ModeOut_PP_5mA);  // PB7 TXD0
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart0.c:31
+
+    /* PB7 配置为推挽输出，5mA 驱动能力 */
+    GPIOB_ModeCfg (bTXD0, GPIO_ModeOut_PP_5mA);  // PB7 TXD0
      970:	458d                	li	a1,3
      972:	08000513          	li	a0,128
      976:	529000ef          	jal	ra,169e <GPIOB_ModeCfg>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart0.c:12
-    // GPIOB_ModeCfg(bRXD0,GPIO_ModeIN_PU);
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart0.c:38
+    /* RX 未使用（如需接收，可取消注释并配置 bRXD0） */
+    // GPIOB_ModeCfg(bRXD0, GPIO_ModeIN_PU);
+
+    /* 使用官方库的 UART0 默认初始化 */
     UART0_DefInit();
 }
      97a:	40b2                	lw	ra,12(sp)
      97c:	0141                	addi	sp,sp,16
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart0.c:11
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart0.c:37
     UART0_DefInit();
      97e:	6fd0006f          	j	187a <UART0_DefInit>
 
 00000982 <U0_PrintStr>:
 U0_PrintStr():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart0.c:15
-
-void U0_PrintStr(const char *s)
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart0.c:59
+ * @param   s   - 以 '\\0' 结尾的字符串指针
+ *
+ * @return  none
+ *********************************************************************/
+void U0_PrintStr (const char *s)
 {
      982:	1141                	addi	sp,sp,-16
      984:	c422                	sw	s0,8(sp)
      986:	c606                	sw	ra,12(sp)
      988:	842a                	mv	s0,a0
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart0.c:16
-    UART0_SendString((uint8_t *)s, (uint16_t)strlen(s));
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart0.c:60
+    UART0_SendString ((uint8_t *)s, (uint16_t)strlen (s));
      98a:	434010ef          	jal	ra,1dbe <strlen>
      98e:	01051593          	slli	a1,a0,0x10
      992:	8522                	mv	a0,s0
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart0.c:17
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart0.c:61
 }
      994:	4422                	lw	s0,8(sp)
      996:	40b2                	lw	ra,12(sp)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart0.c:16
-    UART0_SendString((uint8_t *)s, (uint16_t)strlen(s));
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart0.c:60
+    UART0_SendString ((uint8_t *)s, (uint16_t)strlen (s));
      998:	81c1                	srli	a1,a1,0x10
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart0.c:17
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart0.c:61
 }
      99a:	0141                	addi	sp,sp,16
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart0.c:16
-    UART0_SendString((uint8_t *)s, (uint16_t)strlen(s));
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart0.c:60
+    UART0_SendString ((uint8_t *)s, (uint16_t)strlen (s));
      99c:	7110006f          	j	18ac <UART0_SendString>
 
 000009a0 <U0_PrintHexBuf>:
 U0_PrintHexBuf():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart0.c:30
-    out[2] = ' ';
-    UART0_SendString(out, 3);
-}
-
-void U0_PrintHexBuf(const uint8_t *buf, uint16_t len)
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart0.c:116
+ * @param   len - 缓冲区长度（字节）
+ *
+ * @return  none
+ *********************************************************************/
+void U0_PrintHexBuf (const uint8_t *buf, uint16_t len)
 {
      9a0:	7179                	addi	sp,sp,-48
      9a2:	d422                	sw	s0,40(sp)
@@ -1786,24 +1794,27 @@ void U0_PrintHexBuf(const uint8_t *buf, uint16_t len)
      9ac:	d606                	sw	ra,44(sp)
      9ae:	89aa                	mv	s3,a0
      9b0:	892e                	mv	s2,a1
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart0.c:31
-    for (uint16_t i = 0; i < len; i++) U0_PrintHex8(buf[i]);
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart0.c:117
+    for (uint16_t i = 0; i < len; i++)
      9b2:	4401                	li	s0,0
 U0_PrintHex8():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart0.c:23
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart0.c:83
     out[0] = hex[b >> 4];
      9b4:	00002497          	auipc	s1,0x2
      9b8:	e4c48493          	addi	s1,s1,-436 # 2800 <hex.3904>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart0.c:25
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart0.c:87
     out[2] = ' ';
      9bc:	02000a13          	li	s4,32
 U0_PrintHexBuf():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart0.c:31 (discriminator 1)
-    for (uint16_t i = 0; i < len; i++) U0_PrintHex8(buf[i]);
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart0.c:117 (discriminator 1)
+    for (uint16_t i = 0; i < len; i++)
      9c0:	01041793          	slli	a5,s0,0x10
      9c4:	83c1                	srli	a5,a5,0x10
      9c6:	0127ea63          	bltu	a5,s2,9da <U0_PrintHexBuf+0x3a>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart0.c:32
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart0.c:121
+    {
+        U0_PrintHex8 (buf[i]);
+    }
 }
      9ca:	50b2                	lw	ra,44(sp)
      9cc:	5422                	lw	s0,40(sp)
@@ -1813,120 +1824,120 @@ d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart0.c:32
      9d4:	4a62                	lw	s4,24(sp)
      9d6:	6145                	addi	sp,sp,48
      9d8:	8082                	ret
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart0.c:31 (discriminator 3)
-    for (uint16_t i = 0; i < len; i++) U0_PrintHex8(buf[i]);
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart0.c:119 (discriminator 3)
+        U0_PrintHex8 (buf[i]);
      9da:	008987b3          	add	a5,s3,s0
      9de:	0007c783          	lbu	a5,0(a5)
 U0_PrintHex8():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart0.c:26 (discriminator 3)
-    UART0_SendString(out, 3);
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart0.c:89 (discriminator 3)
+    UART0_SendString (out, 3);
      9e2:	458d                	li	a1,3
      9e4:	0068                	addi	a0,sp,12
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart0.c:23 (discriminator 3)
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart0.c:83 (discriminator 3)
     out[0] = hex[b >> 4];
      9e6:	0047d713          	srli	a4,a5,0x4
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart0.c:24 (discriminator 3)
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart0.c:85 (discriminator 3)
     out[1] = hex[b & 0x0F];
      9ea:	8bbd                	andi	a5,a5,15
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart0.c:23 (discriminator 3)
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart0.c:83 (discriminator 3)
     out[0] = hex[b >> 4];
      9ec:	9726                	add	a4,a4,s1
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart0.c:24 (discriminator 3)
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart0.c:85 (discriminator 3)
     out[1] = hex[b & 0x0F];
      9ee:	97a6                	add	a5,a5,s1
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart0.c:23 (discriminator 3)
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart0.c:83 (discriminator 3)
     out[0] = hex[b >> 4];
      9f0:	00074703          	lbu	a4,0(a4)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart0.c:24 (discriminator 3)
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart0.c:85 (discriminator 3)
     out[1] = hex[b & 0x0F];
      9f4:	0007c783          	lbu	a5,0(a5)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart0.c:25 (discriminator 3)
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart0.c:87 (discriminator 3)
     out[2] = ' ';
      9f8:	01410723          	sb	s4,14(sp)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart0.c:23 (discriminator 3)
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart0.c:83 (discriminator 3)
     out[0] = hex[b >> 4];
      9fc:	00e10623          	sb	a4,12(sp)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart0.c:24 (discriminator 3)
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart0.c:85 (discriminator 3)
     out[1] = hex[b & 0x0F];
      a00:	00f106a3          	sb	a5,13(sp)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart0.c:26 (discriminator 3)
-    UART0_SendString(out, 3);
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart0.c:89 (discriminator 3)
+    UART0_SendString (out, 3);
      a04:	0405                	addi	s0,s0,1
      a06:	6a7000ef          	jal	ra,18ac <UART0_SendString>
      a0a:	bf5d                	j	9c0 <U0_PrintHexBuf+0x20>
 
 00000a0c <u1_rx_pop>:
 u1_rx_pop():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:25
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:74
     if (u1_rx_r == u1_rx_w) return 0;
      a0c:	81c1d683          	lhu	a3,-2020(gp) # 200008ec <u1_rx_r>
      a10:	81e1d783          	lhu	a5,-2018(gp) # 200008ee <u1_rx_w>
      a14:	81c18713          	addi	a4,gp,-2020 # 200008ec <u1_rx_r>
      a18:	02f68463          	beq	a3,a5,a40 <u1_rx_pop+0x34>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:26
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:75
     *b = u1_rx_ring[u1_rx_r];
      a1c:	00075683          	lhu	a3,0(a4)
      a20:	86c18793          	addi	a5,gp,-1940 # 2000093c <u1_rx_ring>
      a24:	97b6                	add	a5,a5,a3
      a26:	0007c783          	lbu	a5,0(a5)
      a2a:	00f50023          	sb	a5,0(a0)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:27
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:76
     u1_rx_r = (uint16_t)((u1_rx_r + 1u) & (U1_RX_RING_SZ - 1u));
      a2e:	00075783          	lhu	a5,0(a4)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:28
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:77
     return 1;
      a32:	4505                	li	a0,1
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:27
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:76
     u1_rx_r = (uint16_t)((u1_rx_r + 1u) & (U1_RX_RING_SZ - 1u));
      a34:	0785                	addi	a5,a5,1
      a36:	0ff7f793          	andi	a5,a5,255
      a3a:	80f19e23          	sh	a5,-2020(gp) # 200008ec <u1_rx_r>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:28
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:77
     return 1;
      a3e:	8082                	ret
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:25
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:74
     if (u1_rx_r == u1_rx_w) return 0;
      a40:	4501                	li	a0,0
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:29
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:78
 }
      a42:	8082                	ret
 
 00000a44 <UART1_SendByte_NB>:
 UART1_SendByte_NB():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:34
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:106
     if (R8_UART1_TFC != UART_FIFO_SIZE)
      a44:	400037b7          	lui	a5,0x40003
      a48:	40b7c703          	lbu	a4,1035(a5) # 4000340b <_eusrstack+0x1fffcc0b>
      a4c:	46a1                	li	a3,8
      a4e:	00e68663          	beq	a3,a4,a5a <UART1_SendByte_NB+0x16>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:36
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:108
         R8_UART1_THR = b;
      a52:	40a78423          	sb	a0,1032(a5)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:37
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:109
         return 1;
      a56:	4505                	li	a0,1
      a58:	8082                	ret
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:39
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:111
     return 0;
      a5a:	4501                	li	a0,0
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:40
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:112
 }
      a5c:	8082                	ret
 
 00000a5e <UART1_SendBuf_NB_Progress>:
 UART1_SendBuf_NB_Progress():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:44
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:135
 {
      a5e:	1101                	addi	sp,sp,-32
      a60:	cc22                	sw	s0,24(sp)
      a62:	ca26                	sw	s1,20(sp)
      a64:	ce06                	sw	ra,28(sp)
      a66:	00c504b3          	add	s1,a0,a2
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:45
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:136
     while (offset < len)
      a6a:	8432                	mv	s0,a2
      a6c:	00b46863          	bltu	s0,a1,a7c <UART1_SendBuf_NB_Progress+0x1e>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:52
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:143
 }
      a70:	8522                	mv	a0,s0
      a72:	40f2                	lw	ra,28(sp)
@@ -1934,14 +1945,14 @@ d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:52
      a76:	44d2                	lw	s1,20(sp)
      a78:	6105                	addi	sp,sp,32
      a7a:	8082                	ret
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:47
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:138
         if (!UART1_SendByte_NB(buf[offset]))
      a7c:	0004c503          	lbu	a0,0(s1)
      a80:	c62e                	sw	a1,12(sp)
      a82:	0485                	addi	s1,s1,1
      a84:	37c1                	jal	a44 <UART1_SendByte_NB>
      a86:	d56d                	beqz	a0,a70 <UART1_SendBuf_NB_Progress+0x12>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:49
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:140
         offset++;
      a88:	0405                	addi	s0,s0,1
      a8a:	0ff47413          	andi	s0,s0,255
@@ -1950,50 +1961,50 @@ d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:49
 
 00000a92 <UART1_Init_IRQ_RX>:
 UART1_Init_IRQ_RX():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:57
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:161
     GPIOA_SetBits(bRXD1);
      a92:	400017b7          	lui	a5,0x40001
      a96:	0a87a703          	lw	a4,168(a5) # 400010a8 <_eusrstack+0x1fffa8a8>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:56
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:159
 {
      a9a:	1141                	addi	sp,sp,-16
      a9c:	c606                	sw	ra,12(sp)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:57
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:161
     GPIOA_SetBits(bRXD1);
      a9e:	10076713          	ori	a4,a4,256
      aa2:	0ae7a423          	sw	a4,168(a5)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:58
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:162
     GPIOA_SetBits(bTXD1);
      aa6:	0a87a703          	lw	a4,168(a5)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:59
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:165
     GPIOA_ModeCfg(bRXD1, GPIO_ModeIN_PU);       // RXD1 上拉输入 PA8
      aaa:	4585                	li	a1,1
      aac:	10000513          	li	a0,256
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:58
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:162
     GPIOA_SetBits(bTXD1);
      ab0:	20076713          	ori	a4,a4,512
      ab4:	0ae7a423          	sw	a4,168(a5)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:59
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:165
     GPIOA_ModeCfg(bRXD1, GPIO_ModeIN_PU);       // RXD1 上拉输入 PA8
      ab8:	341000ef          	jal	ra,15f8 <GPIOA_ModeCfg>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:60
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:168
     GPIOA_ModeCfg(bTXD1, GPIO_ModeOut_PP_5mA);  // TXD1 推挽输出 PA9
      abc:	458d                	li	a1,3
      abe:	20000513          	li	a0,512
      ac2:	337000ef          	jal	ra,15f8 <GPIOA_ModeCfg>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:61
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:171
     UART1_DefInit();
      ac6:	63f000ef          	jal	ra,1904 <UART1_DefInit>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:64
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:174
     UART1_ByteTrigCfg(UART_1BYTE_TRIG);
      aca:	4501                	li	a0,0
      acc:	66b000ef          	jal	ra,1936 <UART1_ByteTrigCfg>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:66
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:177
     UART1_INTCfg(ENABLE, RB_IER_RECV_RDY | RB_IER_LINE_STAT);
      ad0:	4595                	li	a1,5
      ad2:	4505                	li	a0,1
      ad4:	67d000ef          	jal	ra,1950 <UART1_INTCfg>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:68
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:181
 }
      ad8:	40b2                	lw	ra,12(sp)
 PFIC_EnableIRQ():
@@ -2002,91 +2013,92 @@ d:/MounterProjects/CH591D_Pro/RVMSIS/core_riscv.h:144
      ade:	08000737          	lui	a4,0x8000
      ae2:	10e7a023          	sw	a4,256(a5) # e000e100 <_eusrstack+0xc0007900>
 UART1_Init_IRQ_RX():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:68
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/bsp_uart1.c:181
      ae6:	0141                	addi	sp,sp,16
      ae8:	8082                	ret
 
 00000aea <OnRampChanged>:
 OnRampChanged():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:162
-}
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:296
 
 static void OnRampChanged(uint16_t vp)
 {
     (void)vp;
+    /* 规范化 0/1，并重置 ramp 计时，使 ramp 从头开始 */
     g_ramp_enable = (g_ramp_enable ? 1 : 0);
      aea:	8541c783          	lbu	a5,-1964(gp) # 20000924 <g_ramp_enable>
      aee:	00f037b3          	snez	a5,a5
      af2:	84f18a23          	sb	a5,-1964(gp) # 20000924 <g_ramp_enable>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:163
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:297
     g_ramp_elapsed_ms = 0;
      af6:	8401a823          	sw	zero,-1968(gp) # 20000920 <g_ramp_elapsed_ms>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:164
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:298
     g_pwm_dirty = 1;
      afa:	4785                	li	a5,1
      afc:	20000717          	auipc	a4,0x20000
      b00:	dcf70ba3          	sb	a5,-553(a4) # 200008d3 <g_pwm_dirty>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:165
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:299
 }
      b04:	8082                	ret
 
 00000b06 <OnParamChanged>:
 OnParamChanged():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:170
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:305
 
 static void OnParamChanged(uint16_t vp)
 {
     (void)vp;
+    /* 任意参数变更：让主循环重新计算 PWM 输出 */
     g_pwm_dirty = 1;
      b06:	4785                	li	a5,1
      b08:	20000717          	auipc	a4,0x20000
      b0c:	dcf705a3          	sb	a5,-565(a4) # 200008d3 <g_pwm_dirty>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:171
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:306
 }
      b10:	8082                	ret
 
 00000b12 <OnLockChanged>:
 OnLockChanged():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:191
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:326
+
 static void OnLockChanged(uint16_t vp)
 {
     (void)vp;
-
-    // g_lock_sw 已被 VP_ApplyWrite 写入了（0/1）
+    /* 锁屏开关变化：发起 Touch 锁/解锁流程（异步状态机在 drv_touch 内执行） */
     Touch_RequestLock(g_lock_sw);
      b12:	8381c503          	lbu	a0,-1992(gp) # 20000908 <g_lock_sw>
      b16:	0ff0006f          	j	1414 <Touch_RequestLock>
 
 00000b1a <OnSwitchChanged>:
 OnSwitchChanged():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:183
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:319
     Apply_SwitchPins_AndPrint();
      b1a:	7de0006f          	j	12f8 <Apply_SwitchPins_AndPrint>
 
 00000b1e <OnFreqChanged>:
 OnFreqChanged():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:153
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:285
 {
      b1e:	1141                	addi	sp,sp,-16
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:155
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:288
     PWM_SetFreq_kHz(pwm_freq_khz);
      b20:	20000517          	auipc	a0,0x20000
      b24:	db455503          	lhu	a0,-588(a0) # 200008d4 <pwm_freq_khz>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:153
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:285
 {
      b28:	c606                	sw	ra,12(sp)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:155
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:288
     PWM_SetFreq_kHz(pwm_freq_khz);
      b2a:	23d1                	jal	10ee <PWM_SetFreq_kHz>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:157
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:290
 }
      b2c:	40b2                	lw	ra,12(sp)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:156
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:289
     g_pwm_dirty = 1;
      b2e:	4785                	li	a5,1
      b30:	20000717          	auipc	a4,0x20000
      b34:	daf701a3          	sb	a5,-605(a4) # 200008d3 <g_pwm_dirty>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:157
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:290
 }
      b38:	0141                	addi	sp,sp,16
      b3a:	8082                	ret
@@ -2100,58 +2112,62 @@ OnLaserChanged():
 
 00000b48 <DWIN_UpdateOneVP_Blocking>:
 DWIN_BuildWrite16():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:35
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:75
     out8[0] = 0x5A;
      b48:	8205a7b7          	lui	a5,0x8205a
 DWIN_UpdateOneVP_Blocking():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:433
-#endif
-#endif
-}
-
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:661
+ * @param   vp   - VP 地址
+ * @param   val  - 写入值
+ * @return  none
+ *********************************************************************/
 static void DWIN_UpdateOneVP_Blocking(uint16_t vp, uint16_t val)
 {
      b4c:	1101                	addi	sp,sp,-32
 DWIN_BuildWrite16():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:35
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:75
     out8[0] = 0x5A;
      b4e:	55a78793          	addi	a5,a5,1370 # 8205a55a <_eusrstack+0x62053d5a>
      b52:	c43e                	sw	a5,8(sp)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:39
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:79
     out8[4] = (uint8_t)(addr >> 8);
      b54:	00851793          	slli	a5,a0,0x8
      b58:	8121                	srli	a0,a0,0x8
      b5a:	8d5d                	or	a0,a0,a5
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:41
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:81
     out8[6] = (uint8_t)(value >> 8);
      b5c:	00859793          	slli	a5,a1,0x8
      b60:	81a1                	srli	a1,a1,0x8
      b62:	8ddd                	or	a1,a1,a5
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:39
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:79
     out8[4] = (uint8_t)(addr >> 8);
      b64:	00a11623          	sh	a0,12(sp)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:41
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:81
     out8[6] = (uint8_t)(value >> 8);
      b68:	00b11723          	sh	a1,14(sp)
 DWIN_UpdateOneVP_Blocking():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:436
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:666
     uint8_t fr[8];
     DWIN_BuildWrite16(vp, val, fr);
+
+    /* UART1：发给屏幕 */
     UART1_SendString(fr, 8);
      b6c:	0028                	addi	a0,sp,8
      b6e:	45a1                	li	a1,8
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:433
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:661
 {
      b70:	ce06                	sw	ra,28(sp)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:436
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:666
     UART1_SendString(fr, 8);
      b72:	609000ef          	jal	ra,197a <UART1_SendString>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:437
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:669
+
+    /* UART0：镜像打印（等价“抓包输出”） */
     UART0_SendString(fr, 8);
      b76:	0028                	addi	a0,sp,8
      b78:	45a1                	li	a1,8
      b7a:	533000ef          	jal	ra,18ac <UART0_SendString>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:438
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:670
 }
      b7e:	40f2                	lw	ra,28(sp)
      b80:	6105                	addi	sp,sp,32
@@ -2159,42 +2175,44 @@ d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:438
 
 00000b84 <DWIN_FlushIfNeeded>:
 DWIN_FlushIfNeeded():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:54
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:115
 {
      b84:	1101                	addi	sp,sp,-32
      b86:	ce06                	sw	ra,28(sp)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:56
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:117
     if (g_dwin_flush_pending)
      b88:	82c1c783          	lbu	a5,-2004(gp) # 200008fc <g_dwin_flush_pending>
      b8c:	c78d                	beqz	a5,bb6 <DWIN_FlushIfNeeded+0x32>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:87
-    g_dwin_flush_sent = UART1_SendBuf_NB_Progress((const uint8_t *)g_dwin_flush_buf, 8, g_dwin_flush_sent);
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:157
+        UART1_SendBuf_NB_Progress((const uint8_t *)g_dwin_flush_buf, 8, g_dwin_flush_sent);
      b8e:	82d1c603          	lbu	a2,-2003(gp) # 200008fd <g_dwin_flush_sent>
      b92:	45a1                	li	a1,8
      b94:	82418513          	addi	a0,gp,-2012 # 200008f4 <g_dwin_flush_buf>
      b98:	35d9                	jal	a5e <UART1_SendBuf_NB_Progress>
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:156
+    g_dwin_flush_sent =
      b9a:	82a186a3          	sb	a0,-2003(gp) # 200008fd <g_dwin_flush_sent>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:88
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:159
     if (g_dwin_flush_sent >= 8)
      b9e:	82d1c703          	lbu	a4,-2003(gp) # 200008fd <g_dwin_flush_sent>
      ba2:	479d                	li	a5,7
      ba4:	00e7f663          	bgeu	a5,a4,bb0 <DWIN_FlushIfNeeded+0x2c>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:90
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:161
         g_dwin_flush_pending = 0;
      ba8:	82018623          	sb	zero,-2004(gp) # 200008fc <g_dwin_flush_pending>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:91
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:162
         g_dwin_flush_sent = 0;
      bac:	820186a3          	sb	zero,-2003(gp) # 200008fd <g_dwin_flush_sent>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:93
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:164
 }
      bb0:	40f2                	lw	ra,28(sp)
      bb2:	6105                	addi	sp,sp,32
      bb4:	8082                	ret
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:67
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:131
     if (!g_dwin_need_flush) return;
      bb6:	8321c783          	lbu	a5,-1998(gp) # 20000902 <g_dwin_need_flush>
      bba:	dbfd                	beqz	a5,bb0 <DWIN_FlushIfNeeded+0x2c>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:68
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:134
     if ((uint32_t)(g_ms - g_last_flush_ms) < DWIN_FLUSH_MIN_INTERVAL_MS) return;
      bbc:	81418713          	addi	a4,gp,-2028 # 200008e4 <g_ms>
      bc0:	83418693          	addi	a3,gp,-1996 # 20000904 <g_last_flush_ms>
@@ -2203,75 +2221,75 @@ d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:68
      bc8:	8f95                	sub	a5,a5,a3
      bca:	03100693          	li	a3,49
      bce:	fef6f1e3          	bgeu	a3,a5,bb0 <DWIN_FlushIfNeeded+0x2c>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:70
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:136
     g_dwin_need_flush = 0;
      bd2:	82018923          	sb	zero,-1998(gp) # 20000902 <g_dwin_need_flush>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:71
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:137
     g_last_flush_ms = g_ms;
      bd6:	431c                	lw	a5,0(a4)
 DWIN_BuildWrite16():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:35
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:75
     out8[0] = 0x5A;
      bd8:	8205a6b7          	lui	a3,0x8205a
      bdc:	55a68693          	addi	a3,a3,1370 # 8205a55a <_eusrstack+0x62053d5a>
 DWIN_FlushIfNeeded():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:71
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:137
     g_last_flush_ms = g_ms;
      be0:	82f1aa23          	sw	a5,-1996(gp) # 20000904 <g_last_flush_ms>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:74
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:141
     DWIN_BuildWrite16(g_dwin_flush_vp, g_dwin_flush_val, tmp);
      be4:	8301d703          	lhu	a4,-2000(gp) # 20000900 <g_dwin_flush_vp>
 DWIN_BuildWrite16():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:35
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:75
     out8[0] = 0x5A;
      be8:	c436                	sw	a3,8(sp)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:39
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:79
     out8[4] = (uint8_t)(addr >> 8);
      bea:	00871693          	slli	a3,a4,0x8
      bee:	8321                	srli	a4,a4,0x8
      bf0:	8f55                	or	a4,a4,a3
 DWIN_FlushIfNeeded():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:74
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:141
     DWIN_BuildWrite16(g_dwin_flush_vp, g_dwin_flush_val, tmp);
      bf2:	82e1d783          	lhu	a5,-2002(gp) # 200008fe <g_dwin_flush_val>
 DWIN_BuildWrite16():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:39
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:79
     out8[4] = (uint8_t)(addr >> 8);
      bf6:	00e11623          	sh	a4,12(sp)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:41
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:81
     out8[6] = (uint8_t)(value >> 8);
      bfa:	00879713          	slli	a4,a5,0x8
      bfe:	83a1                	srli	a5,a5,0x8
      c00:	8fd9                	or	a5,a5,a4
 DWIN_FlushIfNeeded():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:77
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:145
     U0_PrintStr("[TXF] ");
      c02:	00002517          	auipc	a0,0x2
      c06:	c1250513          	addi	a0,a0,-1006 # 2814 <hex.3904+0x14>
 DWIN_BuildWrite16():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:41
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:81
     out8[6] = (uint8_t)(value >> 8);
      c0a:	00f11723          	sh	a5,14(sp)
 DWIN_FlushIfNeeded():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:77
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:145
     U0_PrintStr("[TXF] ");
      c0e:	3b95                	jal	982 <U0_PrintStr>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:78
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:146
     U0_PrintHexBuf(tmp, 8);
      c10:	45a1                	li	a1,8
      c12:	0028                	addi	a0,sp,8
      c14:	3371                	jal	9a0 <U0_PrintHexBuf>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:79
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:147
     U0_PrintStr("\r\n");
      c16:	00002517          	auipc	a0,0x2
      c1a:	c1a50513          	addi	a0,a0,-998 # 2830 <hex.3904+0x30>
      c1e:	3395                	jal	982 <U0_PrintStr>
      c20:	4781                	li	a5,0
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:82
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:151
     for (uint8_t i = 0; i < 8; i++) g_dwin_flush_buf[i] = tmp[i];
      c22:	82418593          	addi	a1,gp,-2012 # 200008f4 <g_dwin_flush_buf>
      c26:	4721                	li	a4,8
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:82 (discriminator 3)
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:151 (discriminator 3)
      c28:	0034                	addi	a3,sp,8
      c2a:	96be                	add	a3,a3,a5
      c2c:	0006c603          	lbu	a2,0(a3)
@@ -2279,10 +2297,10 @@ d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:82 (discriminator 3)
      c34:	0785                	addi	a5,a5,1
      c36:	00c68023          	sb	a2,0(a3)
      c3a:	fee797e3          	bne	a5,a4,c28 <DWIN_FlushIfNeeded+0xa4>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:83
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:152
     g_dwin_flush_sent = 0;
      c3e:	820186a3          	sb	zero,-2003(gp) # 200008fd <g_dwin_flush_sent>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:84
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:153
     g_dwin_flush_pending = 1;
      c42:	4785                	li	a5,1
      c44:	82f18623          	sb	a5,-2004(gp) # 200008fc <g_dwin_flush_pending>
@@ -2290,111 +2308,111 @@ d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:84
 
 00000c4a <DWIN_BuildTouchCtl>:
 DWIN_BuildTouchCtl():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:102
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:201
     out14[1] = 0xA5;
      c4a:	fa500793          	li	a5,-91
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:103
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:202
     out14[2] = 0x0B;  // payload=11
      c4e:	48ad                	li	a7,11
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:102
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:201
     out14[1] = 0xA5;
      c50:	00f700a3          	sb	a5,1(a4)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:103
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:202
     out14[2] = 0x0B;  // payload=11
      c54:	01170123          	sb	a7,2(a4)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:109
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:208
     out14[7] = 0xA5;
      c58:	00f703a3          	sb	a5,7(a4)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:104
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:203
     out14[3] = 0x82;  // write
      c5c:	f8200893          	li	a7,-126
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:111
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:210
     out14[8] = (uint8_t)(page >> 8);
      c60:	00855793          	srli	a5,a0,0x8
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:101
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:200
     out14[0] = 0x5A;
      c64:	05a00813          	li	a6,90
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:104
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:203
     out14[3] = 0x82;  // write
      c68:	011701a3          	sb	a7,3(a4)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:111
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:210
     out14[8] = (uint8_t)(page >> 8);
      c6c:	00f70423          	sb	a5,8(a4)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:106
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:205
     out14[5] = 0xB0;
      c70:	fb000893          	li	a7,-80
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:116
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:215
     out14[12] = (uint8_t)(enable01 >> 8);  // 0000=关 0001=开
      c74:	0086d793          	srli	a5,a3,0x8
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:101
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:200
     out14[0] = 0x5A;
      c78:	01070023          	sb	a6,0(a4)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:105
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:204
     out14[4] = 0x00;
      c7c:	00070223          	sb	zero,4(a4)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:106
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:205
     out14[5] = 0xB0;
      c80:	011702a3          	sb	a7,5(a4)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:108
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:207
     out14[6] = 0x5A;  // start token
      c84:	01070323          	sb	a6,6(a4)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:112
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:211
     out14[9] = (uint8_t)(page & 0xFF);
      c88:	00a704a3          	sb	a0,9(a4)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:114
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:213
     out14[10] = order;                     // 顺序号
      c8c:	00b70523          	sb	a1,10(a4)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:115
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:214
     out14[11] = keycode;                   // 功能键码
      c90:	00c705a3          	sb	a2,11(a4)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:116
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:215
     out14[12] = (uint8_t)(enable01 >> 8);  // 0000=关 0001=开
      c94:	00f70623          	sb	a5,12(a4)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:117
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:216
     out14[13] = (uint8_t)(enable01 & 0xFF);
      c98:	00d706a3          	sb	a3,13(a4)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:118
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:217
 }
      c9c:	8082                	ret
 
 00000c9e <DWIN_BuildReadB0>:
 DWIN_BuildReadB0():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:123
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:238
     out7[0] = 0x5A;
      c9e:	05a00793          	li	a5,90
      ca2:	00f50023          	sb	a5,0(a0)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:124
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:239
     out7[1] = 0xA5;
      ca6:	fa500793          	li	a5,-91
      caa:	00f500a3          	sb	a5,1(a0)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:125
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:240
     out7[2] = 0x04;
      cae:	4791                	li	a5,4
      cb0:	00f50123          	sb	a5,2(a0)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:126
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:241
     out7[3] = 0x83;
      cb4:	f8300793          	li	a5,-125
      cb8:	00f501a3          	sb	a5,3(a0)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:128
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:243
     out7[5] = 0xB0;
      cbc:	fb000793          	li	a5,-80
      cc0:	00f502a3          	sb	a5,5(a0)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:129
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:244
     out7[6] = 0x01;
      cc4:	4785                	li	a5,1
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:127
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:242
     out7[4] = 0x00;
      cc6:	00050223          	sb	zero,4(a0)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:129
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:244
     out7[6] = 0x01;
      cca:	00f50323          	sb	a5,6(a0)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:131
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:246
 }
      cce:	8082                	ret
 
 00000cd0 <DWIN_RX_FromRingAndApply>:
 DWIN_RX_FromRingAndApply():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:262
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:443
 {
      cd0:	7179                	addi	sp,sp,-48
      cd2:	d422                	sw	s0,40(sp)
@@ -2406,27 +2424,27 @@ d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:262
      cde:	d606                	sw	ra,44(sp)
      ce0:	c85a                	sw	s6,16(sp)
      ce2:	4905                	li	s2,1
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:297
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:481
                 if (b == 0xA5)
      ce4:	0a500a13          	li	s4,165
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:302
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:486
                 else if (b == 0x5A)
      ce8:	05a00993          	li	s3,90
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:299
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:483
                     buf[idx++] = b;
      cec:	96c18413          	addi	s0,gp,-1684 # 20000a3c <buf.4051>
      cf0:	fa500a93          	li	s5,-91
 VP_ApplyWrite():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:232
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:394
     for (uint16_t i = 0; i < n; i++)
      cf4:	44d1                	li	s1,20
 DWIN_RX_FromRingAndApply():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:283
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:465
     while (u1_rx_pop(&b))
      cf6:	00f10513          	addi	a0,sp,15
      cfa:	3b09                	jal	a0c <u1_rx_pop>
      cfc:	e919                	bnez	a0,d12 <DWIN_RX_FromRingAndApply+0x42>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:402
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:608
 }
      cfe:	50b2                	lw	ra,44(sp)
      d00:	5422                	lw	s0,40(sp)
@@ -2438,7 +2456,7 @@ d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:402
      d0c:	4b42                	lw	s6,16(sp)
      d0e:	6145                	addi	sp,sp,48
      d10:	8082                	ret
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:285
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:467
         switch (state)
      d12:	83d1cb03          	lbu	s6,-1987(gp) # 2000090d <state.4050>
      d16:	032b0d63          	beq	s6,s2,d50 <DWIN_RX_FromRingAndApply+0x80>
@@ -2447,81 +2465,81 @@ d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:285
      d20:	04fb0c63          	beq	s6,a5,d78 <DWIN_RX_FromRingAndApply+0xa8>
      d24:	478d                	li	a5,3
      d26:	08fb0163          	beq	s6,a5,da8 <DWIN_RX_FromRingAndApply+0xd8>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:397
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:603
                 state = S_WAIT_5A;
      d2a:	82018ea3          	sb	zero,-1987(gp) # 2000090d <state.4050>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:398
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:604
                 idx = 0;
      d2e:	82019d23          	sh	zero,-1990(gp) # 2000090a <idx.4052>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:399
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:605
                 break;
      d32:	b7d1                	j	cf6 <DWIN_RX_FromRingAndApply+0x26>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:288
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:471
                 if (b == 0x5A)
      d34:	00f14783          	lbu	a5,15(sp)
      d38:	fb379fe3          	bne	a5,s3,cf6 <DWIN_RX_FromRingAndApply+0x26>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:290
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:473
                     buf[0] = b;
      d3c:	05a00793          	li	a5,90
      d40:	96f18623          	sb	a5,-1684(gp) # 20000a3c <buf.4051>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:291
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:474
                     idx = 1;
      d44:	4785                	li	a5,1
      d46:	82f19d23          	sh	a5,-1990(gp) # 2000090a <idx.4052>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:324
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:514
                 state = S_WAIT_PAYLOAD;
      d4a:	82f18ea3          	sb	a5,-1987(gp) # 2000090d <state.4050>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:325
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:515
                 break;
      d4e:	b765                	j	cf6 <DWIN_RX_FromRingAndApply+0x26>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:297
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:481
                 if (b == 0xA5)
      d50:	00f14783          	lbu	a5,15(sp)
      d54:	01479d63          	bne	a5,s4,d6e <DWIN_RX_FromRingAndApply+0x9e>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:299
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:483
                     buf[idx++] = b;
      d58:	83a1d783          	lhu	a5,-1990(gp) # 2000090a <idx.4052>
      d5c:	00178713          	addi	a4,a5,1
      d60:	97a2                	add	a5,a5,s0
      d62:	01578023          	sb	s5,0(a5)
      d66:	82e19d23          	sh	a4,-1990(gp) # 2000090a <idx.4052>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:300
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:484
                     state = S_WAIT_LEN;
      d6a:	4789                	li	a5,2
      d6c:	bff9                	j	d4a <DWIN_RX_FromRingAndApply+0x7a>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:302
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:486
                 else if (b == 0x5A)
      d6e:	fd3787e3          	beq	a5,s3,d3c <DWIN_RX_FromRingAndApply+0x6c>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:310
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:496
                     state = S_WAIT_5A;
      d72:	82018ea3          	sb	zero,-1987(gp) # 2000090d <state.4050>
      d76:	b741                	j	cf6 <DWIN_RX_FromRingAndApply+0x26>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:315
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:502
                 len = b;
      d78:	00f14703          	lbu	a4,15(sp)
      d7c:	82e18e23          	sb	a4,-1988(gp) # 2000090c <len.4054>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:316
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:503
                 frame_len = (uint16_t)(3u + (uint16_t)len);
      d80:	00370793          	addi	a5,a4,3
      d84:	82f19023          	sh	a5,-2016(gp) # 200008f0 <frame_len.4053>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:317
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:506
                 if (frame_len > sizeof(buf) || len == 0)
      d88:	04000693          	li	a3,64
      d8c:	f8f6efe3          	bltu	a3,a5,d2a <DWIN_RX_FromRingAndApply+0x5a>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:317 (discriminator 1)
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:506 (discriminator 1)
      d90:	df49                	beqz	a4,d2a <DWIN_RX_FromRingAndApply+0x5a>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:323
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:513
                 buf[idx++] = b;
      d92:	83a1d783          	lhu	a5,-1990(gp) # 2000090a <idx.4052>
      d96:	00178693          	addi	a3,a5,1
      d9a:	97a2                	add	a5,a5,s0
      d9c:	00e78023          	sb	a4,0(a5)
      da0:	82d19d23          	sh	a3,-1990(gp) # 2000090a <idx.4052>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:324
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:514
                 state = S_WAIT_PAYLOAD;
      da4:	478d                	li	a5,3
      da6:	b755                	j	d4a <DWIN_RX_FromRingAndApply+0x7a>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:328
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:519
                 buf[idx++] = b;
      da8:	83a1d703          	lhu	a4,-1990(gp) # 2000090a <idx.4052>
      dac:	00170793          	addi	a5,a4,1
@@ -2531,142 +2549,142 @@ d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:328
      db8:	00f14683          	lbu	a3,15(sp)
      dbc:	9722                	add	a4,a4,s0
      dbe:	00d70023          	sb	a3,0(a4)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:329
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:521
                 if (idx >= frame_len)
      dc2:	8201d703          	lhu	a4,-2016(gp) # 200008f0 <frame_len.4053>
      dc6:	f2e7e8e3          	bltu	a5,a4,cf6 <DWIN_RX_FromRingAndApply+0x26>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:341
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:534
                     U0_PrintStr("[RXF] ");
      dca:	00002517          	auipc	a0,0x2
      dce:	a5250513          	addi	a0,a0,-1454 # 281c <hex.3904+0x1c>
      dd2:	3e45                	jal	982 <U0_PrintStr>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:342
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:535
                     U0_PrintHexBuf(buf, frame_len);
      dd4:	8201d583          	lhu	a1,-2016(gp) # 200008f0 <frame_len.4053>
      dd8:	8522                	mv	a0,s0
      dda:	36d9                	jal	9a0 <U0_PrintHexBuf>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:343
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:536
                     U0_PrintStr("\r\n");
      ddc:	00002517          	auipc	a0,0x2
      de0:	a5450513          	addi	a0,a0,-1452 # 2830 <hex.3904+0x30>
      de4:	3e79                	jal	982 <U0_PrintStr>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:347
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:541
                     uint8_t cmd = buf[3];
      de6:	96f1c803          	lbu	a6,-1681(gp) # 20000a3f <buf.4051+0x3>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:349
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:546
                     if (cmd == 0x82 && len == 0x03)
      dea:	08200793          	li	a5,130
      dee:	04f81d63          	bne	a6,a5,e48 <DWIN_RX_FromRingAndApply+0x178>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:349 (discriminator 1)
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:546 (discriminator 1)
      df2:	83c1c783          	lbu	a5,-1988(gp) # 2000090c <len.4054>
      df6:	05679d63          	bne	a5,s6,e50 <DWIN_RX_FromRingAndApply+0x180>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:352
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:548
                         if (buf[4] == 0x4F && buf[5] == 0x4B)
      dfa:	9701c703          	lbu	a4,-1680(gp) # 20000a40 <buf.4051+0x4>
      dfe:	04f00793          	li	a5,79
      e02:	00f71c63          	bne	a4,a5,e1a <DWIN_RX_FromRingAndApply+0x14a>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:352 (discriminator 1)
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:548 (discriminator 1)
      e06:	9711c703          	lbu	a4,-1679(gp) # 20000a41 <buf.4051+0x5>
      e0a:	04b00793          	li	a5,75
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:354 (discriminator 1)
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:550 (discriminator 1)
                             U0_PrintStr("[DWIN_OK] OK\r\n");
      e0e:	00002517          	auipc	a0,0x2
      e12:	a1650513          	addi	a0,a0,-1514 # 2824 <hex.3904+0x24>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:352 (discriminator 1)
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:548 (discriminator 1)
                         if (buf[4] == 0x4F && buf[5] == 0x4B)
      e16:	00f70f63          	beq	a4,a5,e34 <DWIN_RX_FromRingAndApply+0x164>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:358
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:554
                             U0_PrintStr("[DWIN_82_LEN3] ");
      e1a:	00002517          	auipc	a0,0x2
      e1e:	a1a50513          	addi	a0,a0,-1510 # 2834 <hex.3904+0x34>
      e22:	3685                	jal	982 <U0_PrintStr>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:359
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:555
                             U0_PrintHexBuf(buf, frame_len);
      e24:	8522                	mv	a0,s0
      e26:	8201d583          	lhu	a1,-2016(gp) # 200008f0 <frame_len.4053>
      e2a:	3e9d                	jal	9a0 <U0_PrintHexBuf>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:360
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:556
                             U0_PrintStr("\r\n");
      e2c:	00002517          	auipc	a0,0x2
      e30:	a0450513          	addi	a0,a0,-1532 # 2830 <hex.3904+0x30>
      e34:	36b9                	jal	982 <U0_PrintStr>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:389
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:594
                     state = S_WAIT_5A;
      e36:	82018ea3          	sb	zero,-1987(gp) # 2000090d <state.4050>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:390
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:595
                     idx = 0;
      e3a:	82019d23          	sh	zero,-1990(gp) # 2000090a <idx.4052>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:391
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:596
                     frame_len = 0;
      e3e:	82019023          	sh	zero,-2016(gp) # 200008f0 <frame_len.4053>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:392
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:597
                     len = 0;
      e42:	82018e23          	sb	zero,-1988(gp) # 2000090c <len.4054>
      e46:	bd45                	j	cf6 <DWIN_RX_FromRingAndApply+0x26>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:363
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:564
                     else if ((cmd == 0x82 || cmd == 0x83) && (len == 0x05 || len == 0x06))
      e48:	08300793          	li	a5,131
      e4c:	fef815e3          	bne	a6,a5,e36 <DWIN_RX_FromRingAndApply+0x166>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:363 (discriminator 1)
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:564 (discriminator 1)
      e50:	83c1c683          	lbu	a3,-1988(gp) # 2000090c <len.4054>
      e54:	ffb68793          	addi	a5,a3,-5
      e58:	0ff7f793          	andi	a5,a5,255
      e5c:	fcf96de3          	bltu	s2,a5,e36 <DWIN_RX_FromRingAndApply+0x166>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:365
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:566
                         uint16_t addr = ((uint16_t)buf[4] << 8) | buf[5];
      e60:	9701c503          	lbu	a0,-1680(gp) # 20000a40 <buf.4051+0x4>
      e64:	9711c783          	lbu	a5,-1679(gp) # 20000a41 <buf.4051+0x5>
      e68:	0522                	slli	a0,a0,0x8
      e6a:	8d5d                	or	a0,a0,a5
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:368
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:569
                         if (len == 0x05)
      e6c:	4795                	li	a5,5
      e6e:	9731c703          	lbu	a4,-1677(gp) # 20000a43 <buf.4051+0x7>
      e72:	02f69563          	bne	a3,a5,e9c <DWIN_RX_FromRingAndApply+0x1cc>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:370
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:572
                             val = ((uint16_t)buf[6] << 8) | buf[7];
      e76:	9721c783          	lbu	a5,-1678(gp) # 20000a42 <buf.4051+0x6>
      e7a:	07a2                	slli	a5,a5,0x8
      e7c:	8f5d                	or	a4,a4,a5
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:378
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:581
                         if (cmd == 0x83 && len == 0x06 && addr == 0x00B0)
      e7e:	00002797          	auipc	a5,0x2
      e82:	9c678793          	addi	a5,a5,-1594 # 2844 <g_vp_map>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:262
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:443
 {
      e86:	4681                	li	a3,0
      e88:	863e                	mv	a2,a5
 VP_ApplyWrite():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:234
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:396
         if (g_vp_map[i].vp != vp) continue;
      e8a:	0007d583          	lhu	a1,0(a5)
      e8e:	02a58663          	beq	a1,a0,eba <DWIN_RX_FromRingAndApply+0x1ea>
      e92:	0685                	addi	a3,a3,1
      e94:	07d1                	addi	a5,a5,20
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:232
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:394
     for (uint16_t i = 0; i < n; i++)
      e96:	fe969ae3          	bne	a3,s1,e8a <DWIN_RX_FromRingAndApply+0x1ba>
      e9a:	bf71                	j	e36 <DWIN_RX_FromRingAndApply+0x166>
 DWIN_RX_FromRingAndApply():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:374
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:577
                             val = ((uint16_t)buf[7] << 8) | buf[8];
      e9c:	9741c783          	lbu	a5,-1676(gp) # 20000a44 <buf.4051+0x8>
      ea0:	0722                	slli	a4,a4,0x8
      ea2:	8f5d                	or	a4,a4,a5
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:378
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:581
                         if (cmd == 0x83 && len == 0x06 && addr == 0x00B0)
      ea4:	08300793          	li	a5,131
      ea8:	fcf81be3          	bne	a6,a5,e7e <DWIN_RX_FromRingAndApply+0x1ae>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:378 (discriminator 2)
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:581 (discriminator 2)
      eac:	0b000793          	li	a5,176
      eb0:	fcf517e3          	bne	a0,a5,e7e <DWIN_RX_FromRingAndApply+0x1ae>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:381
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:584
                             Touch_OnB0Readback(val);
      eb4:	853a                	mv	a0,a4
      eb6:	2b89                	jal	1408 <Touch_OnB0Readback>
      eb8:	bfbd                	j	e36 <DWIN_RX_FromRingAndApply+0x166>
 VP_ApplyWrite():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:236
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:399
         uint16_t v = clamp_u16(val, g_vp_map[i].minv, g_vp_map[i].maxv);
      eba:	029685b3          	mul	a1,a3,s1
      ebe:	95b2                	add	a1,a1,a2
@@ -2689,48 +2707,48 @@ d:\MounterProjects\CH591D_Pro\obj/../User/Src/../Inc/app_util.h:7
      ed4:	07c2                	slli	a5,a5,0x10
      ed6:	83c1                	srli	a5,a5,0x10
 VP_ApplyWrite():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:238
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:402
         if (g_vp_map[i].type == VP_U8)
      ed8:	02968733          	mul	a4,a3,s1
      edc:	9732                	add	a4,a4,a2
      ede:	470c                	lw	a1,8(a4)
      ee0:	4358                	lw	a4,4(a4)
      ee2:	eb11                	bnez	a4,ef6 <DWIN_RX_FromRingAndApply+0x226>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:239
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:403
             *(uint8_t *)g_vp_map[i].ptr = (uint8_t)v;
      ee4:	00f58023          	sb	a5,0(a1)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:244
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:411
         if (cmd == 0x82)
      ee8:	08200713          	li	a4,130
      eec:	02e81263          	bne	a6,a4,f10 <DWIN_RX_FromRingAndApply+0x240>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:247
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:414
                 DWIN_MarkFlush(vp, *(uint8_t *)g_vp_map[i].ptr);
      ef0:	0ff7f793          	andi	a5,a5,255
 DWIN_MarkFlush():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:47
-    g_dwin_flush_vp = vp;
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:91
+    g_dwin_flush_vp  = vp;
      ef4:	a039                	j	f02 <DWIN_RX_FromRingAndApply+0x232>
 VP_ApplyWrite():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:241
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:405
             *(uint16_t *)g_vp_map[i].ptr = v;
      ef6:	00f59023          	sh	a5,0(a1)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:244
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:411
         if (cmd == 0x82)
      efa:	08200713          	li	a4,130
      efe:	00e81963          	bne	a6,a4,f10 <DWIN_RX_FromRingAndApply+0x240>
 DWIN_MarkFlush():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:47
-    g_dwin_flush_vp = vp;
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:91
+    g_dwin_flush_vp  = vp;
      f02:	82a19823          	sh	a0,-2000(gp) # 20000900 <g_dwin_flush_vp>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:48
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:92
     g_dwin_flush_val = val;
      f06:	82f19723          	sh	a5,-2002(gp) # 200008fe <g_dwin_flush_val>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:49
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:93
     g_dwin_need_flush = 1;
      f0a:	4785                	li	a5,1
      f0c:	82f18923          	sb	a5,-1998(gp) # 20000902 <g_dwin_need_flush>
 VP_ApplyWrite():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:252
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:420
         if (g_vp_map[i].on_change) g_vp_map[i].on_change(vp);
      f10:	029686b3          	mul	a3,a3,s1
      f14:	96b2                	add	a3,a3,a2
@@ -2741,144 +2759,156 @@ d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:252
 
 00000f20 <DWIN_RefreshAll_ALL_U0U1>:
 DWIN_RefreshAll_ALL_U0U1():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:441
-
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:689
+ *
+ * @param   none
+ * @return  none
+ *********************************************************************/
 void DWIN_RefreshAll_ALL_U0U1(void)
 {
      f20:	1141                	addi	sp,sp,-16
      f22:	c226                	sw	s1,4(sp)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:443
-    // 一次性把关键VP都刷一遍：UART1给屏幕，UART0镜像打印/抓包
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:691
+    /* PWM 频率 */
     DWIN_UpdateOneVP_Blocking(VP_PWM_FREQ, pwm_freq_khz);
      f24:	6485                	lui	s1,0x1
      f26:	80048513          	addi	a0,s1,-2048 # 800 <__stack_size+0x600>
      f2a:	20000597          	auipc	a1,0x20000
      f2e:	9aa5d583          	lhu	a1,-1622(a1) # 200008d4 <pwm_freq_khz>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:441
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:689
 {
      f32:	c606                	sw	ra,12(sp)
      f34:	c422                	sw	s0,8(sp)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:445
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:694
 
+    /* 默认占空比 */
     DWIN_UpdateOneVP_Blocking(VP_CH1_DEFAULT, pwm[0].duty_default);
      f36:	20000417          	auipc	s0,0x20000
      f3a:	92240413          	addi	s0,s0,-1758 # 20000858 <_highcode_vma_end>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:443
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:691
     DWIN_UpdateOneVP_Blocking(VP_PWM_FREQ, pwm_freq_khz);
      f3e:	3129                	jal	b48 <DWIN_UpdateOneVP_Blocking>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:445
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:694
     DWIN_UpdateOneVP_Blocking(VP_CH1_DEFAULT, pwm[0].duty_default);
      f40:	00044583          	lbu	a1,0(s0)
      f44:	50000513          	li	a0,1280
      f48:	3101                	jal	b48 <DWIN_UpdateOneVP_Blocking>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:446
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:695
     DWIN_UpdateOneVP_Blocking(VP_CH2_DEFAULT, pwm[1].duty_default);
      f4a:	00644583          	lbu	a1,6(s0)
      f4e:	51000513          	li	a0,1296
      f52:	3edd                	jal	b48 <DWIN_UpdateOneVP_Blocking>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:447
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:696
     DWIN_UpdateOneVP_Blocking(VP_CH3_DEFAULT, pwm[2].duty_default);
      f54:	00c44583          	lbu	a1,12(s0)
      f58:	52000513          	li	a0,1312
      f5c:	36f5                	jal	b48 <DWIN_UpdateOneVP_Blocking>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:449
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:699
 
+    /* ramp start */
     DWIN_UpdateOneVP_Blocking(VP_CH1_START, pwm[0].duty_start);
      f5e:	00144583          	lbu	a1,1(s0)
      f62:	60000513          	li	a0,1536
      f66:	36cd                	jal	b48 <DWIN_UpdateOneVP_Blocking>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:450
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:700
     DWIN_UpdateOneVP_Blocking(VP_CH2_START, pwm[1].duty_start);
      f68:	00744583          	lbu	a1,7(s0)
      f6c:	61000513          	li	a0,1552
      f70:	3ee1                	jal	b48 <DWIN_UpdateOneVP_Blocking>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:451
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:701
     DWIN_UpdateOneVP_Blocking(VP_CH3_START, pwm[2].duty_start);
      f72:	00d44583          	lbu	a1,13(s0)
      f76:	62000513          	li	a0,1568
      f7a:	36f9                	jal	b48 <DWIN_UpdateOneVP_Blocking>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:453
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:704
 
+    /* ramp end */
     DWIN_UpdateOneVP_Blocking(VP_CH1_END, pwm[0].duty_end);
      f7c:	00244583          	lbu	a1,2(s0)
      f80:	70000513          	li	a0,1792
      f84:	36d1                	jal	b48 <DWIN_UpdateOneVP_Blocking>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:454
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:705
     DWIN_UpdateOneVP_Blocking(VP_CH2_END, pwm[1].duty_end);
      f86:	00844583          	lbu	a1,8(s0)
      f8a:	71000513          	li	a0,1808
      f8e:	3e6d                	jal	b48 <DWIN_UpdateOneVP_Blocking>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:455
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:706
     DWIN_UpdateOneVP_Blocking(VP_CH3_END, pwm[2].duty_end);
      f90:	00e44583          	lbu	a1,14(s0)
      f94:	72000513          	li	a0,1824
      f98:	3e45                	jal	b48 <DWIN_UpdateOneVP_Blocking>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:457
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:709
 
+    /* ramp time */
     DWIN_UpdateOneVP_Blocking(VP_CH1_TIME, pwm[0].ramp_time_s);
      f9a:	00445583          	lhu	a1,4(s0)
      f9e:	90048513          	addi	a0,s1,-1792
      fa2:	365d                	jal	b48 <DWIN_UpdateOneVP_Blocking>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:458
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:710
     DWIN_UpdateOneVP_Blocking(VP_CH2_TIME, pwm[1].ramp_time_s);
      fa4:	00a45583          	lhu	a1,10(s0)
      fa8:	91048513          	addi	a0,s1,-1776
      fac:	3e71                	jal	b48 <DWIN_UpdateOneVP_Blocking>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:459
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:711
     DWIN_UpdateOneVP_Blocking(VP_CH3_TIME, pwm[2].ramp_time_s);
      fae:	01045583          	lhu	a1,16(s0)
      fb2:	92048513          	addi	a0,s1,-1760
      fb6:	3e49                	jal	b48 <DWIN_UpdateOneVP_Blocking>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:461
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:714
 
+    /* ramp enable */
     DWIN_UpdateOneVP_Blocking(VP_RAMP_ENABLE, g_ramp_enable);
      fb8:	8541c583          	lbu	a1,-1964(gp) # 20000924 <g_ramp_enable>
      fbc:	40000513          	li	a0,1024
      fc0:	3661                	jal	b48 <DWIN_UpdateOneVP_Blocking>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:463
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:717
 
+    /* 三通道激光开关 */
     DWIN_UpdateOneVP_Blocking(VP_LASER1_SW, g_laser_en[0]);
      fc2:	20000597          	auipc	a1,0x20000
      fc6:	90e5c583          	lbu	a1,-1778(a1) # 200008d0 <g_laser_en>
      fca:	10000513          	li	a0,256
      fce:	3ead                	jal	b48 <DWIN_UpdateOneVP_Blocking>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:464
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:718
     DWIN_UpdateOneVP_Blocking(VP_LASER2_SW, g_laser_en[1]);
      fd0:	20000597          	auipc	a1,0x20000
      fd4:	9015c583          	lbu	a1,-1791(a1) # 200008d1 <g_laser_en+0x1>
      fd8:	20000513          	li	a0,512
      fdc:	36b5                	jal	b48 <DWIN_UpdateOneVP_Blocking>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:465
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:719
     DWIN_UpdateOneVP_Blocking(VP_LASER3_SW, g_laser_en[2]);
      fde:	20000597          	auipc	a1,0x20000
      fe2:	8f45c583          	lbu	a1,-1804(a1) # 200008d2 <g_laser_en+0x2>
      fe6:	30000513          	li	a0,768
      fea:	3eb9                	jal	b48 <DWIN_UpdateOneVP_Blocking>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:467
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:722
 
+    /* 供电/红光开关 */
     DWIN_UpdateOneVP_Blocking(VP_LASERPWR_SW, g_laserpwr_sw);
      fec:	8551c583          	lbu	a1,-1963(gp) # 20000925 <g_laserpwr_sw>
      ff0:	42000513          	li	a0,1056
      ff4:	3e91                	jal	b48 <DWIN_UpdateOneVP_Blocking>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:468
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:723
     DWIN_UpdateOneVP_Blocking(VP_REDLIGHT_SW, g_redlight_sw);
      ff6:	8561c583          	lbu	a1,-1962(gp) # 20000926 <g_redlight_sw>
      ffa:	41000513          	li	a0,1040
      ffe:	36a9                	jal	b48 <DWIN_UpdateOneVP_Blocking>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:470
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:727
+
+    /* 锁屏开关 */
     DWIN_UpdateOneVP_Blocking(VP_LOCK_SW, g_lock_sw);
 }
     1000:	4422                	lw	s0,8(sp)
     1002:	40b2                	lw	ra,12(sp)
     1004:	4492                	lw	s1,4(sp)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:469
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:726
     DWIN_UpdateOneVP_Blocking(VP_LOCK_SW, g_lock_sw);
     1006:	8381c583          	lbu	a1,-1992(gp) # 20000908 <g_lock_sw>
     100a:	43000513          	li	a0,1072
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:470
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:727
 }
     100e:	0141                	addi	sp,sp,16
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:469
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_dwin.c:726
     DWIN_UpdateOneVP_Blocking(VP_LOCK_SW, g_lock_sw);
     1010:	be25                	j	b48 <DWIN_UpdateOneVP_Blocking>
 
@@ -2987,54 +3017,55 @@ d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_led.c:49
 
 00001070 <Ramp_Compute_x10000>:
 Ramp_Compute_x10000():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:60
-
-// 更精细
-/* start/end 仍然是 0~100（来自屏幕），但返回 0~10000（0.01%） */
-static uint16_t Ramp_Compute_x10000(uint8_t startP, uint8_t endP, uint16_t total_s, uint32_t elapsed_ms)
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:162
+ * 用 int64 做中间计算：
+ *  - 防止 diff * elapsed_ms 溢出（尤其 total_ms 大时）
+ * =====================================================================*/
+static uint16_t Ramp_Compute_x10000 (uint8_t startP, uint8_t endP, uint16_t total_s, uint32_t elapsed_ms)
 {
-    if (total_s == 0) return (uint16_t)endP * 100u;
+    if (total_s == 0)
     1070:	e611                	bnez	a2,107c <Ramp_Compute_x10000+0xc>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:60 (discriminator 1)
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:163
+        return (uint16_t)endP * 100u;
     1072:	06400513          	li	a0,100
     1076:	02a58533          	mul	a0,a1,a0
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:74 (discriminator 1)
-    int64_t p = sp + (diff * (int64_t)elapsed_ms) / (int64_t)total_ms;
-
-    if (p < 0) p = 0;
-    if (p > 10000) p = 10000;
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:182
+    if (p < 0)
+        p = 0;
+    if (p > 10000)
+        p = 10000;
     return (uint16_t)p;
 }
     107a:	8082                	ret
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:62
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:165
     uint32_t total_ms = (uint32_t)total_s * 1000u;
     107c:	3e800793          	li	a5,1000
     1080:	02f60633          	mul	a2,a2,a5
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:63
-    if (elapsed_ms >= total_ms) return (uint16_t)endP * 100u;
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:166
+    if (elapsed_ms >= total_ms)
     1084:	fec6f7e3          	bgeu	a3,a2,1072 <Ramp_Compute_x10000+0x2>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:59
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:161
 {
     1088:	1141                	addi	sp,sp,-16
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:65
-    int64_t sp = (int64_t)startP * 100;  // 0~10000
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:169
+    int64_t sp = (int64_t)startP * 100;  // 0..10000
     108a:	06400713          	li	a4,100
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:66
-    int64_t ep = (int64_t)endP * 100;    // 0~10000
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:170
+    int64_t ep = (int64_t)endP * 100;    // 0..10000
     108e:	02e585b3          	mul	a1,a1,a4
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:59
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:161
 {
     1092:	c422                	sw	s0,8(sp)
     1094:	87b6                	mv	a5,a3
     1096:	c606                	sw	ra,12(sp)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:65
-    int64_t sp = (int64_t)startP * 100;  // 0~10000
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:169
+    int64_t sp = (int64_t)startP * 100;  // 0..10000
     1098:	02e50433          	mul	s0,a0,a4
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:67
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:171
     int64_t diff = ep - sp;
     109c:	40858533          	sub	a0,a1,s0
     10a0:	00a5b5b3          	sltu	a1,a1,a0
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:69
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:174
     int64_t p = sp + (diff * (int64_t)elapsed_ms) / (int64_t)total_ms;
     10a4:	02d53733          	mulhu	a4,a0,a3
     10a8:	02d585b3          	mul	a1,a1,a3
@@ -3054,19 +3085,19 @@ d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:69
     10d4:	6509                	lui	a0,0x2
     10d6:	71050513          	addi	a0,a0,1808 # 2710 <_malloc_r+0x70>
     10da:	4581                	li	a1,0
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:73
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:181
     return (uint16_t)p;
     10dc:	0005d363          	bgez	a1,10e2 <Ramp_Compute_x10000+0x72>
     10e0:	4501                	li	a0,0
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:74
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:182
 }
     10e2:	40b2                	lw	ra,12(sp)
     10e4:	4422                	lw	s0,8(sp)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:73
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:181
     return (uint16_t)p;
     10e6:	0542                	slli	a0,a0,0x10
     10e8:	8141                	srli	a0,a0,0x10
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:74
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:182
 }
     10ea:	0141                	addi	sp,sp,16
     10ec:	8082                	ret
@@ -3086,7 +3117,7 @@ d:\MounterProjects\CH591D_Pro\obj/../User/Src/../Inc/app_util.h:7
     1100:	07c2                	slli	a5,a5,0x10
     1102:	83c1                	srli	a5,a5,0x10
 PWM_SetFreq_kHz():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:25
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:74
     uint32_t cyc = SYS_CLK / (PWM_CLK_DIV * (uint32_t)khz * 1000UL) - 1;
     1104:	6505                	lui	a0,0x1
     1106:	fa050513          	addi	a0,a0,-96 # fa0 <DWIN_RefreshAll_ALL_U0U1+0x80>
@@ -3095,91 +3126,101 @@ d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:25
     1112:	70050513          	addi	a0,a0,1792 # 3938700 <_data_lma+0x3935b48>
     1116:	02f55533          	divu	a0,a0,a5
     111a:	157d                	addi	a0,a0,-1
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:27
-    PWMX_16bit_CycleCfg((uint16_t)cyc);
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:81
+    PWMX_16bit_CycleCfg ((uint16_t)cyc);
     111c:	0542                	slli	a0,a0,0x10
     111e:	8141                	srli	a0,a0,0x10
     1120:	a515                	j	1744 <PWMX_16bit_CycleCfg>
 
 00001122 <PWM_UpdateNow>:
 PWM_UpdateNow():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:77
-
-void PWM_UpdateNow(void)
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:203
+ *
+ * @param   none
+ * @return  none
+ *********************************************************************/
+void PWM_UpdateNow (void)
 {
     1122:	1141                	addi	sp,sp,-16
     1124:	c606                	sw	ra,12(sp)
     1126:	c422                	sw	s0,8(sp)
     1128:	c226                	sw	s1,4(sp)
     112a:	c04a                	sw	s2,0(sp)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:81
-    /* h1/h2/h3：PWM_OUT(5V那根线) 的高电平占比 x10000（屏幕语义） */
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:207
+    /* h1/h2/h3：PWM_OUT(外部5V线) 的高电平占比 x10000（屏幕语义） */
     uint16_t h1, h2, h3;
 
     if (g_ramp_enable == 0)
     112c:	8541c783          	lbu	a5,-1964(gp) # 20000924 <g_ramp_enable>
     1130:	10079463          	bnez	a5,1238 <PWM_UpdateNow+0x116>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:83
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:210
     {
+        /* ramp 关闭：使用默认亮度 */
         h1 = (uint16_t)pwm[0].duty_default * 100u;  // CH1
     1134:	06400793          	li	a5,100
     1138:	1ffff497          	auipc	s1,0x1ffff
     113c:	7204c483          	lbu	s1,1824(s1) # 20000858 <_highcode_vma_end>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:84
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:211
         h2 = (uint16_t)pwm[1].duty_default * 100u;  // CH2
     1140:	1ffff417          	auipc	s0,0x1ffff
     1144:	71e44403          	lbu	s0,1822(s0) # 2000085e <_highcode_vma_end+0x6>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:85
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:212
         h3 = (uint16_t)pwm[2].duty_default * 100u;  // CH3
     1148:	1ffff517          	auipc	a0,0x1ffff
     114c:	71c54503          	lbu	a0,1820(a0) # 20000864 <_highcode_vma_end+0xc>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:83
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:210
         h1 = (uint16_t)pwm[0].duty_default * 100u;  // CH1
     1150:	02f484b3          	mul	s1,s1,a5
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:84
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:211
         h2 = (uint16_t)pwm[1].duty_default * 100u;  // CH2
     1154:	02f40433          	mul	s0,s0,a5
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:85
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:212
         h3 = (uint16_t)pwm[2].duty_default * 100u;  // CH3
     1158:	02f50533          	mul	a0,a0,a5
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:95
-        h2 = Ramp_Compute_x10000(pwm[1].duty_start, pwm[1].duty_end, pwm[1].ramp_time_s, g_ramp_elapsed_ms);
-        h3 = Ramp_Compute_x10000(pwm[2].duty_start, pwm[2].duty_end, pwm[2].ramp_time_s, g_ramp_elapsed_ms);
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:223
+        h2 = Ramp_Compute_x10000 (pwm[1].duty_start, pwm[1].duty_end, pwm[1].ramp_time_s, g_ramp_elapsed_ms);
+        h3 = Ramp_Compute_x10000 (pwm[2].duty_start, pwm[2].duty_end, pwm[2].ramp_time_s, g_ramp_elapsed_ms);
     }
 
-    /* 通道开关：关=输出全低（PWM_OUT=0V => 高电平占比=0） */
-    if (!g_laser_en[0]) h1 = 0;
+    /* 通道开关：关闭则强制输出 0（等价灭灯） */
+    if (!g_laser_en[0])
     115c:	1ffff797          	auipc	a5,0x1ffff
     1160:	7747c783          	lbu	a5,1908(a5) # 200008d0 <g_laser_en>
     1164:	1ffff717          	auipc	a4,0x1ffff
     1168:	76c70713          	addi	a4,a4,1900 # 200008d0 <g_laser_en>
     116c:	e391                	bnez	a5,1170 <PWM_UpdateNow+0x4e>
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:224
+        h1 = 0;
     116e:	4481                	li	s1,0
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:96
-    if (!g_laser_en[1]) h2 = 0;
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:225
+    if (!g_laser_en[1])
     1170:	00174783          	lbu	a5,1(a4)
     1174:	0ff7f793          	andi	a5,a5,255
     1178:	e391                	bnez	a5,117c <PWM_UpdateNow+0x5a>
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:226
+        h2 = 0;
     117a:	4401                	li	s0,0
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:97
-    if (!g_laser_en[2]) h3 = 0;
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:227
+    if (!g_laser_en[2])
     117c:	00274783          	lbu	a5,2(a4)
     1180:	0ff7f793          	andi	a5,a5,255
     1184:	e391                	bnez	a5,1188 <PWM_UpdateNow+0x66>
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:228
+        h3 = 0;
     1186:	4501                	li	a0,0
 PWM_ApplyDuty_x10000():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:34
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:109
     uint32_t cyc = R32_PWM_REG_CYCLE + 1;
     1188:	400057b7          	lui	a5,0x40005
     118c:	4bdc                	lw	a5,20(a5)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:42
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:120
     uint16_t da1 = (uint16_t)((cyc * (uint32_t)b1) / 10000u);
     118e:	6709                	lui	a4,0x2
     1190:	71070713          	addi	a4,a4,1808 # 2710 <_malloc_r+0x70>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:34
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:109
     uint32_t cyc = R32_PWM_REG_CYCLE + 1;
     1194:	0785                	addi	a5,a5,1
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:42
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:120
     uint16_t da1 = (uint16_t)((cyc * (uint32_t)b1) / 10000u);
     1196:	85a6                	mv	a1,s1
     1198:	00977363          	bgeu	a4,s1,119e <PWM_UpdateNow+0x7c>
@@ -3189,13 +3230,13 @@ d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:42
     11a2:	02f585b3          	mul	a1,a1,a5
     11a6:	6709                	lui	a4,0x2
     11a8:	71070713          	addi	a4,a4,1808 # 2710 <_malloc_r+0x70>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:43
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:121
     uint16_t da2 = (uint16_t)((cyc * (uint32_t)b2) / 10000u);
     11ac:	84a2                	mv	s1,s0
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:42
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:120
     uint16_t da1 = (uint16_t)((cyc * (uint32_t)b1) / 10000u);
     11ae:	02e5d5b3          	divu	a1,a1,a4
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:43
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:121
     uint16_t da2 = (uint16_t)((cyc * (uint32_t)b2) / 10000u);
     11b2:	00877363          	bgeu	a4,s0,11b8 <PWM_UpdateNow+0x96>
     11b6:	84ba                	mv	s1,a4
@@ -3203,14 +3244,14 @@ d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:43
     11ba:	80c1                	srli	s1,s1,0x10
     11bc:	6709                	lui	a4,0x2
     11be:	71070713          	addi	a4,a4,1808 # 2710 <_malloc_r+0x70>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:44
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:122
     uint16_t da3 = (uint16_t)((cyc * (uint32_t)b3) / 10000u);
     11c2:	842a                	mv	s0,a0
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:43
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:121
     uint16_t da2 = (uint16_t)((cyc * (uint32_t)b2) / 10000u);
     11c4:	02f484b3          	mul	s1,s1,a5
     11c8:	02e4d4b3          	divu	s1,s1,a4
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:44
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:122
     uint16_t da3 = (uint16_t)((cyc * (uint32_t)b3) / 10000u);
     11cc:	00a77363          	bgeu	a4,a0,11d2 <PWM_UpdateNow+0xb0>
     11d0:	843a                	mv	s0,a4
@@ -3220,85 +3261,90 @@ d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:44
     11d8:	71070713          	addi	a4,a4,1808 # 2710 <_malloc_r+0x70>
     11dc:	02f40433          	mul	s0,s0,a5
     11e0:	02e45433          	divu	s0,s0,a4
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:47
-    if (da1 >= cyc) da1 = cyc - 1;
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:125
+    if (da1 >= cyc)
     11e4:	6741                	lui	a4,0x10
     11e6:	177d                	addi	a4,a4,-1
     11e8:	00e5f6b3          	and	a3,a1,a4
     11ec:	0af6f863          	bgeu	a3,a5,129c <PWM_UpdateNow+0x17a>
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:126
+        da1 = cyc - 1;
     11f0:	05c2                	slli	a1,a1,0x10
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:48
-    if (da2 >= cyc) da2 = cyc - 1;
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:127
+    if (da2 >= cyc)
     11f2:	8f65                	and	a4,a4,s1
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:47
-    if (da1 >= cyc) da1 = cyc - 1;
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:126
+        da1 = cyc - 1;
     11f4:	81c1                	srli	a1,a1,0x10
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:48
-    if (da2 >= cyc) da2 = cyc - 1;
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:127
+    if (da2 >= cyc)
     11f6:	0af77663          	bgeu	a4,a5,12a2 <PWM_UpdateNow+0x180>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:49
-    if (da3 >= cyc) da3 = cyc - 1;
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:129
+    if (da3 >= cyc)
     11fa:	01041713          	slli	a4,s0,0x10
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:48
-    if (da2 >= cyc) da2 = cyc - 1;
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:128
+        da2 = cyc - 1;
     11fe:	04c2                	slli	s1,s1,0x10
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:49
-    if (da3 >= cyc) da3 = cyc - 1;
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:129
+    if (da3 >= cyc)
     1200:	8341                	srli	a4,a4,0x10
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:48
-    if (da2 >= cyc) da2 = cyc - 1;
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:128
+        da2 = cyc - 1;
     1202:	80c1                	srli	s1,s1,0x10
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:44
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:122
     uint16_t da3 = (uint16_t)((cyc * (uint32_t)b3) / 10000u);
     1204:	843a                	mv	s0,a4
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:49
-    if (da3 >= cyc) da3 = cyc - 1;
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:129
+    if (da3 >= cyc)
     1206:	00f76663          	bltu	a4,a5,1212 <PWM_UpdateNow+0xf0>
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:130
+        da3 = cyc - 1;
     120a:	17fd                	addi	a5,a5,-1
     120c:	01079413          	slli	s0,a5,0x10
     1210:	8041                	srli	s0,s0,0x10
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:51
-    PWMX_16bit_ACTOUT(PWM_CH1_OUT, da1, Low_Level, ENABLE);
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:136
+    PWMX_16bit_ACTOUT (PWM_CH1_OUT, da1, Low_Level, ENABLE);
     1212:	4685                	li	a3,1
     1214:	4605                	li	a2,1
     1216:	4509                	li	a0,2
     1218:	2391                	jal	175c <PWMX_16bit_ACTOUT>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:52
-    PWMX_16bit_ACTOUT(PWM_CH2_OUT, da2, Low_Level, ENABLE);
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:137
+    PWMX_16bit_ACTOUT (PWM_CH2_OUT, da2, Low_Level, ENABLE);
     121a:	85a6                	mv	a1,s1
     121c:	4685                	li	a3,1
     121e:	4605                	li	a2,1
     1220:	4505                	li	a0,1
     1222:	2b2d                	jal	175c <PWMX_16bit_ACTOUT>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:53
-    PWMX_16bit_ACTOUT(PWM_CH3_OUT, da3, Low_Level, ENABLE);
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:138
+    PWMX_16bit_ACTOUT (PWM_CH3_OUT, da3, Low_Level, ENABLE);
     1224:	85a2                	mv	a1,s0
 PWM_UpdateNow():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:100
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:232
 
-    PWM_ApplyDuty_x10000(h1, h2, h3);
+    /* 写入 PWM 硬件 */
+    PWM_ApplyDuty_x10000 (h1, h2, h3);
 }
     1226:	4422                	lw	s0,8(sp)
     1228:	40b2                	lw	ra,12(sp)
     122a:	4492                	lw	s1,4(sp)
     122c:	4902                	lw	s2,0(sp)
 PWM_ApplyDuty_x10000():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:53
-    PWMX_16bit_ACTOUT(PWM_CH3_OUT, da3, Low_Level, ENABLE);
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:138
+    PWMX_16bit_ACTOUT (PWM_CH3_OUT, da3, Low_Level, ENABLE);
     122e:	4685                	li	a3,1
     1230:	4605                	li	a2,1
     1232:	4521                	li	a0,8
 PWM_UpdateNow():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:100
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:232
 }
     1234:	0141                	addi	sp,sp,16
 PWM_ApplyDuty_x10000():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:53
-    PWMX_16bit_ACTOUT(PWM_CH3_OUT, da3, Low_Level, ENABLE);
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:138
+    PWMX_16bit_ACTOUT (PWM_CH3_OUT, da3, Low_Level, ENABLE);
     1236:	a31d                	j	175c <PWMX_16bit_ACTOUT>
 PWM_UpdateNow():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:89
-        h1 = Ramp_Compute_x10000(pwm[0].duty_start, pwm[0].duty_end, pwm[0].ramp_time_s, g_ramp_elapsed_ms);
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:217
+        h1 = Ramp_Compute_x10000 (pwm[0].duty_start, pwm[0].duty_end, pwm[0].ramp_time_s, g_ramp_elapsed_ms);
     1238:	85018913          	addi	s2,gp,-1968 # 20000920 <g_ramp_elapsed_ms>
     123c:	00092683          	lw	a3,0(s2)
     1240:	1ffff617          	auipc	a2,0x1ffff
@@ -3308,29 +3354,29 @@ d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:89
     1250:	1ffff517          	auipc	a0,0x1ffff
     1254:	60954503          	lbu	a0,1545(a0) # 20000859 <_highcode_vma_end+0x1>
     1258:	3d21                	jal	1070 <Ramp_Compute_x10000>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:90
-        h2 = Ramp_Compute_x10000(pwm[1].duty_start, pwm[1].duty_end, pwm[1].ramp_time_s, g_ramp_elapsed_ms);
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:218
+        h2 = Ramp_Compute_x10000 (pwm[1].duty_start, pwm[1].duty_end, pwm[1].ramp_time_s, g_ramp_elapsed_ms);
     125a:	00092683          	lw	a3,0(s2)
     125e:	1ffff617          	auipc	a2,0x1ffff
     1262:	60465603          	lhu	a2,1540(a2) # 20000862 <_highcode_vma_end+0xa>
     1266:	1ffff597          	auipc	a1,0x1ffff
     126a:	5fa5c583          	lbu	a1,1530(a1) # 20000860 <_highcode_vma_end+0x8>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:89
-        h1 = Ramp_Compute_x10000(pwm[0].duty_start, pwm[0].duty_end, pwm[0].ramp_time_s, g_ramp_elapsed_ms);
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:217
+        h1 = Ramp_Compute_x10000 (pwm[0].duty_start, pwm[0].duty_end, pwm[0].ramp_time_s, g_ramp_elapsed_ms);
     126e:	84aa                	mv	s1,a0
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:90
-        h2 = Ramp_Compute_x10000(pwm[1].duty_start, pwm[1].duty_end, pwm[1].ramp_time_s, g_ramp_elapsed_ms);
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:218
+        h2 = Ramp_Compute_x10000 (pwm[1].duty_start, pwm[1].duty_end, pwm[1].ramp_time_s, g_ramp_elapsed_ms);
     1270:	1ffff517          	auipc	a0,0x1ffff
     1274:	5ef54503          	lbu	a0,1519(a0) # 2000085f <_highcode_vma_end+0x7>
     1278:	3be5                	jal	1070 <Ramp_Compute_x10000>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:91
-        h3 = Ramp_Compute_x10000(pwm[2].duty_start, pwm[2].duty_end, pwm[2].ramp_time_s, g_ramp_elapsed_ms);
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:219
+        h3 = Ramp_Compute_x10000 (pwm[2].duty_start, pwm[2].duty_end, pwm[2].ramp_time_s, g_ramp_elapsed_ms);
     127a:	00092683          	lw	a3,0(s2)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:90
-        h2 = Ramp_Compute_x10000(pwm[1].duty_start, pwm[1].duty_end, pwm[1].ramp_time_s, g_ramp_elapsed_ms);
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:218
+        h2 = Ramp_Compute_x10000 (pwm[1].duty_start, pwm[1].duty_end, pwm[1].ramp_time_s, g_ramp_elapsed_ms);
     127e:	842a                	mv	s0,a0
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:91
-        h3 = Ramp_Compute_x10000(pwm[2].duty_start, pwm[2].duty_end, pwm[2].ramp_time_s, g_ramp_elapsed_ms);
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:219
+        h3 = Ramp_Compute_x10000 (pwm[2].duty_start, pwm[2].duty_end, pwm[2].ramp_time_s, g_ramp_elapsed_ms);
     1280:	1ffff617          	auipc	a2,0x1ffff
     1284:	5e865603          	lhu	a2,1512(a2) # 20000868 <_highcode_vma_end+0x10>
     1288:	1ffff597          	auipc	a1,0x1ffff
@@ -3340,92 +3386,99 @@ d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:91
     1298:	3be1                	jal	1070 <Ramp_Compute_x10000>
     129a:	b5c9                	j	115c <PWM_UpdateNow+0x3a>
 PWM_ApplyDuty_x10000():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:47
-    if (da1 >= cyc) da1 = cyc - 1;
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:126
+        da1 = cyc - 1;
     129c:	fff78593          	addi	a1,a5,-1 # 40004fff <_eusrstack+0x1fffe7ff>
     12a0:	bf81                	j	11f0 <PWM_UpdateNow+0xce>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:48
-    if (da2 >= cyc) da2 = cyc - 1;
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:128
+        da2 = cyc - 1;
     12a2:	fff78493          	addi	s1,a5,-1
     12a6:	bf91                	j	11fa <PWM_UpdateNow+0xd8>
 
 000012a8 <PWM_Init>:
 PWM_Init():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:103
-
-void PWM_Init(void)
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:253
+ *
+ * @param   none
+ * @return  none
+ *********************************************************************/
+void PWM_Init (void)
 {
     12a8:	1141                	addi	sp,sp,-16
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:104
-    GPIOA_ModeCfg(GPIO_Pin_13 | GPIO_Pin_12, GPIO_ModeOut_PP_5mA);
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:255
+    /* 配置三路 PWM 引脚为输出（对应 PWM5/4/7） */
+    GPIOA_ModeCfg (GPIO_Pin_13 | GPIO_Pin_12, GPIO_ModeOut_PP_5mA);
     12aa:	458d                	li	a1,3
     12ac:	650d                	lui	a0,0x3
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:103
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:253
 {
     12ae:	c606                	sw	ra,12(sp)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:104
-    GPIOA_ModeCfg(GPIO_Pin_13 | GPIO_Pin_12, GPIO_ModeOut_PP_5mA);
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:255
+    GPIOA_ModeCfg (GPIO_Pin_13 | GPIO_Pin_12, GPIO_ModeOut_PP_5mA);
     12b0:	26a1                	jal	15f8 <GPIOA_ModeCfg>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:105
-    GPIOB_ModeCfg(GPIO_Pin_4, GPIO_ModeOut_PP_5mA);
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:256
+    GPIOB_ModeCfg (GPIO_Pin_4, GPIO_ModeOut_PP_5mA);
     12b2:	458d                	li	a1,3
     12b4:	4541                	li	a0,16
     12b6:	26e5                	jal	169e <GPIOB_ModeCfg>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:107
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:259
 
-    PWMX_CLKCfg(PWM_CLK_DIV);
+    /* PWM 时钟分频 */
+    PWMX_CLKCfg (PWM_CLK_DIV);
     12b8:	400057b7          	lui	a5,0x40005
     12bc:	4711                	li	a4,4
     12be:	00e781a3          	sb	a4,3(a5) # 40005003 <_eusrstack+0x1fffe803>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:108
-    PWM_SetFreq_kHz(pwm_freq_khz);
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:262
+
+    /* 设置初始频率并输出一次 */
+    PWM_SetFreq_kHz (pwm_freq_khz);
     12c2:	8041d503          	lhu	a0,-2044(gp) # 200008d4 <pwm_freq_khz>
     12c6:	3525                	jal	10ee <PWM_SetFreq_kHz>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:110
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:264
     PWM_UpdateNow();
 }
     12c8:	40b2                	lw	ra,12(sp)
     12ca:	0141                	addi	sp,sp,16
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:109
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_pwm.c:263
     PWM_UpdateNow();
     12cc:	bd99                	j	1122 <PWM_UpdateNow>
 
 000012ce <GPIO_SwitchOut_Init>:
 GPIO_SwitchOut_Init():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:13
-
-volatile uint8_t g_laserpwr_sw = 0;  // VP 0x0420
-volatile uint8_t g_redlight_sw = 0;  // VP 0x0410
-
-void GPIO_SwitchOut_Init(void)
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:55
+ *
+ * @param   none
+ * @return  none
+ *********************************************************************/
+void GPIO_SwitchOut_Init (void)
 {
     12ce:	1141                	addi	sp,sp,-16
     12d0:	c422                	sw	s0,8(sp)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:15
-    /* 推挽输出，默认拉低 */
-    GPIOA_ModeCfg(LASERPWR_PIN | REDLIGHT_PIN, GPIO_ModeOut_PP_5mA);
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:57
+    /* 推挽输出，默认拉低（关闭） */
+    GPIOA_ModeCfg (LASERPWR_PIN | REDLIGHT_PIN, GPIO_ModeOut_PP_5mA);
     12d2:	6425                	lui	s0,0x9
     12d4:	80040513          	addi	a0,s0,-2048 # 8800 <_data_lma+0x5c48>
     12d8:	458d                	li	a1,3
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:13
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:55
 {
     12da:	c606                	sw	ra,12(sp)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:15
-    GPIOA_ModeCfg(LASERPWR_PIN | REDLIGHT_PIN, GPIO_ModeOut_PP_5mA);
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:57
+    GPIOA_ModeCfg (LASERPWR_PIN | REDLIGHT_PIN, GPIO_ModeOut_PP_5mA);
     12dc:	2e31                	jal	15f8 <GPIOA_ModeCfg>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:16
-    GPIOA_ResetBits(LASERPWR_PIN | REDLIGHT_PIN);
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:58
+    GPIOA_ResetBits (LASERPWR_PIN | REDLIGHT_PIN);
     12de:	40001737          	lui	a4,0x40001
     12e2:	0ac72783          	lw	a5,172(a4) # 400010ac <_eusrstack+0x1fffa8ac>
     12e6:	80040413          	addi	s0,s0,-2048
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:17
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:59
 }
     12ea:	40b2                	lw	ra,12(sp)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:16
-    GPIOA_ResetBits(LASERPWR_PIN | REDLIGHT_PIN);
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:58
+    GPIOA_ResetBits (LASERPWR_PIN | REDLIGHT_PIN);
     12ec:	8c5d                	or	s0,s0,a5
     12ee:	0a872623          	sw	s0,172(a4)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:17
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:59
 }
     12f2:	4422                	lw	s0,8(sp)
     12f4:	0141                	addi	sp,sp,16
@@ -3433,113 +3486,117 @@ d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:17
 
 000012f8 <Apply_SwitchPins_AndPrint>:
 Apply_SwitchPins_AndPrint():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:20
-
-void Apply_SwitchPins_AndPrint(void)
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:86
+ *
+ * @param   none
+ * @return  none
+ *********************************************************************/
+void Apply_SwitchPins_AndPrint (void)
 {
     12f8:	711d                	addi	sp,sp,-96
     12fa:	6785                	lui	a5,0x1
     12fc:	ce86                	sw	ra,92(sp)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:22
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:88
     /* 0/1 映射到电平：1=高 0=低 */
     if (g_laserpwr_sw)
     12fe:	8551c703          	lbu	a4,-1963(gp) # 20000925 <g_laserpwr_sw>
     1302:	85518593          	addi	a1,gp,-1963 # 20000925 <g_laserpwr_sw>
     1306:	80078793          	addi	a5,a5,-2048 # 800 <__stack_size+0x600>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:23
-        GPIOA_SetBits(LASERPWR_PIN);
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:89
+        GPIOA_SetBits (LASERPWR_PIN);
     130a:	400016b7          	lui	a3,0x40001
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:22
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:88
     if (g_laserpwr_sw)
     130e:	c351                	beqz	a4,1392 <Apply_SwitchPins_AndPrint+0x9a>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:23
-        GPIOA_SetBits(LASERPWR_PIN);
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:89
+        GPIOA_SetBits (LASERPWR_PIN);
     1310:	0a86a703          	lw	a4,168(a3) # 400010a8 <_eusrstack+0x1fffa8a8>
     1314:	8fd9                	or	a5,a5,a4
     1316:	0af6a423          	sw	a5,168(a3)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:27
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:93
     else
-        GPIOA_ResetBits(LASERPWR_PIN);
+        GPIOA_ResetBits (LASERPWR_PIN);
 
     if (g_redlight_sw)
     131a:	8561c783          	lbu	a5,-1962(gp) # 20000926 <g_redlight_sw>
     131e:	85618713          	addi	a4,gp,-1962 # 20000926 <g_redlight_sw>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:28
-        GPIOA_SetBits(REDLIGHT_PIN);
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:94
+        GPIOA_SetBits (REDLIGHT_PIN);
     1322:	400016b7          	lui	a3,0x40001
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:27
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:93
     if (g_redlight_sw)
     1326:	cfa5                	beqz	a5,139e <Apply_SwitchPins_AndPrint+0xa6>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:28
-        GPIOA_SetBits(REDLIGHT_PIN);
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:94
+        GPIOA_SetBits (REDLIGHT_PIN);
     1328:	0a86a783          	lw	a5,168(a3) # 400010a8 <_eusrstack+0x1fffa8a8>
     132c:	6621                	lui	a2,0x8
     132e:	8fd1                	or	a5,a5,a2
     1330:	0af6a423          	sw	a5,168(a3)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:33
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:100
     else
-        GPIOA_ResetBits(REDLIGHT_PIN);
+        GPIOA_ResetBits (REDLIGHT_PIN);
 
+    /* 调试打印当前开关状态（H/L 映射真实输出电平） */
     char s[80];
-    sprintf(s, "SW: RED=%u(PA15=%s)  LASERPWR=%u(PA11=%s)\r\n",
+    sprintf (s, "SW: RED=%u(PA15=%s)  LASERPWR=%u(PA11=%s)\r\n",
     1334:	00074603          	lbu	a2,0(a4)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:34
-            (unsigned)g_redlight_sw, g_redlight_sw ? "H" : "L",
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:101
+             (unsigned)g_redlight_sw, g_redlight_sw ? "H" : "L",
     1338:	00074783          	lbu	a5,0(a4)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:33
-    sprintf(s, "SW: RED=%u(PA15=%s)  LASERPWR=%u(PA11=%s)\r\n",
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:100
+    sprintf (s, "SW: RED=%u(PA15=%s)  LASERPWR=%u(PA11=%s)\r\n",
     133c:	00001697          	auipc	a3,0x1
     1340:	69868693          	addi	a3,a3,1688 # 29d4 <g_vp_map+0x190>
     1344:	0ff67613          	andi	a2,a2,255
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:34
-            (unsigned)g_redlight_sw, g_redlight_sw ? "H" : "L",
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:101
+             (unsigned)g_redlight_sw, g_redlight_sw ? "H" : "L",
     1348:	0ff7f793          	andi	a5,a5,255
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:33
-    sprintf(s, "SW: RED=%u(PA15=%s)  LASERPWR=%u(PA11=%s)\r\n",
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:100
+    sprintf (s, "SW: RED=%u(PA15=%s)  LASERPWR=%u(PA11=%s)\r\n",
     134c:	e789                	bnez	a5,1356 <Apply_SwitchPins_AndPrint+0x5e>
     134e:	00001697          	auipc	a3,0x1
     1352:	68a68693          	addi	a3,a3,1674 # 29d8 <g_vp_map+0x194>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:33 (discriminator 4)
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:100 (discriminator 4)
     1356:	0005c703          	lbu	a4,0(a1)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:35 (discriminator 4)
-            (unsigned)g_laserpwr_sw, g_laserpwr_sw ? "H" : "L");
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:102 (discriminator 4)
+             (unsigned)g_laserpwr_sw, g_laserpwr_sw ? "H" : "L");
     135a:	0005c583          	lbu	a1,0(a1)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:33 (discriminator 4)
-    sprintf(s, "SW: RED=%u(PA15=%s)  LASERPWR=%u(PA11=%s)\r\n",
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:100 (discriminator 4)
+    sprintf (s, "SW: RED=%u(PA15=%s)  LASERPWR=%u(PA11=%s)\r\n",
     135e:	00001797          	auipc	a5,0x1
     1362:	67678793          	addi	a5,a5,1654 # 29d4 <g_vp_map+0x190>
     1366:	0ff77713          	andi	a4,a4,255
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:35 (discriminator 4)
-            (unsigned)g_laserpwr_sw, g_laserpwr_sw ? "H" : "L");
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:102 (discriminator 4)
+             (unsigned)g_laserpwr_sw, g_laserpwr_sw ? "H" : "L");
     136a:	0ff5f593          	andi	a1,a1,255
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:33 (discriminator 4)
-    sprintf(s, "SW: RED=%u(PA15=%s)  LASERPWR=%u(PA11=%s)\r\n",
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:100 (discriminator 4)
+    sprintf (s, "SW: RED=%u(PA15=%s)  LASERPWR=%u(PA11=%s)\r\n",
     136e:	e589                	bnez	a1,1378 <Apply_SwitchPins_AndPrint+0x80>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:33
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:100
     1370:	00001797          	auipc	a5,0x1
     1374:	66878793          	addi	a5,a5,1640 # 29d8 <g_vp_map+0x194>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:33 (discriminator 8)
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:100 (discriminator 8)
     1378:	00001597          	auipc	a1,0x1
     137c:	66458593          	addi	a1,a1,1636 # 29dc <g_vp_map+0x198>
     1380:	850a                	mv	a0,sp
     1382:	1f9000ef          	jal	ra,1d7a <siprintf>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:36 (discriminator 8)
-    U0_PrintStr(s);
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:103 (discriminator 8)
+    U0_PrintStr (s);
     1386:	850a                	mv	a0,sp
     1388:	dfaff0ef          	jal	ra,982 <U0_PrintStr>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:37 (discriminator 8)
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:104 (discriminator 8)
 }
     138c:	40f6                	lw	ra,92(sp)
     138e:	6125                	addi	sp,sp,96
     1390:	8082                	ret
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:25
-        GPIOA_ResetBits(LASERPWR_PIN);
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:91
+        GPIOA_ResetBits (LASERPWR_PIN);
     1392:	0ac6a703          	lw	a4,172(a3)
     1396:	8fd9                	or	a5,a5,a4
     1398:	0af6a623          	sw	a5,172(a3)
     139c:	bfbd                	j	131a <Apply_SwitchPins_AndPrint+0x22>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:30
-        GPIOA_ResetBits(REDLIGHT_PIN);
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:96
+        GPIOA_ResetBits (REDLIGHT_PIN);
     139e:	0ac6a783          	lw	a5,172(a3)
     13a2:	6621                	lui	a2,0x8
     13a4:	8fd1                	or	a5,a5,a2
@@ -3548,37 +3605,40 @@ d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_switch.c:30
 
 000013ac <Touch_TxStart>:
 Touch_TxStart():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:24
-static nb_tx_t g_touch_tx = {0};
-
-static void Touch_TxStart(const uint8_t *buf, uint8_t len)
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:71
+ * @return  none
+ *********************************************************************/
+static void Touch_TxStart (const uint8_t *buf, uint8_t len)
 {
     // 如果还在发上一包，就别覆盖
-    if (g_touch_tx.pending) return;
+    if (g_touch_tx.pending)
     13ac:	9ac1c783          	lbu	a5,-1620(gp) # 20000a7c <g_touch_tx>
     13b0:	ebb9                	bnez	a5,1406 <Touch_TxStart+0x5a>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:26
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:74
+        return;
 
     g_touch_tx.pending = 1;
     13b2:	4785                	li	a5,1
     13b4:	9af18623          	sb	a5,-1620(gp) # 20000a7c <g_touch_tx>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:22
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:69
 {
     13b8:	1141                	addi	sp,sp,-16
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:27
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:75
     g_touch_tx.len = len;
     13ba:	9ab18ea3          	sb	a1,-1603(gp) # 20000a8d <g_touch_tx+0x11>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:28
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:76
     g_touch_tx.sent = 0;
     13be:	9a018f23          	sb	zero,-1602(gp) # 20000a8e <g_touch_tx+0x12>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:22
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:69
 {
     13c2:	c606                	sw	ra,12(sp)
     13c4:	9ac18713          	addi	a4,gp,-1620 # 20000a7c <g_touch_tx>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:28
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:76
     g_touch_tx.sent = 0;
     13c8:	4781                	li	a5,0
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:29
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:79
+
+    /* 拷贝到内部缓存：确保外部 buf 是栈变量也没问题 */
     for (uint8_t i = 0; i < len; i++) g_touch_tx.buf[i] = buf[i];
     13ca:	00f506b3          	add	a3,a0,a5
     13ce:	0006c683          	lbu	a3,0(a3)
@@ -3587,26 +3647,28 @@ d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:29
     13d6:	00d70023          	sb	a3,0(a4)
     13da:	0ff7f693          	andi	a3,a5,255
     13de:	feb6e6e3          	bltu	a3,a1,13ca <Touch_TxStart+0x1e>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:32
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:82
 
-    // 立刻推进一次
-    g_touch_tx.sent = UART1_SendBuf_NB_Progress((const uint8_t *)g_touch_tx.buf, g_touch_tx.len, g_touch_tx.sent);
+    /* 立刻推进一次：减少等待，提高“响应速度” */
+    g_touch_tx.sent = UART1_SendBuf_NB_Progress ((const uint8_t *)g_touch_tx.buf,
     13e2:	4601                	li	a2,0
     13e4:	9ad18513          	addi	a0,gp,-1619 # 20000a7d <g_touch_tx+0x1>
     13e8:	e76ff0ef          	jal	ra,a5e <UART1_SendBuf_NB_Progress>
     13ec:	9aa18f23          	sb	a0,-1602(gp) # 20000a8e <g_touch_tx+0x12>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:33
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:85
+                                                 g_touch_tx.len,
+                                                 g_touch_tx.sent);
     if (g_touch_tx.sent >= g_touch_tx.len)
     13f0:	9bd1c783          	lbu	a5,-1603(gp) # 20000a8d <g_touch_tx+0x11>
     13f4:	00f56663          	bltu	a0,a5,1400 <Touch_TxStart+0x54>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:35
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:87
     {
         g_touch_tx.pending = 0;
     13f8:	9a018623          	sb	zero,-1620(gp) # 20000a7c <g_touch_tx>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:36
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:88
         g_touch_tx.sent = 0;
     13fc:	9a018f23          	sb	zero,-1602(gp) # 20000a8e <g_touch_tx+0x12>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:38
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:90
     }
 }
     1400:	40b2                	lw	ra,12(sp)
@@ -3616,78 +3678,83 @@ d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:38
 
 00001408 <Touch_OnB0Readback>:
 Touch_OnB0Readback():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:81
-}
-
-/* 由 RX 解析调用：拿到 0xB0 返回值 */
-void Touch_OnB0Readback(uint16_t val)
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:190
+ * @param   val - 从屏幕读回的 0x00B0 数据
+ * @return  none
+ *********************************************************************/
+void Touch_OnB0Readback (uint16_t val)
 {
     g_b0_val = val;
     1408:	84a19c23          	sh	a0,-1960(gp) # 20000928 <g_b0_val>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:82
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:191
     g_b0_updated = 1;
     140c:	4785                	li	a5,1
     140e:	84f18ba3          	sb	a5,-1961(gp) # 20000927 <g_b0_updated>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:83
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:192
 }
     1412:	8082                	ret
 
 00001414 <Touch_RequestLock>:
 Touch_RequestLock():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:87
-
-void Touch_RequestLock(uint8_t lock1)
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:213
+ * @param   lock1 - 1=锁屏 0=解锁
+ * @return  none
+ *********************************************************************/
+void Touch_RequestLock (uint8_t lock1)
 {
     g_touch_lock_target = lock1 ? 1 : 0;
     1414:	00a03533          	snez	a0,a0
     1418:	84a18da3          	sb	a0,-1957(gp) # 2000092b <g_touch_lock_target>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:88
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:214
     g_touch_idx = 0;
     141c:	84018d23          	sb	zero,-1958(gp) # 2000092a <g_touch_idx>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:89
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:215
     g_b0_updated = 0;
     1420:	84018ba3          	sb	zero,-1961(gp) # 20000927 <g_b0_updated>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:90
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:216
     g_touch_st = TOUCH_SEND_WRITE;
     1424:	4785                	li	a5,1
     1426:	84f1ae23          	sw	a5,-1956(gp) # 2000092c <g_touch_st>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:91
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:217
 }
     142a:	8082                	ret
 
 0000142c <Touch_Task>:
 Touch_Task():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:94
-
-void Touch_Task(void)
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:244
+ *
+ * @param   none
+ * @return  none
+ *********************************************************************/
+void Touch_Task (void)
 {
     142c:	1101                	addi	sp,sp,-32
     142e:	ce06                	sw	ra,28(sp)
 Touch_TxPump():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:42
-    if (!g_touch_tx.pending) return;
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:106
+    if (!g_touch_tx.pending)
     1430:	9ac1c783          	lbu	a5,-1620(gp) # 20000a7c <g_touch_tx>
     1434:	c39d                	beqz	a5,145a <Touch_Task+0x2e>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:44
-    g_touch_tx.sent = UART1_SendBuf_NB_Progress((const uint8_t *)g_touch_tx.buf, g_touch_tx.len, g_touch_tx.sent);
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:109
+    g_touch_tx.sent = UART1_SendBuf_NB_Progress ((const uint8_t *)g_touch_tx.buf,
     1436:	9be1c603          	lbu	a2,-1602(gp) # 20000a8e <g_touch_tx+0x12>
     143a:	9bd1c583          	lbu	a1,-1603(gp) # 20000a8d <g_touch_tx+0x11>
     143e:	9ad18513          	addi	a0,gp,-1619 # 20000a7d <g_touch_tx+0x1>
     1442:	e1cff0ef          	jal	ra,a5e <UART1_SendBuf_NB_Progress>
     1446:	9aa18f23          	sb	a0,-1602(gp) # 20000a8e <g_touch_tx+0x12>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:45
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:112
     if (g_touch_tx.sent >= g_touch_tx.len)
     144a:	9bd1c783          	lbu	a5,-1603(gp) # 20000a8d <g_touch_tx+0x11>
     144e:	00f56663          	bltu	a0,a5,145a <Touch_Task+0x2e>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:47
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:114
         g_touch_tx.pending = 0;
     1452:	9a018623          	sb	zero,-1620(gp) # 20000a7c <g_touch_tx>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:48
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:115
         g_touch_tx.sent = 0;
     1456:	9a018f23          	sb	zero,-1602(gp) # 20000a8e <g_touch_tx+0x12>
 Touch_Task():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:98
-    // 推进当前非阻塞发送
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:248
+    /* 推进当前非阻塞发送：保证 TX FIFO 不堵塞 */
     Touch_TxPump();
 
     switch (g_touch_st)
@@ -3703,31 +3770,34 @@ d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:98
     1474:	439c                	lw	a5,0(a5)
     1476:	97ba                	add	a5,a5,a4
     1478:	8782                	jr	a5
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:106
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:256
         case TOUCH_IDLE:
             break;
 
         case TOUCH_SEND_WRITE:
         {
-            g_b0_updated = 0;  // 防旧包
+            g_b0_updated = 0;  // 防旧包：清掉上一次读回标志
     147a:	84018ba3          	sb	zero,-1961(gp) # 20000927 <g_b0_updated>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:108
-            // 发送写之前，必须确保 TX 空闲
-            if (g_touch_tx.pending) break;
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:259
+
+            /* 写命令之前必须保证 TX 空闲（否则会覆盖 tx 缓冲/打乱顺序） */
+            if (g_touch_tx.pending)
     147e:	9ac1c603          	lbu	a2,-1620(gp) # 20000a7c <g_touch_tx>
     1482:	ea11                	bnez	a2,1496 <Touch_Task+0x6a>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:110
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:263
+                break;
 
+            /* 所有控件处理完毕，回到空闲 */
             if (g_touch_idx > 18)
     1484:	85a1c683          	lbu	a3,-1958(gp) # 2000092a <g_touch_idx>
     1488:	4749                	li	a4,18
     148a:	85a18793          	addi	a5,gp,-1958 # 2000092a <g_touch_idx>
     148e:	00d77763          	bgeu	a4,a3,149c <Touch_Task+0x70>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:112
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:265
             {
                 g_touch_st = TOUCH_IDLE;
     1492:	8401ae23          	sw	zero,-1956(gp) # 2000092c <g_touch_st>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:199
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:364
             {
                 g_touch_st = TOUCH_SEND_READB0;
             }
@@ -3737,139 +3807,139 @@ d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:199
     1496:	40f2                	lw	ra,28(sp)
     1498:	6105                	addi	sp,sp,32
     149a:	8082                	ret
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:117
-            uint8_t key = Touch_KeycodeByOrder(g_touch_idx);
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:271
+            uint8_t key = Touch_KeycodeByOrder (g_touch_idx);
     149c:	0007c703          	lbu	a4,0(a5)
 Touch_KeycodeByOrder():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:72
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:170
     if (order <= 5)
     14a0:	4695                	li	a3,5
     14a2:	00e6e363          	bltu	a3,a4,14a8 <Touch_Task+0x7c>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:73
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:171
         return 0x02;  // 增量调节
     14a6:	4609                	li	a2,2
 Touch_Task():
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:118
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:274
             uint16_t en = g_touch_lock_target ? 0x0000 : 0x0001;
     14a8:	85b1c683          	lbu	a3,-1957(gp) # 2000092b <g_touch_lock_target>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:120
-            DWIN_BuildTouchCtl(0x0000, g_touch_idx, key, en, fr14);
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:276
+            DWIN_BuildTouchCtl (0x0000, g_touch_idx, key, en, fr14);
     14ac:	0007c583          	lbu	a1,0(a5)
     14b0:	870a                	mv	a4,sp
     14b2:	0016b693          	seqz	a3,a3
     14b6:	4501                	li	a0,0
     14b8:	f92ff0ef          	jal	ra,c4a <DWIN_BuildTouchCtl>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:121
-            Touch_TxStart(fr14, 14);
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:277
+            Touch_TxStart (fr14, 14);
     14bc:	850a                	mv	a0,sp
     14be:	45b9                	li	a1,14
     14c0:	35f5                	jal	13ac <Touch_TxStart>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:124
-            U0_PrintStr(g_touch_lock_target ? "[TOUCH_LOCK] " : "[TOUCH_UNLOCK] ");
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:280
+            U0_PrintStr (g_touch_lock_target ? "[TOUCH_LOCK] " : "[TOUCH_UNLOCK] ");
     14c2:	85b1c783          	lbu	a5,-1957(gp) # 2000092b <g_touch_lock_target>
     14c6:	00001517          	auipc	a0,0x1
     14ca:	55650513          	addi	a0,a0,1366 # 2a1c <g_vp_map+0x1d8>
     14ce:	e789                	bnez	a5,14d8 <Touch_Task+0xac>
     14d0:	00001517          	auipc	a0,0x1
     14d4:	55c50513          	addi	a0,a0,1372 # 2a2c <g_vp_map+0x1e8>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:124 (discriminator 4)
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:280 (discriminator 4)
     14d8:	caaff0ef          	jal	ra,982 <U0_PrintStr>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:125 (discriminator 4)
-            U0_PrintHexBuf(fr14, 14);
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:281 (discriminator 4)
+            U0_PrintHexBuf (fr14, 14);
     14dc:	45b9                	li	a1,14
     14de:	850a                	mv	a0,sp
     14e0:	cc0ff0ef          	jal	ra,9a0 <U0_PrintHexBuf>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:126 (discriminator 4)
-            U0_PrintStr("\r\n");
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:282 (discriminator 4)
+            U0_PrintStr ("\r\n");
     14e4:	00001517          	auipc	a0,0x1
     14e8:	34c50513          	addi	a0,a0,844 # 2830 <hex.3904+0x30>
     14ec:	c96ff0ef          	jal	ra,982 <U0_PrintStr>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:129 (discriminator 4)
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:286 (discriminator 4)
             g_touch_t0 = g_ms;
     14f0:	81418793          	addi	a5,gp,-2028 # 200008e4 <g_ms>
     14f4:	439c                	lw	a5,0(a5)
     14f6:	86f1a023          	sw	a5,-1952(gp) # 20000930 <g_touch_t0>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:130 (discriminator 4)
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:287 (discriminator 4)
             g_touch_st = TOUCH_WAIT_20MS_1;
     14fa:	4789                	li	a5,2
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:195
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:360
                 g_touch_st = TOUCH_SEND_READB0;
     14fc:	84f1ae23          	sw	a5,-1956(gp) # 2000092c <g_touch_st>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:199
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:364
 }
     1500:	bf59                	j	1496 <Touch_Task+0x6a>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:143
-            if (g_touch_tx.pending) break;
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:302
+            if (g_touch_tx.pending)
     1502:	9ac1c783          	lbu	a5,-1620(gp) # 20000a7c <g_touch_tx>
     1506:	fbc1                	bnez	a5,1496 <Touch_Task+0x6a>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:146
-            DWIN_BuildReadB0(fr7);
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:306
+            DWIN_BuildReadB0 (fr7);
     1508:	850a                	mv	a0,sp
     150a:	f94ff0ef          	jal	ra,c9e <DWIN_BuildReadB0>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:147
-            Touch_TxStart(fr7, 7);  // 更标准：7字节（按你手册）
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:309
+            Touch_TxStart (fr7, 7);
     150e:	459d                	li	a1,7
     1510:	850a                	mv	a0,sp
     1512:	3d69                	jal	13ac <Touch_TxStart>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:150
-            U0_PrintStr("[B0_RD] ");
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:312
+            U0_PrintStr ("[B0_RD] ");
     1514:	00001517          	auipc	a0,0x1
     1518:	52850513          	addi	a0,a0,1320 # 2a3c <g_vp_map+0x1f8>
     151c:	c66ff0ef          	jal	ra,982 <U0_PrintStr>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:151
-            U0_PrintHexBuf(fr7, 7);
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:313
+            U0_PrintHexBuf (fr7, 7);
     1520:	459d                	li	a1,7
     1522:	850a                	mv	a0,sp
     1524:	c7cff0ef          	jal	ra,9a0 <U0_PrintHexBuf>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:152
-            U0_PrintStr("\r\n");
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:314
+            U0_PrintStr ("\r\n");
     1528:	00001517          	auipc	a0,0x1
     152c:	30850513          	addi	a0,a0,776 # 2830 <hex.3904+0x30>
     1530:	c52ff0ef          	jal	ra,982 <U0_PrintStr>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:155
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:317
             g_b0_updated = 0;
     1534:	84018ba3          	sb	zero,-1961(gp) # 20000927 <g_b0_updated>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:156
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:318
             g_touch_t0 = g_ms;
     1538:	81418793          	addi	a5,gp,-2028 # 200008e4 <g_ms>
     153c:	439c                	lw	a5,0(a5)
     153e:	86f1a023          	sw	a5,-1952(gp) # 20000930 <g_touch_t0>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:157
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:319
             g_touch_st = TOUCH_WAIT_B0;
     1542:	4791                	li	a5,4
     1544:	bf65                	j	14fc <Touch_Task+0xd0>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:164
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:326
             if (g_b0_updated)
     1546:	8571c783          	lbu	a5,-1961(gp) # 20000927 <g_b0_updated>
     154a:	c785                	beqz	a5,1572 <Touch_Task+0x146>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:166
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:329
                 g_b0_updated = 0;
     154c:	84018ba3          	sb	zero,-1961(gp) # 20000927 <g_b0_updated>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:168
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:331
                 if (g_b0_val == 0x0000)
     1550:	8581d783          	lhu	a5,-1960(gp) # 20000928 <g_b0_val>
     1554:	eb81                	bnez	a5,1564 <Touch_Task+0x138>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:171
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:334
                     g_touch_idx++;
     1556:	85a1c783          	lbu	a5,-1958(gp) # 2000092a <g_touch_idx>
     155a:	0785                	addi	a5,a5,1
     155c:	84f18d23          	sb	a5,-1958(gp) # 2000092a <g_touch_idx>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:172
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:335
                     g_touch_st = TOUCH_SEND_WRITE;
     1560:	4785                	li	a5,1
     1562:	bf69                	j	14fc <Touch_Task+0xd0>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:177
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:340
                     g_touch_t0 = g_ms;
     1564:	81418793          	addi	a5,gp,-2028 # 200008e4 <g_ms>
     1568:	439c                	lw	a5,0(a5)
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:185
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:349
                     g_touch_t0 = g_ms;
     156a:	86f1a023          	sw	a5,-1952(gp) # 20000930 <g_touch_t0>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:186
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:350
                     g_touch_st = TOUCH_WAIT_20MS_2;
     156e:	4795                	li	a5,5
     1570:	b771                	j	14fc <Touch_Task+0xd0>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:183
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:347
                 if ((uint32_t)(g_ms - g_touch_t0) >= 50u)
     1572:	81418713          	addi	a4,gp,-2028 # 200008e4 <g_ms>
     1576:	86018693          	addi	a3,gp,-1952 # 20000930 <g_touch_t0>
@@ -3878,11 +3948,11 @@ d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:183
     157e:	8f95                	sub	a5,a5,a3
     1580:	03100693          	li	a3,49
     1584:	f0f6f9e3          	bgeu	a3,a5,1496 <Touch_Task+0x6a>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:185
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:349
                     g_touch_t0 = g_ms;
     1588:	431c                	lw	a5,0(a4)
     158a:	b7c5                	j	156a <Touch_Task+0x13e>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:193
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:358
             if ((uint32_t)(g_ms - g_touch_t0) >= 20u)
     158c:	81418793          	addi	a5,gp,-2028 # 200008e4 <g_ms>
     1590:	86018713          	addi	a4,gp,-1952 # 20000930 <g_touch_t0>
@@ -3891,7 +3961,7 @@ d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:193
     1598:	8f99                	sub	a5,a5,a4
     159a:	474d                	li	a4,19
     159c:	eef77de3          	bgeu	a4,a5,1496 <Touch_Task+0x6a>
-d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:195
+d:\MounterProjects\CH591D_Pro\obj/../User/Src/drv_touch.c:360
                 g_touch_st = TOUCH_SEND_READB0;
     15a0:	478d                	li	a5,3
     15a2:	bfa9                	j	14fc <Touch_Task+0xd0>

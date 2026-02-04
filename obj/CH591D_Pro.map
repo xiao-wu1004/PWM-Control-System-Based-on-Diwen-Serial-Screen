@@ -1004,43 +1004,43 @@ END GROUP
                 0x0000000020006800                PROVIDE (_eusrstack = .)
 OUTPUT(CH591D_Pro.elf elf32-littleriscv)
 
-.debug_info     0x0000000000000000     0xf574
+.debug_info     0x0000000000000000     0xf59f
  .debug_info    0x0000000000000000      0x1e0 ./User/Src/app_task.o
  .debug_info    0x00000000000001e0     0x1098 ./User/Src/bsp_time.o
  .debug_info    0x0000000000001278      0xdef ./User/Src/bsp_uart0.o
  .debug_info    0x0000000000002067     0x11d6 ./User/Src/bsp_uart1.o
- .debug_info    0x000000000000323d     0x16f6 ./User/Src/drv_dwin.o
- .debug_info    0x0000000000004933      0xe2f ./User/Src/drv_led.o
- .debug_info    0x0000000000005762     0x119b ./User/Src/drv_pwm.o
- .debug_info    0x00000000000068fd      0xd3f ./User/Src/drv_switch.o
- .debug_info    0x000000000000763c     0x1112 ./User/Src/drv_touch.o
- .debug_info    0x000000000000874e      0xeca ./User/Src/main.o
- .debug_info    0x0000000000009618      0xe32 ./StdPeriphDriver/CH59x_gpio.o
- .debug_info    0x000000000000a44a      0xe17 ./StdPeriphDriver/CH59x_pwm.o
- .debug_info    0x000000000000b261     0x18b5 ./StdPeriphDriver/CH59x_sys.o
- .debug_info    0x000000000000cb16      0xe28 ./StdPeriphDriver/CH59x_timer1.o
- .debug_info    0x000000000000d93e      0xe0a ./StdPeriphDriver/CH59x_uart0.o
- .debug_info    0x000000000000e748      0xe0a ./StdPeriphDriver/CH59x_uart1.o
- .debug_info    0x000000000000f552       0x22 ./Startup/startup_CH592.o
+ .debug_info    0x000000000000323d     0x1718 ./User/Src/drv_dwin.o
+ .debug_info    0x0000000000004955      0xe2f ./User/Src/drv_led.o
+ .debug_info    0x0000000000005784     0x119f ./User/Src/drv_pwm.o
+ .debug_info    0x0000000000006923      0xd3f ./User/Src/drv_switch.o
+ .debug_info    0x0000000000007662     0x1117 ./User/Src/drv_touch.o
+ .debug_info    0x0000000000008779      0xeca ./User/Src/main.o
+ .debug_info    0x0000000000009643      0xe32 ./StdPeriphDriver/CH59x_gpio.o
+ .debug_info    0x000000000000a475      0xe17 ./StdPeriphDriver/CH59x_pwm.o
+ .debug_info    0x000000000000b28c     0x18b5 ./StdPeriphDriver/CH59x_sys.o
+ .debug_info    0x000000000000cb41      0xe28 ./StdPeriphDriver/CH59x_timer1.o
+ .debug_info    0x000000000000d969      0xe0a ./StdPeriphDriver/CH59x_uart0.o
+ .debug_info    0x000000000000e773      0xe0a ./StdPeriphDriver/CH59x_uart1.o
+ .debug_info    0x000000000000f57d       0x22 ./Startup/startup_CH592.o
 
-.debug_abbrev   0x0000000000000000     0x2d3b
+.debug_abbrev   0x0000000000000000     0x2d49
  .debug_abbrev  0x0000000000000000       0xe0 ./User/Src/app_task.o
  .debug_abbrev  0x00000000000000e0      0x2c8 ./User/Src/bsp_time.o
  .debug_abbrev  0x00000000000003a8      0x2da ./User/Src/bsp_uart0.o
  .debug_abbrev  0x0000000000000682      0x336 ./User/Src/bsp_uart1.o
- .debug_abbrev  0x00000000000009b8      0x4ad ./User/Src/drv_dwin.o
- .debug_abbrev  0x0000000000000e65      0x2a3 ./User/Src/drv_led.o
- .debug_abbrev  0x0000000000001108      0x362 ./User/Src/drv_pwm.o
- .debug_abbrev  0x000000000000146a      0x250 ./User/Src/drv_switch.o
- .debug_abbrev  0x00000000000016ba      0x37e ./User/Src/drv_touch.o
- .debug_abbrev  0x0000000000001a38      0x256 ./User/Src/main.o
- .debug_abbrev  0x0000000000001c8e      0x268 ./StdPeriphDriver/CH59x_gpio.o
- .debug_abbrev  0x0000000000001ef6      0x246 ./StdPeriphDriver/CH59x_pwm.o
- .debug_abbrev  0x000000000000213c      0x453 ./StdPeriphDriver/CH59x_sys.o
- .debug_abbrev  0x000000000000258f      0x246 ./StdPeriphDriver/CH59x_timer1.o
- .debug_abbrev  0x00000000000027d5      0x2aa ./StdPeriphDriver/CH59x_uart0.o
- .debug_abbrev  0x0000000000002a7f      0x2aa ./StdPeriphDriver/CH59x_uart1.o
- .debug_abbrev  0x0000000000002d29       0x12 ./Startup/startup_CH592.o
+ .debug_abbrev  0x00000000000009b8      0x4b7 ./User/Src/drv_dwin.o
+ .debug_abbrev  0x0000000000000e6f      0x2a3 ./User/Src/drv_led.o
+ .debug_abbrev  0x0000000000001112      0x355 ./User/Src/drv_pwm.o
+ .debug_abbrev  0x0000000000001467      0x250 ./User/Src/drv_switch.o
+ .debug_abbrev  0x00000000000016b7      0x38f ./User/Src/drv_touch.o
+ .debug_abbrev  0x0000000000001a46      0x256 ./User/Src/main.o
+ .debug_abbrev  0x0000000000001c9c      0x268 ./StdPeriphDriver/CH59x_gpio.o
+ .debug_abbrev  0x0000000000001f04      0x246 ./StdPeriphDriver/CH59x_pwm.o
+ .debug_abbrev  0x000000000000214a      0x453 ./StdPeriphDriver/CH59x_sys.o
+ .debug_abbrev  0x000000000000259d      0x246 ./StdPeriphDriver/CH59x_timer1.o
+ .debug_abbrev  0x00000000000027e3      0x2aa ./StdPeriphDriver/CH59x_uart0.o
+ .debug_abbrev  0x0000000000002a8d      0x2aa ./StdPeriphDriver/CH59x_uart1.o
+ .debug_abbrev  0x0000000000002d37       0x12 ./Startup/startup_CH592.o
 
 .debug_aranges  0x0000000000000000      0x450
  .debug_aranges
@@ -1097,24 +1097,24 @@ OUTPUT(CH591D_Pro.elf elf32-littleriscv)
  .debug_ranges  0x0000000000000580       0x40 ./StdPeriphDriver/CH59x_uart1.o
  .debug_ranges  0x00000000000005c0       0x28 ./Startup/startup_CH592.o
 
-.debug_line     0x0000000000000000     0x71f7
+.debug_line     0x0000000000000000     0x720a
  .debug_line    0x0000000000000000      0x23a ./User/Src/app_task.o
  .debug_line    0x000000000000023a      0x450 ./User/Src/bsp_time.o
- .debug_line    0x000000000000068a      0x4f9 ./User/Src/bsp_uart0.o
- .debug_line    0x0000000000000b83      0x5e0 ./User/Src/bsp_uart1.o
- .debug_line    0x0000000000001163      0xeba ./User/Src/drv_dwin.o
- .debug_line    0x000000000000201d      0x77f ./User/Src/drv_led.o
- .debug_line    0x000000000000279c      0x7e9 ./User/Src/drv_pwm.o
- .debug_line    0x0000000000002f85      0x4c4 ./User/Src/drv_switch.o
- .debug_line    0x0000000000003449      0x7a4 ./User/Src/drv_touch.o
- .debug_line    0x0000000000003bed      0x3fe ./User/Src/main.o
- .debug_line    0x0000000000003feb      0x7c4 ./StdPeriphDriver/CH59x_gpio.o
- .debug_line    0x00000000000047af      0x685 ./StdPeriphDriver/CH59x_pwm.o
- .debug_line    0x0000000000004e34     0x1178 ./StdPeriphDriver/CH59x_sys.o
- .debug_line    0x0000000000005fac      0x4f2 ./StdPeriphDriver/CH59x_timer1.o
- .debug_line    0x000000000000649e      0x607 ./StdPeriphDriver/CH59x_uart0.o
- .debug_line    0x0000000000006aa5      0x607 ./StdPeriphDriver/CH59x_uart1.o
- .debug_line    0x00000000000070ac      0x14b ./Startup/startup_CH592.o
+ .debug_line    0x000000000000068a      0x4fc ./User/Src/bsp_uart0.o
+ .debug_line    0x0000000000000b86      0x5e2 ./User/Src/bsp_uart1.o
+ .debug_line    0x0000000000001168      0xec0 ./User/Src/drv_dwin.o
+ .debug_line    0x0000000000002028      0x77f ./User/Src/drv_led.o
+ .debug_line    0x00000000000027a7      0x7e9 ./User/Src/drv_pwm.o
+ .debug_line    0x0000000000002f90      0x4c5 ./User/Src/drv_switch.o
+ .debug_line    0x0000000000003455      0x7ab ./User/Src/drv_touch.o
+ .debug_line    0x0000000000003c00      0x3fe ./User/Src/main.o
+ .debug_line    0x0000000000003ffe      0x7c4 ./StdPeriphDriver/CH59x_gpio.o
+ .debug_line    0x00000000000047c2      0x685 ./StdPeriphDriver/CH59x_pwm.o
+ .debug_line    0x0000000000004e47     0x1178 ./StdPeriphDriver/CH59x_sys.o
+ .debug_line    0x0000000000005fbf      0x4f2 ./StdPeriphDriver/CH59x_timer1.o
+ .debug_line    0x00000000000064b1      0x607 ./StdPeriphDriver/CH59x_uart0.o
+ .debug_line    0x0000000000006ab8      0x607 ./StdPeriphDriver/CH59x_uart1.o
+ .debug_line    0x00000000000070bf      0x14b ./Startup/startup_CH592.o
 
 .debug_str      0x0000000000000000     0x18c6
  .debug_str     0x0000000000000000      0x246 ./User/Src/app_task.o
